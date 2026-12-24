@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232">
+  <rect width="640" height="232" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="22" font-family="'Avenir Next', sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#7A5C3E">ŚRĪLA PRABHUPĀDA'S POSITION: BEYOND THE FALSE DICHOTOMY</text>
+
+  <!-- Left panel: Modern debate -->
+  <rect x="18" y="36" width="268" height="180" rx="6" fill="#F4EFE4" stroke="#3B5B6D" stroke-width="1.3"/>
+  <text x="152" y="55" font-family="'Avenir Next', sans-serif" font-size="8.4" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#3B5B6D">MODERN DEBATE (FALSE DICHOTOMY)</text>
+
+  <!-- Dashed sensory-limit ring -->
+  <rect x="34" y="66" width="236" height="114" rx="52" fill="#FFFFFF" fill-opacity="0.65" stroke="#3B5B6D" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="152" y="85" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="600" text-anchor="middle" fill="#3B5B6D">Sensory limit · kūpa-maṇḍūka-nyāya</text>
+  <text x="152" y="96" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#5E5650">(the frog measuring the ocean by its well)</text>
+
+  <!-- Two opposing pills -->
+  <rect x="46" y="110" width="90" height="36" rx="5" fill="#EDE5D6" stroke="#7A5C3E" stroke-width="1"/>
+  <text x="91" y="126" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" text-anchor="middle" fill="#1E2430">"Flat Earth"</text>
+  <text x="91" y="138" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#5E5650">literalist model</text>
+
+  <line x1="138" y1="128" x2="164" y2="128" stroke="#3B5B6D" stroke-width="1.3"/>
+  <polygon points="142,124.5 136,128 142,131.5" fill="#3B5B6D"/>
+  <polygon points="160,124.5 166,128 160,131.5" fill="#3B5B6D"/>
+
+  <rect x="166" y="110" width="94" height="36" rx="5" fill="#EDE5D6" stroke="#7A5C3E" stroke-width="1"/>
+  <text x="213" y="126" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="700" text-anchor="middle" fill="#1E2430">"Blind Globe"</text>
+  <text x="213" y="138" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#5E5650">without divine order</text>
+
+  <text x="152" y="167" font-family="'Avenir Next', sans-serif" font-size="7" font-style="italic" text-anchor="middle" fill="#5E5650">Empirical speculation alone</text>
+  <text x="152" y="201" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="600" text-anchor="middle" fill="#3B5B6D">Changing theories ("probably")</text>
+
+  <!-- Center bridge / transcendence symbol -->
+  <circle cx="318" cy="126" r="16" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.2"/>
+  <text x="318" y="131" font-family="'Avenir Next', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#7A5C3E">≠</text>
+  <text x="318" y="156" font-family="'Avenir Next', sans-serif" font-size="6.7" font-weight="600" text-anchor="middle" fill="#7A5C3E">Transcends</text>
+  <text x="318" y="165" font-family="'Avenir Next', sans-serif" font-size="6.7" font-weight="600" text-anchor="middle" fill="#7A5C3E">the frame</text>
+
+  <!-- Right panel: Fifth Canto Cosmology -->
+  <rect x="350" y="36" width="272" height="180" rx="6" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.4"/>
+  <text x="486" y="55" font-family="'Avenir Next', sans-serif" font-size="8.4" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#7A5C3E">FIFTH CANTO COSMOLOGY (ŚĀSTRA)</text>
+
+  <!-- Node 1: Received authority -->
+  <rect x="370" y="66" width="232" height="34" rx="5" fill="#FFFFFF" stroke="#B88A44" stroke-width="1.1"/>
+  <text x="486" y="81" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="700" text-anchor="middle" fill="#1E2430">Received authority (paramparā)</text>
+  <text x="486" y="93" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#5E5650">Śukadeva Gosvāmī · Viśvanātha Cakravartī Ṭhākura</text>
+
+  <line x1="486" y1="100" x2="486" y2="112" stroke="#B88A44" stroke-width="1.3"/>
+  <polygon points="482.5,110 486,116 489.5,110" fill="#B88A44"/>
+
+  <!-- Node 2: Two side-by-side pillars -->
+  <rect x="366" y="117" width="116" height="48" rx="5" fill="#EDE5D6" stroke="#B88A44" stroke-width="1"/>
+  <text x="424" y="133" font-family="'Avenir Next', sans-serif" font-size="7.9" font-weight="700" text-anchor="middle" fill="#1E2430">Bhū-maṇḍala</text>
+  <text x="424" y="145" font-family="'Avenir Next', sans-serif" font-size="6.7" text-anchor="middle" fill="#5E5650">500M yojanas · 14 planes</text>
+  <text x="424" y="156" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#7A5C3E">(SB 5.20.38)</text>
+
+  <rect x="490" y="117" width="116" height="48" rx="5" fill="#EDE5D6" stroke="#B88A44" stroke-width="1"/>
+  <text x="548" y="133" font-family="'Avenir Next', sans-serif" font-size="7.9" font-weight="700" text-anchor="middle" fill="#1E2430">Acintya</text>
+  <text x="548" y="145" font-family="'Avenir Next', sans-serif" font-size="6.7" text-anchor="middle" fill="#5E5650">beyond limited logic</text>
+  <text x="548" y="156" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#7A5C3E">(July 5, 1977 · 770705dcvrn)</text>
+
+  <line x1="486" y1="165" x2="486" y2="177" stroke="#B88A44" stroke-width="1.3"/>
+  <polygon points="482.5,175 486,181 489.5,175" fill="#B88A44"/>
+
+  <!-- Bottom note -->
+  <rect x="370" y="182" width="232" height="26" rx="4" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.9"/>
+  <text x="486" y="198" font-family="'Avenir Next', sans-serif" font-size="6.9" font-weight="600" text-anchor="middle" fill="#7A5C3E">Uses practical figures (SB 5.16.1) without subordinating śāstra</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <rect width="640" height="280" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="23" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">TWO REFERENCE FRAMES FOR THE SAME ~23.5° RELATIVE TILT</text>
+
+  <!-- LEFT PANEL: Bhagavatam Frame -->
+  <g transform="translate(18, 36)">
+    <rect width="292" height="226" rx="5" fill="#F6F1E6" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="146" y="21" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#7A5C3E">BHĀGAVATAM FRAME (SB 5.21–23)</text>
+    <text x="146" y="34" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Fixed plane · Sky &amp; Sun revolve around Dhruvaloka</text>
+
+    <line x1="146" y1="54" x2="146" y2="176" stroke="#1E2430" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <circle cx="146" cy="54" r="5" fill="#B88A44" stroke="#5A4024" stroke-width="1"/>
+    <text x="158" y="57" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" fill="#1E2430">Dhruvaloka (fixed)</text>
+
+    <ellipse cx="146" cy="96" rx="88" ry="18" fill="none" stroke="#3B5B6D" stroke-width="1.4" stroke-dasharray="6 3"/>
+    <path d="M214,83 A88,18 0 0,1 232,93" fill="none" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="234,96 228,89 235,88" fill="#3B5B6D"/>
+    <text x="34" y="75" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="600" fill="#3B5B6D">kāla-cakra</text>
+
+    <ellipse cx="146" cy="130" rx="76" ry="14" fill="none" stroke="#C98A2E" stroke-width="1.6" transform="rotate(-23.5 146 130)"/>
+    <circle cx="214" cy="100" r="6" fill="#C98A2E" stroke="#7A4C10" stroke-width="1"/>
+    <text x="225" y="102" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" fill="#9A671A">Sun</text>
+    <text x="58" y="150" font-family="'Avenir Next', sans-serif" font-size="7" fill="#9A671A">uttarāyaṇa /</text>
+    <text x="58" y="159" font-family="'Avenir Next', sans-serif" font-size="7" fill="#9A671A">dakṣiṇāyana</text>
+
+    <path d="M204,130 A58,58 0 0,0 198,108" fill="none" stroke="#7A5C3E" stroke-width="1"/>
+    <text x="210" y="122" font-family="'Avenir Next', sans-serif" font-size="7.5" font-weight="700" fill="#7A5C3E">~23.5°</text>
+
+    <ellipse cx="146" cy="176" rx="92" ry="11" fill="#C8B28E" stroke="#7A5C3E" stroke-width="1.2"/>
+    <text x="146" y="179" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Bhū-maṇḍala (fixed above Ananta Śeṣa)</text>
+
+    <text x="146" y="206" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Day/night: rotation of kāla-cakra &amp; Sun (vāyu)</text>
+    <text x="146" y="217" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#666">No daily spin of Bhū-maṇḍala</text>
+  </g>
+
+  <text x="320" y="154" font-family="'Charter', Georgia, serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B88A44">⇄</text>
+
+  <!-- RIGHT PANEL: Modern Inertial Frame -->
+  <g transform="translate(330, 36)">
+    <rect width="292" height="226" rx="5" fill="#EFF3F5" stroke="#CBD5DC" stroke-width="1"/>
+    <text x="146" y="21" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#3B5B6D">MODERN INERTIAL FRAME</text>
+    <text x="146" y="34" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Horizontal ecliptic · Earth tilted 23.44°</text>
+
+    <line x1="36" y1="126" x2="256" y2="126" stroke="#C98A2E" stroke-width="1.3" stroke-dasharray="5 3"/>
+    <circle cx="48" cy="126" r="8" fill="#C98A2E" stroke="#7A4C10" stroke-width="1"/>
+    <text x="48" y="144" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#9A671A">Sun</text>
+
+    <line x1="156" y1="62" x2="156" y2="188" stroke="#7C8A94" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+    <g transform="rotate(23.44 156 126)">
+      <circle cx="156" cy="126" r="38" fill="#3B5B6D" opacity="0.24" stroke="#1E2430" stroke-width="1.5"/>
+      <ellipse cx="156" cy="126" rx="38" ry="9" fill="none" stroke="#1E2430" stroke-width="0.9" stroke-dasharray="3 2"/>
+      <line x1="156" y1="68" x2="156" y2="184" stroke="#1E2430" stroke-width="1.5"/>
+      <path d="M139,92 A38,38 0 0,1 173,92 Z" fill="#FBF8F2" opacity="0.9"/>
+      <path d="M139,160 A38,38 0 0,0 173,160 Z" fill="#FBF8F2" opacity="0.9"/>
+      <path d="M144,79 A12,4 0 1,1 168,79" fill="none" stroke="#7A5C3E" stroke-width="1.2"/>
+      <polygon points="168,79 162,75 163,82" fill="#7A5C3E"/>
+      <text x="156" y="61" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" text-anchor="middle" fill="#1E2430">N</text>
+      <text x="156" y="196" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" text-anchor="middle" fill="#1E2430">S</text>
+    </g>
+
+    <ellipse cx="156" cy="70" rx="22" ry="5" fill="none" stroke="#B88A44" stroke-width="1.1"/>
+    <text x="220" y="70" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="600" fill="#7A5C3E">Precession:</text>
+    <text x="220" y="80" font-family="'Avenir Next', sans-serif" font-size="7" fill="#7A5C3E">25,772 years</text>
+
+    <text x="171" y="99" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="700" fill="#7A5C3E">23.44°</text>
+
+    <text x="146" y="206" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Daily spin: ~15°/hour (Coriolis, Foucault)</text>
+    <text x="146" y="217" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#666">6-month day &amp; 6-month night at each pole</text>
+  </g>
+</svg>

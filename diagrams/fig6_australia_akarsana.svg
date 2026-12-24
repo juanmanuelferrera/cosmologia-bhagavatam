@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 315" width="640" height="315">
+  <defs>
+    <radialGradient id="earthCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B88A44" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#8C6A4A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3B5B6D" stop-opacity="0.18"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="315" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="24" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">POR QUÉ NO SE CAEN EN AUSTRALIA: «ABAJO» APUNTA AL CENTRO</text>
+
+  <!-- Sphere -->
+  <circle cx="240" cy="172" r="90" fill="url(#earthCore)" stroke="#1E2430" stroke-width="1.8"/>
+  <circle cx="240" cy="172" r="14" fill="#B88A44" stroke="#5A4024" stroke-width="1.1"/>
+  <text x="240" y="175" font-family="'Avenir Next', sans-serif" font-size="6.8" font-weight="700" text-anchor="middle" fill="#FBF8F2">Centro</text>
+
+  <!-- Subtle equator/meridian -->
+  <ellipse cx="240" cy="172" rx="90" ry="20" fill="none" stroke="#3B5B6D" stroke-width="0.7" stroke-dasharray="3 3" opacity="0.7"/>
+
+  <!-- Observer 1: Spain (top-left, -120 deg from +x => 240 deg math, angle=-125 from right) -->
+  <!-- Wait: angle in SVG (y down): 0=right, 90=down, -90=up -->
+  <!-- Spain: -120 deg (upper-left) -->
+  <g transform="translate(240,172) rotate(-30)">
+    <!-- inward arrow (abajo) -->
+    <line x1="0" y1="-88" x2="0" y2="-24" stroke="#7A5C3E" stroke-width="2" stroke-dasharray="3 2"/>
+    <polygon points="0,-18 -5,-27 5,-27" fill="#7A5C3E"/>
+    <!-- stick person standing on top -->
+    <circle cx="0" cy="-108" r="4.5" fill="#1E2430"/>
+    <line x1="0" y1="-103" x2="0" y2="-95" stroke="#1E2430" stroke-width="2"/>
+    <line x1="-5" y1="-100" x2="5" y2="-100" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="-4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <!-- outward arrow (arriba) -->
+    <line x1="0" y1="-116" x2="0" y2="-130" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="0,-135 -4,-128 4,-128" fill="#3B5B6D"/>
+  </g>
+  <text x="132" y="48" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">España</text>
+  <text x="132" y="60" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#3B5B6D">↑ arriba (cielo)</text>
+
+  <!-- Observer 2: India (upper-right, +42 deg) -->
+  <g transform="translate(240,172) rotate(58)">
+    <line x1="0" y1="-88" x2="0" y2="-24" stroke="#7A5C3E" stroke-width="2" stroke-dasharray="3 2"/>
+    <polygon points="0,-18 -5,-27 5,-27" fill="#7A5C3E"/>
+    <circle cx="0" cy="-108" r="4.5" fill="#1E2430"/>
+    <line x1="0" y1="-103" x2="0" y2="-95" stroke="#1E2430" stroke-width="2"/>
+    <line x1="-5" y1="-100" x2="5" y2="-100" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="-4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-116" x2="0" y2="-130" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="0,-135 -4,-128 4,-128" fill="#3B5B6D"/>
+  </g>
+  <text x="368" y="96" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="start" fill="#1E2430">India</text>
+  <text x="368" y="108" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="start" fill="#3B5B6D">↑ arriba (cielo)</text>
+
+  <!-- Observer 3: Australia (lower-right, +148 deg) -->
+  <g transform="translate(240,172) rotate(148)">
+    <line x1="0" y1="-88" x2="0" y2="-24" stroke="#7A5C3E" stroke-width="2" stroke-dasharray="3 2"/>
+    <polygon points="0,-18 -5,-27 5,-27" fill="#7A5C3E"/>
+    <circle cx="0" cy="-108" r="4.5" fill="#1E2430"/>
+    <line x1="0" y1="-103" x2="0" y2="-95" stroke="#1E2430" stroke-width="2"/>
+    <line x1="-5" y1="-100" x2="5" y2="-100" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="-4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-116" x2="0" y2="-130" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="0,-135 -4,-128 4,-128" fill="#3B5B6D"/>
+  </g>
+  <text x="328" y="284" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="start" fill="#1E2430">Australia</text>
+  <text x="328" y="296" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="start" fill="#3B5B6D">↑ arriba (cielo)</text>
+
+  <!-- Opposite label: NO cosmic down -->
+  <text x="90" y="254" font-family="'Avenir Next', sans-serif" font-size="7.7" text-anchor="middle" fill="#8C4A3A" font-style="italic">No existe un «abajo»</text>
+  <text x="90" y="265" font-family="'Avenir Next', sans-serif" font-size="7.7" text-anchor="middle" fill="#8C4A3A" font-style="italic">cósmico fuera del globo</text>
+
+  <!-- Right explanation box -->
+  <g transform="translate(432, 62)">
+    <rect width="188" height="202" rx="5" fill="#F4ECDA" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="14" y="24" font-family="'Avenir Next', sans-serif" font-size="10" font-weight="700" fill="#7A5C3E">Principio clásico</text>
+    <text x="14" y="42" font-family="'Charter', Georgia, serif" font-size="9" fill="#1E2430" font-style="italic">Siddhānta-śiromaṇi (s. XII)</text>
+
+    <line x1="14" y1="52" x2="174" y2="52" stroke="#D9CEBC" stroke-width="0.9"/>
+
+    <text x="14" y="70" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">Bhāskarācārya llamó</text>
+    <text x="14" y="83" font-family="'Avenir Next', sans-serif" font-size="8.8" font-weight="700" fill="#7A5C3E">ākarṣaṇa-śakti</text>
+    <text x="14" y="96" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">a la potencia natural de la</text>
+    <text x="14" y="109" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">Tierra para atraer hacia su</text>
+    <text x="14" y="122" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">propio centro.</text>
+
+    <line x1="14" y1="138" x2="174" y2="138" stroke="#D9CEBC" stroke-width="0.9"/>
+
+    <text x="14" y="156" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A">Para la visión del</text>
+    <text x="14" y="169" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A" font-style="italic">Śrīmad-Bhāgavatam,</text>
+    <text x="14" y="182" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A">esa atracción es energía</text>
+    <text x="14" y="195" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A">de Kṛṣṇa (BG 15.13).</text>
+  </g>
+</svg>

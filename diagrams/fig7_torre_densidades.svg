@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 278" width="640" height="278">
+  <rect width="640" height="278" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="23" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">LA TORRE DE DENSIDADES: QUIEN ORDENA LA FILA ES LA FUERZA</text>
+
+  <!-- PANEL 1: Normal Gravity -->
+  <g transform="translate(18, 38)">
+    <rect width="192" height="222" rx="5" fill="#F6F1E6" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="96" y="20" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">1 · Con atracción ↓</text>
+    <text x="96" y="32" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#7A5C3E">(ākarṣaṇa-śakti / gravedad)</text>
+
+    <!-- Beaker -->
+    <g transform="translate(46, 48)">
+      <!-- Layers bottom to top: miel, jabon, agua, aceite, alcohol -->
+      <rect x="4" y="104" width="76" height="24" fill="#8C5A22"/>
+      <rect x="4" y="80" width="76" height="24" fill="#5E7F8D"/>
+      <rect x="4" y="56" width="76" height="24" fill="#8BB2C4"/>
+      <rect x="4" y="32" width="76" height="24" fill="#DFBE68"/>
+      <rect x="4" y="8" width="76" height="24" fill="#E8DED0"/>
+      <!-- Glass outline -->
+      <path d="M2,0 L2,126 Q2,130 6,130 L78,130 Q82,130 82,126 L82,0" fill="none" stroke="#1E2430" stroke-width="1.8"/>
+      <!-- Layer labels inside -->
+      <g font-family="'Avenir Next', sans-serif" font-size="7.5" font-weight="600" text-anchor="middle">
+        <text x="42" y="23" fill="#4A4A4A">Alcohol</text>
+        <text x="42" y="47" fill="#5A4010">Aceite</text>
+        <text x="42" y="71" fill="#1E2430">Agua</text>
+        <text x="42" y="95" fill="#FBF8F2">Jabón</text>
+        <text x="42" y="119" fill="#FBF8F2">Miel</text>
+      </g>
+    </g>
+
+    <!-- Downward force arrow -->
+    <line x1="146" y1="68" x2="146" y2="152" stroke="#7A5C3E" stroke-width="2.2"/>
+    <polygon points="146,162 140,150 152,150" fill="#7A5C3E"/>
+    <text x="155" y="112" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" fill="#7A5C3E">g</text>
+
+    <text x="96" y="198" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#1E2430">Capas ordenadas abajo</text>
+    <text x="96" y="210" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#555">Lo más denso tira más ↓</text>
+  </g>
+
+  <!-- PANEL 2: Centrifuge -->
+  <g transform="translate(224, 38)">
+    <rect width="192" height="222" rx="5" fill="#F6F1E6" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="96" y="20" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">2 · En centrifugadora →</text>
+    <text x="96" y="32" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#3B5B6D">(aceleración lateral)</text>
+
+    <!-- Spinning pivot on left -->
+    <circle cx="24" cy="112" r="5" fill="#1E2430"/>
+    <line x1="24" y1="112" x2="54" y2="112" stroke="#1E2430" stroke-width="2"/>
+    <path d="M18,95 A18,18 0 0,1 32,96" fill="none" stroke="#3B5B6D" stroke-width="1.2"/>
+    <polygon points="35,98 28,98 32,92" fill="#3B5B6D"/>
+
+    <!-- Horizontal tube rotated sideways -->
+    <g transform="translate(54, 82)">
+      <rect x="0" y="3" width="21" height="54" fill="#E8DED0"/>
+      <rect x="21" y="3" width="21" height="54" fill="#DFBE68"/>
+      <rect x="42" y="3" width="21" height="54" fill="#8BB2C4"/>
+      <rect x="63" y="3" width="21" height="54" fill="#5E7F8D"/>
+      <rect x="84" y="3" width="22" height="54" fill="#8C5A22"/>
+      <path d="M0,1 L104,1 Q108,1 108,5 L108,55 Q108,59 104,59 L0,59" fill="none" stroke="#1E2430" stroke-width="1.8"/>
+      <text x="95" y="33" font-family="'Avenir Next', sans-serif" font-size="6.8" font-weight="600" text-anchor="middle" fill="#FBF8F2">Miel</text>
+      <text x="11" y="33" font-family="'Avenir Next', sans-serif" font-size="6.2" font-weight="600" text-anchor="middle" fill="#4A4A4A">Alc.</text>
+    </g>
+
+    <!-- Lateral arrow -->
+    <line x1="64" y1="158" x2="146" y2="158" stroke="#3B5B6D" stroke-width="2.2"/>
+    <polygon points="156,158 144,152 144,164" fill="#3B5B6D"/>
+    <text x="110" y="172" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="700" text-anchor="middle" fill="#3B5B6D">Fuerza hacia afuera</text>
+
+    <text x="96" y="198" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#1E2430">La miel se va al borde</text>
+    <text x="96" y="210" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#555">Sigue la fuerza, no el «suelo»</text>
+  </g>
+
+  <!-- PANEL 3: Free Fall / Microgravity -->
+  <g transform="translate(430, 38)">
+    <rect width="192" height="222" rx="5" fill="#EFF3F5" stroke="#CBD5DC" stroke-width="1"/>
+    <text x="96" y="20" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">3 · En caída libre (g = 0)</text>
+    <text x="96" y="32" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#555">(sin fuerza neta vertical)</text>
+
+    <!-- Beaker floating with unlayered spheres -->
+    <g transform="translate(54, 48)">
+      <path d="M2,0 L2,126 Q2,130 6,130 L78,130 Q82,130 82,126 L82,0" fill="#FBF8F2" stroke="#1E2430" stroke-width="1.6" stroke-dasharray="4 2"/>
+      <!-- Mixed floating blobs -->
+      <circle cx="28" cy="34" r="14" fill="#8C5A22" opacity="0.9"/>
+      <circle cx="60" cy="48" r="11" fill="#8BB2C4" opacity="0.9"/>
+      <circle cx="48" cy="84" r="13" fill="#DFBE68" opacity="0.92"/>
+      <circle cx="24" cy="96" r="10" fill="#5E7F8D" opacity="0.9"/>
+      <circle cx="64" cy="108" r="9" fill="#D5C6B0" opacity="0.9"/>
+      <circle cx="22" cy="64" r="8" fill="#DFBE68" opacity="0.85"/>
+      <circle cx="52" cy="22" r="7" fill="#5E7F8D" opacity="0.85"/>
+      <circle cx="68" cy="76" r="6" fill="#8C5A22" opacity="0.85"/>
+      <text x="28" y="36" font-family="'Avenir Next', sans-serif" font-size="6.4" font-weight="700" text-anchor="middle" fill="#FBF8F2">Miel</text>
+      <text x="48" y="86" font-family="'Avenir Next', sans-serif" font-size="6.2" font-weight="600" text-anchor="middle" fill="#5A4010">Aceite</text>
+    </g>
+
+    <text x="96" y="198" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#1E2430">Sin capas verticales</text>
+    <text x="96" y="210" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#555">La densidad sola no tiene dirección</text>
+  </g>
+</svg>

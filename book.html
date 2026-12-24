@@ -1,0 +1,2697 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>El Universo del Śrīmad-Bhāgavatam</title>
+  <style>
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-MediumItalic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-SemiBoldItalic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* Trim matching El Mundo Védico: 170 x 240 mm */
+@page {
+  size: 170mm 240mm;
+  margin: 15.5mm 14mm 15.5mm 16mm;
+  background: #FFFFFF;
+  @bottom-center {
+    content: counter(page);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 8.1pt;
+    color: #5E5650;
+  }
+}
+
+@page :left {
+  margin: 15.5mm 16mm 15.5mm 14mm;
+  @top-left {
+    content: "El Universo del Śrīmad-Bhāgavatam";
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 8pt;
+    font-style: italic;
+    color: #5E5650;
+    border-bottom: 0.4pt solid #D9C08A;
+    padding-bottom: 1.5mm;
+    margin-bottom: 3mm;
+    vertical-align: bottom;
+    width: 100%;
+  }
+  @top-right {
+    content: string(entry-title);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 7.2pt;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #6E2C10;
+    border-bottom: 0.4pt solid #D9C08A;
+    padding-bottom: 1.5mm;
+    margin-bottom: 3mm;
+    vertical-align: bottom;
+    white-space: nowrap;
+  }
+}
+
+@page :right {
+  margin: 15.5mm 14mm 15.5mm 16mm;
+  @top-left {
+    content: string(entry-title);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 7.2pt;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #6E2C10;
+    border-bottom: 0.4pt solid #D9C08A;
+    padding-bottom: 1.5mm;
+    margin-bottom: 3mm;
+    vertical-align: bottom;
+    white-space: nowrap;
+  }
+  @top-right {
+    content: "El Universo del Śrīmad-Bhāgavatam";
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 8pt;
+    font-style: italic;
+    color: #5E5650;
+    border-bottom: 0.4pt solid #D9C08A;
+    padding-bottom: 1.5mm;
+    margin-bottom: 3mm;
+    vertical-align: bottom;
+    width: 100%;
+  }
+}
+
+@page coverpage {
+  margin: 0;
+  background: #22140E;
+  @top-left { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-center { content: none; }
+}
+
+@page frontpage {
+  margin: 20mm 17mm 20mm 17mm;
+  background: #FFFFFF;
+  @top-left { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-center { content: none; }
+}
+
+@page tocpage {
+  margin: 19mm 16mm 19mm 16mm;
+  background: #FFFFFF;
+  @top-left { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-center {
+    content: counter(page, lower-roman);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 8.3pt;
+    color: #5E5650;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+  color: #1E1A17;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 8.8pt;
+  line-height: 1.32;
+  hyphens: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* CSS diamond ornaments (EB Garamond lacks Unicode diamond/star glyphs) */
+.ornament {
+  text-align: center;
+  margin: 2.2mm 0 0.6mm 0;
+  line-height: 1;
+}
+
+.ornament-line {
+  display: inline-block;
+  width: 15mm;
+  height: 0.45pt;
+  background: #A8823A;
+  vertical-align: middle;
+}
+
+.ornament-diamond {
+  display: inline-block;
+  width: 2mm;
+  height: 2mm;
+  background: #A8823A;
+  transform: rotate(45deg);
+  margin: 0 3mm;
+  vertical-align: middle;
+}
+
+.ornament-cover .ornament-line {
+  width: 18mm;
+  background: #A8823A;
+}
+
+.ornament-cover .ornament-diamond {
+  width: 2.3mm;
+  height: 2.3mm;
+  background: #D9C08A;
+}
+
+/* Cover: El Mundo Védico espresso and gold style */
+.cover {
+  page: coverpage;
+  position: relative;
+  width: 170mm;
+  height: 240mm;
+  background: #22140E;
+  overflow: hidden;
+  page-break-after: always;
+  text-align: center;
+  color: #EFE4CF;
+}
+
+.cover-frame {
+  position: absolute;
+  top: 8.5mm;
+  left: 8.5mm;
+  right: 8.5mm;
+  bottom: 8.5mm;
+  border: 0.75pt solid #A8823A;
+}
+
+.cover-corner {
+  position: absolute;
+  width: 2.6mm;
+  height: 2.6mm;
+  background: #A8823A;
+  transform: rotate(45deg);
+}
+.cover-corner.tl { top: -1.3mm; left: -1.3mm; }
+.cover-corner.tr { top: -1.3mm; right: -1.3mm; }
+.cover-corner.bl { bottom: -1.3mm; left: -1.3mm; }
+.cover-corner.br { bottom: -1.3mm; right: -1.3mm; }
+
+.cover-inner {
+  position: absolute;
+  top: 22mm;
+  left: 16mm;
+  right: 16mm;
+  bottom: 18mm;
+}
+
+.cover-kicker {
+  font-size: 10.5pt;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #D9C08A;
+  margin-bottom: 5mm;
+}
+
+.cover-title {
+  font-size: 27pt;
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: 0.08em;
+  color: #EFE4CF;
+  margin: 0 0 3.5mm 0;
+  text-transform: uppercase;
+}
+
+.cover-subtitle {
+  font-size: 12.6pt;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #EFE4CF;
+  margin: 3.5mm auto 2.5mm auto;
+  max-width: 122mm;
+}
+
+.cover-meta {
+  font-size: 7.3pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #C9B282;
+  margin: 0 0 10mm 0;
+}
+
+.cover-medallion {
+  width: 84mm;
+  height: 84mm;
+  margin: 0 auto 12mm auto;
+  border-radius: 50%;
+  border: 1.3pt solid #A8823A;
+  padding: 2mm;
+  background: #2C1A12;
+}
+
+.cover-medallion img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.cover-author {
+  position: absolute;
+  bottom: 10mm;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.cover-author-main {
+  font-size: 8.8pt;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #EFE4CF;
+  margin-bottom: 2mm;
+}
+
+.cover-author-sub {
+  font-size: 7.2pt;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #C9B282;
+}
+
+/* Front matter (Portadilla + Colofón) */
+.front-page {
+  page: frontpage;
+  page-break-after: always;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 196mm;
+}
+
+.half-title {
+  margin-top: 66mm;
+  text-align: center;
+}
+
+.half-title-kicker {
+  font-size: 8.3pt;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #A8823A;
+  margin-bottom: 3.5mm;
+}
+
+.half-title h1 {
+  font-size: 23pt;
+  font-weight: 500;
+  line-height: 1.18;
+  color: #6E2C10;
+  margin: 0 0 2mm 0;
+}
+
+.half-title p {
+  font-size: 10.4pt;
+  font-style: italic;
+  color: #5E5650;
+  margin: 2mm 0 0 0;
+}
+
+.colophon {
+  border-top: 0.6pt solid #A8823A;
+  padding-top: 4.2mm;
+  font-size: 8.3pt;
+  line-height: 1.46;
+  color: #5E5650;
+}
+
+.colophon p {
+  margin: 0 0 2mm 0;
+  text-align: left;
+}
+
+.colophon strong {
+  color: #6E2C10;
+  font-weight: 600;
+}
+
+/* Table of Contents */
+.toc-page {
+  page: tocpage;
+  page-break-after: always;
+}
+
+.toc-kicker {
+  font-size: 7.3pt;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #A8823A;
+  margin: 0 0 1.6mm 0;
+}
+
+.toc-title {
+  font-size: 22pt;
+  font-weight: 500;
+  color: #6E2C10;
+  margin: 0 0 4mm 0;
+  padding-bottom: 2.2mm;
+  border-bottom: 0.8pt solid #A8823A;
+  line-height: 1.1;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc-item {
+  margin: 0 0 2.4mm 0;
+  padding-bottom: 1.9mm;
+  border-bottom: 0.35pt dotted #D9C08A;
+  break-inside: avoid;
+}
+
+.toc-item a {
+  display: block;
+  text-decoration: none;
+  border-bottom: none;
+  color: #1E1A17;
+  hyphens: none;
+}
+
+.toc-item a::after {
+  content: target-counter(attr(href), page);
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 9.6pt;
+  font-weight: 600;
+  color: #6E2C10;
+  float: right;
+  margin-left: 4mm;
+}
+
+.toc-num {
+  display: inline-block;
+  width: 21mm;
+  font-size: 7.1pt;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #A8823A;
+  white-space: nowrap;
+  hyphens: none;
+}
+
+.toc-label {
+  font-size: 10.3pt;
+  font-weight: 500;
+  color: #1E1A17;
+  hyphens: none;
+}
+
+.toc-sub {
+  display: block;
+  margin-left: 21mm;
+  margin-top: 0.35mm;
+  font-size: 8.1pt;
+  font-style: italic;
+  color: #5E5650;
+  hyphens: none;
+}
+
+/* Encyclopedia Entries */
+.entry {
+  page-break-before: always;
+}
+
+.entry-kicker {
+  font-size: 7.2pt;
+  font-weight: 500;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: #A8823A;
+  margin: 0 0 1.2mm 0;
+  hyphens: none;
+}
+
+h1.entry-title {
+  string-set: entry-title content();
+  font-size: 19.5pt;
+  font-weight: 500;
+  line-height: 1.12;
+  color: #6E2C10;
+  margin: 0 0 1.2mm 0;
+  hyphens: none;
+}
+
+.entry-subtitle {
+  font-size: 10.5pt;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.26;
+  color: #1E1A17;
+  margin: 0 0 1mm 0;
+  hyphens: none;
+}
+
+.entry-meta {
+  font-size: 7.9pt;
+  color: #5E5650;
+  margin: 0 0 2.2mm 0;
+  hyphens: none;
+}
+
+/* Preguntas y Respuestas band */
+.qa-band {
+  background: #FAF6EE;
+  border-top: 0.7pt solid #A8823A;
+  border-bottom: 0.4pt solid #A8823A;
+  padding: 2mm 2.8mm 1.9mm 2.8mm;
+  margin: 1.6mm 0 2.2mm 0;
+  break-inside: avoid;
+}
+
+.band-label {
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6E2C10;
+  margin: 0 0 1.6mm 0;
+  padding-bottom: 0.8mm;
+  border-bottom: 0.35pt solid #D9C08A;
+  hyphens: none;
+}
+
+.qa-cols {
+  column-count: 2;
+  column-gap: 5.5mm;
+  column-rule: 0.3pt solid #D9C08A;
+}
+
+.qa-item {
+  margin: 0 0 1.7mm 0;
+  break-inside: avoid;
+}
+
+.qa-item:last-child {
+  margin-bottom: 0;
+}
+
+.qa-q {
+  font-size: 8.3pt;
+  font-weight: 600;
+  line-height: 1.24;
+  color: #6E2C10;
+  margin: 0 0 0.35mm 0;
+  text-align: left;
+  hyphens: none;
+}
+
+.qa-a {
+  font-size: 8.15pt;
+  line-height: 1.28;
+  color: #241F1B;
+  margin: 0;
+  text-align: left;
+}
+
+/* Section band label before two-col prose */
+.section-bar {
+  font-size: 7.2pt;
+  font-weight: 500;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: #6E2C10;
+  border-bottom: 0.45pt solid #D9C08A;
+  padding-bottom: 0.8mm;
+  margin: 2.6mm 0 1.8mm 0;
+  break-after: avoid;
+  hyphens: none;
+}
+
+/* Two-column encyclopedia flow */
+.two-col {
+  column-count: 2;
+  column-gap: 5.5mm;
+  column-rule: 0.35pt solid #D9C08A;
+  margin: 0 0 2mm 0;
+}
+
+.two-col p {
+  margin: 0 0 1.05mm 0;
+  text-align: justify;
+  text-indent: 0.9em;
+  orphans: 3;
+  widows: 3;
+}
+
+.two-col p.first-para,
+.two-col h2 + p,
+.two-col h3 + p,
+.two-col ul + p {
+  text-indent: 0;
+}
+
+/* Safe span-based drop cap (avoids WeasyPrint 70.0 ::first-letter float AssertionError) */
+.dc {
+  float: left;
+  font-weight: 500;
+  font-size: 26pt;
+  line-height: 0.78;
+  padding: 1.8pt 3.2pt 0 0;
+  color: #6E2C10;
+}
+
+.two-col h2 {
+  font-size: 7.6pt;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6E2C10;
+  margin: 2.8mm 0 1mm 0;
+  break-after: avoid;
+  hyphens: none;
+  text-indent: 0;
+}
+
+.two-col h2.first-h2 {
+  margin-top: 0;
+}
+
+.two-col h3 {
+  font-size: 9.1pt;
+  font-weight: 600;
+  font-style: italic;
+  color: #1E1A17;
+  margin: 2mm 0 0.65mm 0;
+  break-after: avoid;
+  hyphens: none;
+}
+
+.two-col ul {
+  margin: 0.6mm 0 1.6mm 0;
+  padding-left: 3.4mm;
+  list-style: none;
+}
+
+.two-col li {
+  position: relative;
+  margin-bottom: 0.85mm;
+  text-align: left;
+  font-size: 8.6pt;
+  line-height: 1.3;
+  orphans: 2;
+  widows: 2;
+}
+
+.two-col li::before {
+  content: "•";
+  color: #A8823A;
+  font-size: 8pt;
+  position: absolute;
+  left: -2.9mm;
+  top: 0;
+}
+
+.two-col li strong {
+  font-weight: 600;
+  color: #1E1A17;
+}
+
+/* Curiosidades y datos concretos box */
+.curio-box {
+  background: #F6EFE2;
+  border-left: 1.8pt solid #A8823A;
+  padding: 1.6mm 2.8mm 1.5mm 2.8mm;
+  margin: 1.5mm 0 1.6mm 0;
+  break-inside: avoid;
+}
+
+.curio-title {
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6E2C10;
+  margin: 0 0 1.1mm 0;
+  hyphens: none;
+}
+
+.curio-box ul {
+  margin: 0;
+  padding-left: 3.4mm;
+  list-style: none;
+}
+
+.curio-box li {
+  position: relative;
+  font-size: 8.55pt;
+  line-height: 1.33;
+  margin-bottom: 0.85mm;
+  text-align: left;
+}
+
+.curio-box li:last-child {
+  margin-bottom: 0;
+}
+
+.curio-box li::before {
+  content: "•";
+  color: #A8823A;
+  font-size: 8pt;
+  position: absolute;
+  left: -2.8mm;
+  top: 0;
+}
+
+.curio-box p {
+  font-size: 8.55pt;
+  line-height: 1.33;
+  margin: 0 0 0.85mm 0;
+  text-align: left;
+}
+
+.curio-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* Full-width EN LOS TEXTOS panel */
+.texts-panel {
+  border-top: 0.6pt solid #A8823A;
+  border-bottom: 0.35pt solid #A8823A;
+  padding: 1.5mm 0 1.5mm 0;
+  margin: 1.5mm 0 1.6mm 0;
+  break-inside: avoid;
+}
+
+.texts-panel.allow-break {
+  break-inside: auto;
+}
+
+.texts-heading {
+  text-align: center;
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: #6E2C10;
+  margin: 0 0 1.8mm 0;
+  break-after: avoid;
+}
+
+.texts-cols {
+  column-count: 2;
+  column-gap: 5.5mm;
+  column-rule: 0.3pt solid #D9C08A;
+}
+
+.texts-single {
+  max-width: 128mm;
+  margin: 0 auto;
+}
+
+.text-quote {
+  margin: 0 0 1.8mm 0;
+  padding: 0 0 0 2.6mm;
+  border-left: 1.2pt solid #D9C08A;
+  break-inside: avoid;
+}
+
+.text-quote:last-child {
+  margin-bottom: 0;
+}
+
+.text-quote p {
+  margin: 0 0 0.6mm 0;
+  font-size: 8.15pt;
+  line-height: 1.3;
+  font-style: italic;
+  text-align: left;
+  color: #241F1B;
+}
+
+.text-quote p.cite {
+  font-size: 7.3pt;
+  font-style: normal;
+  color: #5E5650;
+  text-align: right;
+  margin: 0;
+}
+
+.text-quote p.cite a {
+  color: #6E2C10;
+  border-bottom: none;
+}
+
+/* Qué te llevas closing summary box */
+.takeaway-box {
+  background: #F6EFE2;
+  border-top: 0.55pt solid #A8823A;
+  border-bottom: 0.55pt solid #A8823A;
+  border-left: 2.1pt solid #6E2C10;
+  padding: 1.6mm 3mm 1.5mm 3mm;
+  margin: 1.5mm 0 1mm 0;
+  break-inside: avoid;
+}
+
+.takeaway-title {
+  font-size: 7.1pt;
+  font-weight: 500;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: #6E2C10;
+  margin: 0 0 1.1mm 0;
+  hyphens: none;
+}
+
+.takeaway-box p {
+  font-size: 8.6pt;
+  line-height: 1.33;
+  text-align: left;
+  margin: 0 0 0.85mm 0;
+}
+
+.takeaway-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* Full-width figures and illustrations */
+figure.hero-fig {
+  margin: 1.4mm 0 1.8mm 0;
+  break-inside: avoid;
+}
+
+figure.hero-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 39mm;
+  object-fit: cover;
+  border: 0.35pt solid #D9C08A;
+}
+
+figure.hero-fig figcaption {
+  font-size: 7.2pt;
+  font-style: italic;
+  color: #5E5650;
+  text-align: right;
+  margin-top: 0.8mm;
+  line-height: 1.25;
+}
+
+figure.svg-fig {
+  margin: 1.5mm 0 1.7mm 0;
+  padding: 1.2mm 1.6mm 1mm 1.6mm;
+  border: 0.4pt solid #D9C08A;
+  background: #FFFDFA;
+  break-inside: avoid;
+}
+
+figure.svg-fig svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 56mm;
+}
+
+figure.hero-fig.compact img {
+  max-height: 31mm;
+}
+
+figure.svg-fig.compact svg {
+  max-height: 45mm;
+}
+
+figure.svg-fig figcaption {
+  font-size: 7.4pt;
+  font-style: italic;
+  color: #5E5650;
+  text-align: center;
+  margin-top: 1mm;
+  line-height: 1.28;
+}
+
+figure.svg-fig figcaption strong {
+  font-style: normal;
+  font-weight: 600;
+  color: #6E2C10;
+}
+
+/* Full-width tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2.2mm 0 2.6mm 0;
+  font-size: 8.1pt;
+  line-height: 1.3;
+  break-inside: avoid;
+}
+
+table.allow-break {
+  break-inside: auto;
+  font-size: 7.4pt;
+  line-height: 1.25;
+  margin: 1.8mm 0 2.4mm 0;
+}
+
+table.allow-break tr {
+  break-inside: avoid;
+}
+
+thead th {
+  background: #F6EFE2;
+  color: #6E2C10;
+  font-weight: 600;
+  font-size: 7.1pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 1.5mm 2mm;
+  border-top: 0.6pt solid #A8823A;
+  border-bottom: 0.75pt solid #A8823A;
+}
+
+tbody td {
+  padding: 1.3mm 2mm;
+  border-bottom: 0.35pt solid #E3D6BC;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) td {
+  background: #FBF7EF;
+}
+
+a {
+  color: #6E2C10;
+  text-decoration: none;
+  border-bottom: 0.25pt solid #D9C08A;
+}
+
+/* Two-column glossary */
+.glossary-cols {
+  column-count: 2;
+  column-gap: 5.8mm;
+  column-rule: 0.35pt solid #D9C08A;
+  margin: 1.5mm 0 2.6mm 0;
+}
+
+.glossary-item {
+  margin-bottom: 1.55mm;
+  padding-bottom: 1.2mm;
+  border-bottom: 0.3pt dotted #D9C08A;
+  break-inside: avoid;
+  font-size: 8.05pt;
+  line-height: 1.3;
+  text-align: left;
+}
+
+.glossary-item strong {
+  font-weight: 600;
+  color: #6E2C10;
+}
+
+.small-note {
+  font-size: 7.7pt;
+  font-style: italic;
+  color: #5E5650;
+  line-height: 1.34;
+  margin-top: 1.6mm;
+}
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="cover">
+  <div class="cover-frame">
+    <span class="cover-corner tl"></span>
+    <span class="cover-corner tr"></span>
+    <span class="cover-corner bl"></span>
+    <span class="cover-corner br"></span>
+  </div>
+  <div class="cover-inner">
+    <div class="cover-kicker">El Universo del</div>
+    <h1 class="cover-title">Śrīmad-Bhāgavatam</h1>
+    <div class="ornament ornament-cover"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+    <p class="cover-subtitle">Guía enciclopédica ilustrada de cosmología védica</p>
+    <p class="cover-meta">Preguntas y respuestas · Detalles · Curiosidades · Textos</p>
+    <div class="cover-medallion">
+      <img src="file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/cover.jpg" alt="Ilustración de Bhū-maṇḍala dentro de la esfera cósmica">
+    </div>
+    <div class="cover-author">
+      <div class="cover-author-main">Basado en las obras originales de Śrīla Prabhupāda</div>
+      <div class="cover-author-sub">vedabase.cc/es · Edición de estudio</div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTADILLA Y COLOFÓN -->
+<section class="front-page">
+  <div class="half-title">
+    <div class="half-title-kicker">Enciclopedia de estudio</div>
+    <h1>El Universo del<br>Śrīmad-Bhāgavatam</h1>
+    <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+    <p>Catorce planos · Dos Himalayas · Gravedad y densidad · Acintya</p>
+  </div>
+  <div class="colophon">
+    <p><strong>Edición enciclopédica ilustrada (2026)</strong></p>
+    <p>Todas las citas escriturales reproducen literalmente las ediciones en español basadas en los libros originales de Su Divina Gracia A. C. Bhaktivedanta Swami Prabhupāda, consultadas en <a href="https://vedabase.cc/es/">vedabase.cc/es</a>. Las citas de la conversación en Vṛndāvana del 5 de julio de 1977 proceden de la transcripción íntegra en <a href="https://vedabase.cc/transcripts/770705dcvrn/">vedabase.cc/transcripts/770705dcvrn/</a>.</p>
+    <p>Los esquemas geométricos y astronómicos sirven como apoyo visual didáctico. No sustituyen el estudio del Canto 5 del <em>Śrīmad-Bhāgavatam</em> ni la guía recibida en sucesión discipular. Composición en EB Garamond.</p>
+  </div>
+</section>
+
+<!-- ÍNDICE -->
+<section class="toc-page">
+  <div class="toc-kicker">Contenido</div>
+  <h1 class="toc-title">Índice</h1>
+  <ul class="toc-list">
+    <li class="toc-item"><a href="#intro"><span class="toc-num">Intro</span><span class="toc-label">Cómo leer esta enciclopedia</span></a><span class="toc-sub">El método en tres capas y la advertencia de Śukadeva Gosvāmī (SB 5.16.4)</span></li>
+    <li class="toc-item"><a href="#e1"><span class="toc-num">Entrada 1</span><span class="toc-label">Los catorce planos del universo</span></a><span class="toc-sub">Jerarquía vertical, bila-svarga, Naraka, distancias y conexión con la Tierra</span></li>
+    <li class="toc-item"><a href="#e2"><span class="toc-num">Entrada 2</span><span class="toc-label">¿Esférico o plano? Las tres escalas</span></a><span class="toc-sub">Brahmāṇḍa, el disco de Bhū-maṇḍala y nuestra Tierra física (bhū-gola)</span></li>
+    <li class="toc-item"><a href="#e3"><span class="toc-num">Entrada 3</span><span class="toc-label">Dónde vivimos: Jambūdvīpa y Bhārata-varṣa</span></a><span class="toc-sub">Monte Sumeru, los nueve varṣas, bhoga-bhūmi frente a karma-kṣetra</span></li>
+    <li class="toc-item"><a href="#e4"><span class="toc-num">Entrada 4</span><span class="toc-label">Cómo están conectados los dos Himalayas</span></a><span class="toc-sub">Escala cósmica y física, el Ganges, ríos reales y proyección entre planos</span></li>
+    <li class="toc-item"><a href="#e5"><span class="toc-num">Entrada 5</span><span class="toc-label">Ananta Śeṣa, las dos aguas, polos e inclinación</span></a><span class="toc-sub">Lavaṇodadhi vs. Garbhodaka, seis meses de sol polar y ángulo de 23,5°</span></li>
+    <li class="toc-item"><a href="#e6"><span class="toc-num">Entrada 6</span><span class="toc-label">¿Gira la Tierra o gira el cielo?</span></a><span class="toc-sub">Kāla-cakra, Āryabhaṭa, marcos de referencia y movimientos lentos</span></li>
+    <li class="toc-item"><a href="#e7"><span class="toc-num">Entrada 7</span><span class="toc-label">Australia, gravedad, aire y densidad</span></a><span class="toc-sub">Ākarṣaṇa-śakti, mandarinas, mariposas y el vaso con capas</span></li>
+    <li class="toc-item"><a href="#e8"><span class="toc-num">Entrada 8</span><span class="toc-label">La postura de Śrīla Prabhupāda</span></a><span class="toc-sub">Más allá de «plana o redonda», acintya y los diálogos de 1977 en Vṛndāvana</span></li>
+    <li class="toc-item"><a href="#e9"><span class="toc-num">Entrada 9</span><span class="toc-label">Más allá del huevo cósmico</span></a><span class="toc-sub">Las siete cubiertas, el Océano Causal, Brahmajyoti y Goloka Vṛndāvana</span></li>
+    <li class="toc-item"><a href="#apendice"><span class="toc-num">Apéndice</span><span class="toc-label">Glosario esencial y referencias verificadas</span></a><span class="toc-sub">Dieciséis términos sánscritos y tabla de veinte citas con enlace directo</span></li>
+  </ul>
+</section>
+
+<!-- INTRODUCCIÓN -->
+<section class="entry" id="intro">
+  <div class="entry-kicker">Introducción · Método</div>
+  <h1 class="entry-title">Cómo leer esta enciclopedia</h1>
+  <p class="entry-subtitle">Antes de dibujar mapas, el Śrīmad-Bhāgavatam señala el límite de los sentidos humanos</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 5.16.4 · vedabase.cc/es</p>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Para qué sirve este libro?</p>
+        <p class="qa-a">Reúne en orden lógico las dudas habituales sobre el Canto 5: los catorce planos, la forma del universo, la conexión entre los dos Himalayas, la rotación, los polos, la gravedad y la postura de Śrīla Prabhupāda.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Cómo se organiza cada entrada?</p>
+        <p class="qa-a">Empieza con respuestas directas en <em>Preguntas y respuestas</em>, amplía en dos columnas con esquemas y tablas, añade <em>Curiosidades</em> concretas, incluye citas literales en <em>En los textos</em> y cierra con tres ideas en <em>Qué te llevas</em>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">Dos errores frecuentes</h2>
+    <p class="first-para"><span class="dc">L</span>os capítulos cosmológicos del Quinto Canto suelen leerse desde dos extremos opuestos. El primero descarta las cifras como poesía mítica. El segundo intenta encajarlas en un mapa tridimensional plano y rígido, negando observaciones básicas de la geografía y de la física.</p>
+    <p>Antes de describir un solo océano o cordillera, Śukadeva Gosvāmī marca un punto intermedio y sobrio: reconoce que nadie dentro del mundo material posee sentidos perfectos para abarcar la energía del Señor mediante especulación.</p>
+    <h2>Tres capas que nunca se mezclan</h2>
+    <p>A lo largo de estas entradas se separan tres planos de información para evitar confusiones:</p>
+    <ul>
+      <li><strong>Lo que afirma el verso:</strong> citas literales en español de <em>vedabase.cc/es</em> y pasajes fieles de la transcripción del 5 de julio de 1977.</li>
+      <li><strong>Lo que explican los <em>ācāryas</em>:</strong> comentarios de Śrīla Viśvanātha Cakravartī Ṭhākura y Śrīla Prabhupāda, más la tradición astronómica clásica (<em>Jyotiṣa</em>).</li>
+      <li><strong>Lo que miden la física y la astronomía:</strong> hechos observables dentro de nuestro rango sensorial (achatamiento polar, péndulo de Foucault, flotabilidad, caída libre).</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-single">
+      <div class="text-quote">
+        <p>«El gran <em>ṛṣi</em> Śukadeva Gosvāmī dijo: Mi querido rey, la expansión de la energía material de la Suprema Personalidad de Dios no tiene límites. El mundo material es una transformación de las cualidades materiales [<em>sattva-guṇa, rajo-guṇa</em> y <em>tamo-guṇa</em>]; sin embargo, nadie podría explicarlo perfectamente ni aunque viviese tanto tiempo como Brahmā. En el mundo material no hay nadie perfecto, y una persona imperfecta no puede describir el universo material correctamente, ni siquiera después de entregarse a la especulación durante mucho tiempo. ¡Oh, rey!, aun así, trataré de describirte sus regiones más importantes, como Bhū-golaka [Bhūloka], con sus nombres, formas, dimensiones y diversas características.»</p>
+        <p class="cite">Śrīmad-Bhāgavatam 5.16.4 · <a href="https://vedabase.cc/es/sb/5/16/4/">vedabase.cc/es/sb/5/16/4/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> El Quinto Canto no es un manual de carreteras ni un texto para negar lo que ves cada día: describe un cosmos jerárquico orientado al despertar espiritual.</p>
+    <p><strong>2.</strong> Separar verso, comentario de los <em>ācāryas</em> y medición física elimina la mayoría de las contradicciones aparentes.</p>
+    <p><strong>3.</strong> Todas las citas de Śrīla Prabhupāda en este volumen son documentadas y verificables en <em>vedabase.cc</em>.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 1 -->
+<section class="entry" id="e1">
+  <div class="entry-kicker">Cosmología · Entrada 1</div>
+  <h1 class="entry-title">Los catorce planos del universo</h1>
+  <p class="entry-subtitle">Dónde vivimos, qué hay arriba y abajo, y cómo se conectan esos planos con la Tierra visible</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 5.16–26 · vedabase.cc/es</p>
+
+  <figure class="hero-fig">
+    <img src="file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/ch1_fourteen_planes.jpg" alt="Corte artístico de los planos celestiales, el loto central, las cavernas subterráneas y las aguas cósmicas">
+    <figcaption>Esquema visual vertical: planos celestiales, disco medio de Bhū-maṇḍala, moradas subterráneas y océano cósmico.</figcaption>
+  </figure>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Cómo organiza el Bhāgavatam el universo?</p>
+        <p class="qa-a">Como una jerarquía de catorce planos de existencia (<em>lokas</em>) ordenados por nivel de conciencia, karma y tipo de cuerpo, no solo como espacio vacío con rocas aisladas.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Los siete planos inferiores son el infierno?</p>
+        <p class="qa-a">No. Se llaman <em>bila-svarga</em> («cielos subterráneos») y son regiones opulentas iluminadas por joyas. Los planetas infernales (<em>Naraka</em>) están debajo de Pātāla.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Cómo se conectan esos planos con nuestra Tierra?</p>
+        <p class="qa-a">No se accede a ellos solo viajando en línea recta. Con un cuerpo humano en <em>Kali-yuga</em> percibimos la franja física tridimensional; los demás planos operan en niveles más sutiles según conciencia y karma.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Qué hay debajo de todo el sistema?</p>
+        <p class="qa-a">Debajo de Pātāla están <em>Naraka</em> y, 30.000 <em>yojanas</em> más abajo, Ananta Śeṣa reposando sobre el Océano Garbhodaka, sosteniendo el conjunto.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">Los siete planos superiores</h2>
+    <p class="first-para"><span class="dc">E</span>n los capítulos 16 al 26 del Canto 5, el universo material (<em>brahmāṇḍa</em>) aparece estructurado de arriba abajo en siete niveles superiores (contando el plano medio) y siete inferiores:</p>
+    <ul>
+      <li><strong>Satyaloka (Brahmaloka):</strong> morada de Brahmā y seres liberados en vida que aguardan pasar al mundo espiritual.</li>
+      <li><strong>Tapoloka y Janaloka:</strong> moradas de sabios y yoguis dedicados a la austeridad profunda (<em>tapas</em>) y al celibato estricto.</li>
+      <li><strong>Maharloka:</strong> residencia de sabios como Bhṛgu. Junto con los tres anteriores, no se destruye durante la noche de Brahmā.</li>
+      <li><strong>Svarloka (Svarga):</strong> planetas celestiales de los semidioses (Indra y otros), dedicados al disfrute piadoso de larga duración.</li>
+      <li><strong>Bhuvarloka:</strong> espacio intermedio sobre la Tierra donde circulan el Sol, la Luna, los planetas y seres sutiles (<em>siddhas, cāraṇas, yakṣas</em>).</li>
+      <li><strong>Bhūrloka (Bhū-maṇḍala):</strong> el plano medio donde nos encontramos, cuya isla central aloja a Bhārata-varṣa.</li>
+    </ul>
+    <h2>Los siete planos inferiores (bila-svarga)</h2>
+    <p>Debajo de Bhū-maṇḍala se escalonan <strong>Atala, Vitala, Sutala, Talātala, Mahātala, Rasātala y Pātāla</strong>, separados entre sí por <strong>10.000 <em>yojanas</em> cada uno</strong> (70.000 <em>yojanas</em> en total ≈ 560.000 millas / ~900.000 km). Sus habitantes son <em>asuras</em> y <em>nāgas</em> que viven en mansiones opulentas sin necesidad de luz solar, pues las joyas iluminan el entorno.</p>
+    <p>Bajo Pātāla se sitúan los <strong>planetas infernales (<em>Naraka</em>, cap. 26)</strong>, estaciones temporales de corrección kármica. Y <strong>30.000 <em>yojanas</em> (~240.000 millas) debajo de Pātāla</strong> (~100.000 <em>yojanas</em> bajo Bhū-maṇḍala) está Ananta Śeṣa sobre el <strong>Océano Garbhodaka</strong> (SB 5.25.1).</p>
+    <h2>Conexión con la Tierra que vemos</h2>
+    <p>En la visión del <em>Bhāgavatam</em>, lo que uno percibe depende de sus sentidos y de su conciencia. El cuerpo físico actual en <em>Kali-yuga</em> solo capta el nivel tridimensional de Bhārata-varṣa. Los planos celestiales, los otros <em>varṣas</em> y los <em>bila-svargas</em> coexisten dentro de la misma estructura cósmica, pero en registros perceptivos sutiles.</p>
+  </div>
+
+  <figure class="svg-fig">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470">
+  <defs>
+    <radialGradient id="univGrad" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#FBF8F2"/>
+      <stop offset="72%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#E5DAC5"/>
+    </radialGradient>
+    <linearGradient id="oceanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E4A5B"/>
+      <stop offset="100%" stop-color="#1E2B38"/>
+    </linearGradient>
+    <clipPath id="sphereClip">
+      <circle cx="240" cy="235" r="206"/>
+    </clipPath>
+  </defs>
+
+  <rect width="640" height="470" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+
+  <!-- Outer brahmanda shells -->
+  <circle cx="240" cy="235" r="218" fill="none" stroke="#B88A44" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+  <circle cx="240" cy="235" r="212" fill="none" stroke="#8C6A4A" stroke-width="1.2" opacity="0.5"/>
+  <circle cx="240" cy="235" r="206" fill="url(#univGrad)" stroke="#1E2430" stroke-width="1.8"/>
+
+  <!-- Clipped interior strata -->
+  <g clip-path="url(#sphereClip)">
+    <!-- Upper 4 highest realms -->
+    <rect x="30" y="29" width="420" height="32" fill="#EFE4CC" opacity="0.9"/>
+    <rect x="30" y="61" width="420" height="27" fill="#F4ECDA" opacity="0.85"/>
+    <rect x="30" y="88" width="420" height="27" fill="#F7F1E5" opacity="0.8"/>
+    <rect x="30" y="115" width="420" height="27" fill="#FBF7EE" opacity="0.75"/>
+    <!-- Svarloka / Bhuvarloka -->
+    <rect x="30" y="142" width="420" height="32" fill="#E4EBF0" opacity="0.85"/>
+    <rect x="30" y="174" width="420" height="36" fill="#D5E1E8" opacity="0.75"/>
+
+    <!-- Subtle separator lines -->
+    <g stroke="#B8AC96" stroke-width="0.7" opacity="0.8">
+      <line x1="30" y1="61" x2="450" y2="61"/>
+      <line x1="30" y1="88" x2="450" y2="88"/>
+      <line x1="30" y1="115" x2="450" y2="115"/>
+      <line x1="30" y1="142" x2="450" y2="142"/>
+      <line x1="30" y1="174" x2="450" y2="174"/>
+    </g>
+
+    <!-- Stars in Bhuvarloka & Svarloka -->
+    <g fill="#B88A44" opacity="0.9">
+      <circle cx="145" cy="158" r="1.8"/>
+      <circle cx="330" cy="154" r="1.5"/>
+      <circle cx="185" cy="189" r="2.2"/>
+      <circle cx="295" cy="193" r="1.8"/>
+      <circle cx="240" cy="151" r="2.5"/>
+      <circle cx="110" cy="196" r="1.3"/>
+      <circle cx="372" cy="185" r="1.6"/>
+    </g>
+
+    <!-- Sun & Moon dots -->
+    <circle cx="322" cy="186" r="5" fill="#C98A2E" opacity="0.88"/>
+    <circle cx="158" cy="186" r="3.8" fill="#5A6E7D" opacity="0.88"/>
+
+    <!-- Bhu-mandala disc -->
+    <rect x="34" y="210" width="412" height="16" fill="#C8B28E" stroke="#7A5C3E" stroke-width="1"/>
+    <rect x="78" y="210" width="324" height="16" fill="#B88A44" opacity="0.45"/>
+    <polygon points="232,210 240,192 248,210" fill="#B88A44" stroke="#7A5C3E" stroke-width="0.9"/>
+
+    <!-- 7 Lower planetary systems (bila-svarga) -->
+    <rect x="30" y="226" width="420" height="16" fill="#E8DCCB"/>
+    <rect x="30" y="242" width="420" height="16" fill="#E2D3BE"/>
+    <rect x="30" y="258" width="420" height="16" fill="#DBCAB2"/>
+    <rect x="30" y="274" width="420" height="16" fill="#D4C0A6"/>
+    <rect x="30" y="290" width="420" height="16" fill="#CDB69A"/>
+    <rect x="30" y="306" width="420" height="16" fill="#C5AC8E"/>
+    <rect x="30" y="322" width="420" height="16" fill="#BDA282"/>
+    <g stroke="#9D8366" stroke-width="0.6" opacity="0.7">
+      <line x1="30" y1="242" x2="450" y2="242"/>
+      <line x1="30" y1="258" x2="450" y2="258"/>
+      <line x1="30" y1="274" x2="450" y2="274"/>
+      <line x1="30" y1="290" x2="450" y2="290"/>
+      <line x1="30" y1="306" x2="450" y2="306"/>
+      <line x1="30" y1="322" x2="450" y2="322"/>
+      <line x1="30" y1="338" x2="450" y2="338"/>
+    </g>
+
+    <!-- Naraka region -->
+    <rect x="30" y="338" width="420" height="22" fill="#4A3F3A" opacity="0.82"/>
+    <!-- Ananta Sesa emblem -->
+    <path d="M192,377 C210,368 270,368 288,377 C270,384 210,384 192,377 Z" fill="#B88A44" opacity="0.85"/>
+    <circle cx="240" cy="368" r="2.2" fill="#FBF8F2"/>
+
+    <!-- Garbhodaka Ocean -->
+    <rect x="30" y="384" width="420" height="62" fill="url(#oceanGrad)"/>
+    <path d="M30,386 Q90,378 150,386 T270,386 T390,386 T450,386" fill="none" stroke="#6B8E9F" stroke-width="1.2" opacity="0.7"/>
+    <path d="M40,401 Q105,395 170,401 T300,401 T440,401" fill="none" stroke="#6B8E9F" stroke-width="0.9" opacity="0.45"/>
+    <path d="M60,418 Q130,412 200,418 T340,418 T430,418" fill="none" stroke="#6B8E9F" stroke-width="0.8" opacity="0.35"/>
+  </g>
+
+  <!-- Central vertical axis -->
+  <line x1="240" y1="34" x2="240" y2="210" stroke="#7A5C3E" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.6"/>
+  <circle cx="240" cy="147" r="3" fill="#1E2430"/>
+
+  <!-- Interior minimal labels -->
+  <g font-family="'Avenir Next', 'Helvetica Neue', sans-serif" font-size="9.5" text-anchor="middle" fill="#1E2430">
+    <text x="240" y="51" font-weight="600">Satyaloka (Brahmaloka)</text>
+    <text x="240" y="78">Tapoloka</text>
+    <text x="240" y="105">Janaloka</text>
+    <text x="240" y="132">Maharloka</text>
+    <text x="240" y="164" font-weight="600" fill="#1E2430">Svarloka · Dhruvaloka</text>
+    <text x="240" y="199" font-size="8.9" fill="#2A3E4C" font-weight="500">Bhuvarloka (Sol, Luna, estrellas)</text>
+    <text x="240" y="221.5" font-size="9" font-weight="700" fill="#1E2430">Bhū-maṇḍala (Bhūrloka) · Monte Sumeru</text>
+
+    <text x="240" y="237.5" font-size="8.6">Atala</text>
+    <text x="240" y="253.5" font-size="8.6">Vitala</text>
+    <text x="240" y="269.5" font-size="8.6">Sutala</text>
+    <text x="240" y="285.5" font-size="8.6">Talātala</text>
+    <text x="240" y="301.5" font-size="8.6">Mahātala</text>
+    <text x="240" y="317.5" font-size="8.6">Rasātala</text>
+    <text x="240" y="333.5" font-size="8.6" font-weight="600">Pātāla</text>
+
+    <text x="240" y="352" font-size="8.8" fill="#FBF8F2" font-weight="600">Naraka (planetas infernales)</text>
+    <text x="240" y="378" font-size="8.2" fill="#1E2430" font-weight="700">Ananta Śeṣa</text>
+    <text x="240" y="408" font-size="9.5" fill="#F2ECE0" font-weight="600">Océano Garbhodaka</text>
+  </g>
+
+  <!-- Right-side legend / bracket annotations -->
+  <g font-family="'Avenir Next', 'Helvetica Neue', sans-serif" fill="#1E2430">
+    <!-- Upper bracket -->
+    <path d="M454,32 L462,32 L462,224 L454,224" fill="none" stroke="#7A5C3E" stroke-width="1.2"/>
+    <text x="472" y="88" font-size="10.5" font-weight="700" fill="#7A5C3E">7 planos superiores</text>
+    <text x="472" y="103" font-size="9" fill="#4A4A4A">Cuatro superiores (Satyaloka</text>
+    <text x="472" y="116" font-size="9" fill="#4A4A4A">a Maharloka) persisten</text>
+    <text x="472" y="129" font-size="9" fill="#4A4A4A">durante la noche de Brahmā.</text>
+
+    <text x="472" y="160" font-size="9.5" font-weight="600" fill="#3B5B6D">Dhruvaloka (pivote polar)</text>
+    <text x="472" y="173" font-size="8.6" fill="#4A4A4A">Centro de giro de las luminarias.</text>
+
+    <text x="472" y="206" font-size="9.5" font-weight="700" fill="#B88A44">Plano medio</text>
+    <text x="472" y="219" font-size="8.6" fill="#4A4A4A">Bhārata-varṣa en el sur</text>
+    <text x="472" y="231" font-size="8.6" fill="#4A4A4A">de Jambūdvīpa.</text>
+
+    <!-- Lower bracket -->
+    <path d="M454,228 L462,228 L462,336 L454,336" fill="none" stroke="#7A5C3E" stroke-width="1.2"/>
+    <text x="472" y="274" font-size="10.5" font-weight="700" fill="#7A5C3E">7 planos inferiores</text>
+    <text x="472" y="289" font-size="9" fill="#4A4A4A">Bila-svarga (cielos subterráneos,</text>
+    <text x="472" y="302" font-size="9" fill="#4A4A4A">sin luz solar; SB 5.24.7).</text>
+    <text x="472" y="315" font-size="8.6" fill="#666">10.000 yojanas entre cada uno.</text>
+
+    <!-- Ananta bracket -->
+    <line x1="454" y1="373" x2="466" y2="373" stroke="#B88A44" stroke-width="1.2"/>
+    <text x="472" y="366" font-size="9.5" font-weight="700" fill="#1E2430">30.000 yojanas bajo Pātāla</text>
+    <text x="472" y="379" font-size="8.6" fill="#4A4A4A">(~240.000 millas; SB 5.25.1)</text>
+    <text x="472" y="392" font-size="8.6" fill="#4A4A4A">Sostiene el conjunto cósmico.</text>
+
+    <!-- Shell label -->
+    <text x="472" y="427" font-size="8.5" fill="#7A5C3E" font-style="italic">7 cubiertas materiales</text>
+    <text x="472" y="439" font-size="8.5" fill="#7A5C3E" font-style="italic">rodean todo el brahmāṇḍa.</text>
+  </g>
+
+  <!-- Title note top-left -->
+  <text x="18" y="24" font-family="'Avenir Next', 'Helvetica Neue', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">CORTE VERTICAL DEL BRAHMĀṆḌA</text>
+</svg>
+    <figcaption><strong>Figura 1.1.</strong> Corte vertical esquemático del <em>brahmāṇḍa</em> con los siete planos superiores, Bhū-maṇḍala, los siete <em>bila-svargas</em>, Naraka, Ananta Śeṣa y el Océano Garbhodaka (alturas no a escala lineal).</figcaption>
+  </figure>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>Refugio en la disolución parcial:</strong> durante la «noche de Brahmā», los tres planos bajos (Bhū, Bhuvar y Svar) quedan sumergidos en la disolución, pero Maharloka, Janaloka, Tapoloka y Satyaloka permanecen intactos.</li>
+      <li><strong>Distancia total hacia abajo:</strong> sumando los siete niveles subterráneos (70.000 <em>yojanas</em>) y el tramo hasta Ananta Śeṣa (30.000 <em>yojanas</em>), el fondo donde reposa Śeṣa se sitúa a unas 100.000 <em>yojanas</em> (~1.290.000 km) debajo de Bhū-maṇḍala.</li>
+      <li><strong>Sin luz del Sol, pero con brillo:</strong> en <em>bila-svarga</em> no hay día y noche solares; la luminosidad proviene de gemas incrustadas en la arquitectura y en las capuchas de los <em>nāgas</em>.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-single">
+      <div class="text-quote">
+        <p>«Mi querido rey, por debajo de la Tierra hay otros siete planetas, cuyos nombres son Atala, Vitala, Sutala, Talātala, Mahātala, Rasātala y Pātāla. Te he hablado ya de la situación de los sistemas planetarios de la Tierra. Las medidas de ancho y largo de los siete sistemas planetarios inferiores son idénticas a las de la Tierra.»</p>
+        <p class="cite">Śrīmad-Bhāgavatam 5.24.7 · <a href="https://vedabase.cc/es/sb/5/24/7/">vedabase.cc/es/sb/5/24/7/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> El universo del <em>Bhāgavatam</em> se ordena en catorce planos según conciencia, karma y tipo de cuerpo.</p>
+    <p><strong>2.</strong> Los siete planos inferiores (<em>bila-svarga</em>) no son el infierno; <em>Naraka</em> está debajo de Pātāla y Ananta Śeṣa reposa 30.000 <em>yojanas</em> aún más abajo.</p>
+    <p><strong>3.</strong> Nuestros sentidos en <em>Kali-yuga</em> solo captan la franja física de nuestro plano; el acceso a otros planos requiere cualificación distinta.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 2 -->
+<section class="entry" id="e2">
+  <div class="entry-kicker">Geometría cósmica · Entrada 2</div>
+  <h1 class="entry-title">¿Esférico o plano? Las tres escalas</h1>
+  <p class="entry-subtitle">Por qué Brahmāṇḍa, Bhū-maṇḍala y bhū-gola describen objetos de tamaño distinto</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 5.16.1, 5.16.5, 5.20.2, 5.20.35, 5.20.38 · Sūrya-siddhānta cap. 12</p>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Bhū-maṇḍala es redondo, esférico o plano?</p>
+        <p class="qa-a">Redondo y plano: un disco circular horizontal (no una esfera) que corta por la mitad el interior esférico del universo.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Contradice eso que nuestra Tierra sea esférica?</p>
+        <p class="qa-a">No. <em>Bhū-maṇḍala</em> mide unos 4.000 millones de millas (la escala del plano completo del sistema planetario). Nuestra Tierra física es <em>bhū-gola</em>, una esfera situada dentro de Bhārata-varṣa.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Qué forma exacta tiene bhū-gola?</p>
+        <p class="qa-a">Es casi una esfera perfecta, ligeramente achatada en los polos (esferoide oblato): radio ecuatorial ~6.378 km frente a polar ~6.357 km (21 km de diferencia = 0,33 %).</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Por qué hay dos cifras para Jambūdvīpa?</p>
+        <p class="qa-a">SB 5.16.5 cita «un millón de <em>yojanas</em>», mientras SB 5.20.2 da 100.000 <em>yojanas</em> (<em>eka-lakṣa</em>), la cifra purāṇica estándar que encaja con la suma acumulada hasta Lokāloka.</p>
+      </div>
+    </div>
+  </div>
+
+  <figure class="svg-fig compact">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 245">
+  <rect width="640" height="245" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+
+  <!-- Panel A: Brahmanda -->
+  <g transform="translate(18, 22)">
+    <rect width="190" height="202" rx="5" fill="#F6F1E6" stroke="#DFD5C3" stroke-width="0.9"/>
+    <text x="95" y="22" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#7A5C3E" letter-spacing="0.5">A · BRAHMĀṆḌA</text>
+    <text x="95" y="36" font-family="'Avenir Next', sans-serif" font-size="8.5" text-anchor="middle" fill="#4A4A4A">Esfera universal</text>
+
+    <circle cx="95" cy="106" r="56" fill="#E8DFCE" stroke="#1E2430" stroke-width="1.6"/>
+    <circle cx="95" cy="106" r="61" fill="none" stroke="#B88A44" stroke-width="0.9" stroke-dasharray="3 2"/>
+    <ellipse cx="95" cy="106" rx="54" ry="11" fill="#B88A44" opacity="0.55" stroke="#7A5C3E" stroke-width="0.9"/>
+    <ellipse cx="95" cy="106" rx="18" ry="4" fill="#1E2430" opacity="0.35"/>
+
+    <text x="95" y="178" font-family="'Avenir Next', sans-serif" font-size="8.5" font-weight="600" text-anchor="middle" fill="#1E2430">Ø 500 millones de yojanas</text>
+    <text x="95" y="191" font-family="'Avenir Next', sans-serif" font-size="7.9" text-anchor="middle" fill="#555">«Huevo cósmico» esférico</text>
+  </g>
+
+  <!-- Arrow A -> B -->
+  <g stroke="#B88A44" stroke-width="1.5" fill="none">
+    <line x1="212" y1="122" x2="221" y2="122"/>
+    <polyline points="217,118 221,122 217,126"/>
+  </g>
+
+  <!-- Panel B: Bhu-mandala -->
+  <g transform="translate(225, 22)">
+    <rect width="190" height="202" rx="5" fill="#F6F1E6" stroke="#DFD5C3" stroke-width="0.9"/>
+    <text x="95" y="22" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#7A5C3E" letter-spacing="0.5">B · BHŪ-MAṆḌALA</text>
+    <text x="95" y="36" font-family="'Avenir Next', sans-serif" font-size="8.5" text-anchor="middle" fill="#4A4A4A">Disco circular plano</text>
+
+    <!-- Concentric 7 dvipas & oceans -->
+    <circle cx="95" cy="106" r="55" fill="none" stroke="#1E2430" stroke-width="2.2"/>
+    <circle cx="95" cy="106" r="47" fill="#E6DAC2" stroke="#3B5B6D" stroke-width="1.5"/>
+    <circle cx="95" cy="106" r="39" fill="#EFE7D6" stroke="#3B5B6D" stroke-width="1.3"/>
+    <circle cx="95" cy="106" r="31" fill="#E6DAC2" stroke="#3B5B6D" stroke-width="1.2"/>
+    <circle cx="95" cy="106" r="23" fill="#EFE7D6" stroke="#3B5B6D" stroke-width="1.1"/>
+    <circle cx="95" cy="106" r="15" fill="#D5E1E8" stroke="#3B5B6D" stroke-width="1"/>
+    <circle cx="95" cy="106" r="8" fill="#B88A44" stroke="#7A5C3E" stroke-width="0.9"/>
+    <circle cx="95" cy="106" r="2" fill="#1E2430"/>
+    <!-- Tiny Lokāloka label -->
+    <line x1="138" y1="71" x2="152" y2="57" stroke="#1E2430" stroke-width="0.8"/>
+    <text x="155" y="56" font-family="'Avenir Next', sans-serif" font-size="6.8" fill="#1E2430" font-weight="600">Lokāloka</text>
+
+    <text x="95" y="178" font-family="'Avenir Next', sans-serif" font-size="8.5" font-weight="600" text-anchor="middle" fill="#1E2430">7 islas y 7 océanos concéntricos</text>
+    <text x="95" y="191" font-family="'Avenir Next', sans-serif" font-size="7.9" text-anchor="middle" fill="#555">Plano medio (~4.000 M millas)</text>
+  </g>
+
+  <!-- Arrow B -> C -->
+  <g stroke="#B88A44" stroke-width="1.5" fill="none">
+    <line x1="419" y1="122" x2="428" y2="122"/>
+    <polyline points="424,118 428,122 424,126"/>
+  </g>
+
+  <!-- Panel C: Bhu-gola -->
+  <g transform="translate(432, 22)">
+    <rect width="190" height="202" rx="5" fill="#F6F1E6" stroke="#DFD5C3" stroke-width="0.9"/>
+    <text x="95" y="22" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#7A5C3E" letter-spacing="0.5">C · BHŪ-GOLA</text>
+    <text x="95" y="36" font-family="'Avenir Next', sans-serif" font-size="8.5" text-anchor="middle" fill="#4A4A4A">Nuestra Tierra física</text>
+
+    <circle cx="95" cy="106" r="46" fill="#3B5B6D" opacity="0.2" stroke="#1E2430" stroke-width="1.6"/>
+    <!-- Latitude/longitude lines -->
+    <ellipse cx="95" cy="106" rx="46" ry="13" fill="none" stroke="#3B5B6D" stroke-width="0.8" stroke-dasharray="3 2"/>
+    <ellipse cx="95" cy="106" rx="20" ry="46" fill="none" stroke="#3B5B6D" stroke-width="0.7" opacity="0.7"/>
+    <!-- Stylized continents -->
+    <path d="M74,80 Q92,75 104,88 Q112,96 102,107 Q94,112 90,124 Q82,121 79,109 Q70,96 74,80 Z" fill="#8C6A4A" opacity="0.65"/>
+    <path d="M111,115 Q122,113 127,122 Q123,131 114,129 Q109,124 111,115 Z" fill="#8C6A4A" opacity="0.65"/>
+    <!-- Axis ticks -->
+    <line x1="95" y1="53" x2="95" y2="60" stroke="#7A5C3E" stroke-width="1.2"/>
+    <line x1="95" y1="152" x2="95" y2="159" stroke="#7A5C3E" stroke-width="1.2"/>
+    <!-- Dimension callout -->
+    <text x="95" y="166" font-family="'Avenir Next', sans-serif" font-size="7.1" text-anchor="middle" fill="#7A5C3E">Achatamiento polar: 0,33%</text>
+
+    <text x="95" y="178" font-family="'Avenir Next', sans-serif" font-size="8.5" font-weight="600" text-anchor="middle" fill="#1E2430">Esferoide oblato (~12.742 km)</text>
+    <text x="95" y="191" font-family="'Avenir Next', sans-serif" font-size="7.9" text-anchor="middle" fill="#555">Situada en Bhārata-varṣa</text>
+  </g>
+</svg>
+    <figcaption><strong>Figura 2.1.</strong> Las tres escalas: (A) la esfera del universo (<em>brahmāṇḍa</em>), (B) el disco horizontal plano de Bhū-maṇḍala y (C) nuestra Tierra esférica (<em>bhū-gola</em>) dentro de Bhārata-varṣa.</figcaption>
+  </figure>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">1. Brahmāṇḍa: el huevo esférico</h2>
+    <p class="first-para"><span class="dc">G</span>ran parte del debate actual nace de usar la palabra «Tierra» para tres cosas distintas. La primera es <em>brahmāṇḍa</em>, literalmente «huevo de Brahmā»: una esfera hueca de <strong>500 millones de <em>yojanas</em></strong> de diámetro interior (~4.000 millones de millas, tomando 1 <em>yojana</em> ≈ 8 millas o 12,9 km en los libros de Śrīla Prabhupāda).</p>
+    <h2>2. Bhū-maṇḍala: el disco horizontal</h2>
+    <p>En sánscrito, <em>maṇḍala</em> significa círculo, anillo o disco. Bhū-maṇḍala es un plano horizontal con forma de flor de loto situado a media altura de la esfera universal. En SB 5.16.5, su isla central, Jambūdvīpa, se describe como <em>samavartulo yathā puṣkara-patram</em> («redonda como la hoja de una flor de loto»).</p>
+    <p>Alrededor de Jambūdvīpa se alternan <strong>siete islas concéntricas (<em>dvīpas</em>) y siete océanos</strong>: agua salada, jugo de caña, licor, <em>ghee</em>, leche, yogur y agua dulce. Más allá del último océano se extiende una tierra dorada brillante como un espejo (SB 5.20.35), cerrada por la cordillera circular de <strong>Lokāloka</strong>, a <strong>125 millones de <em>yojanas</em></strong> desde Sumeru (SB 5.20.38), que marca el límite de la luz solar.</p>
+    <h2>3. Bhū-gola: nuestro planeta físico</h2>
+    <p>A diferencia de <em>maṇḍala</em> (disco), <strong><em>gola</em> significa esfera o globo</strong>. En SB 5.20.38 el término <em>bhū-gola</em> designa la esfera universal ligada a Bhū-maṇḍala; en la astronomía védica clásica (<em>Sūrya-siddhānta</em>, cap. 12, <em>Bhūgolādhyāya</em>) nombra directamente a <strong>nuestro planeta Tierra</strong> como una esfera suspendida en el espacio.</p>
+    <p>Geodésicamente, el achatamiento polar de apenas <strong>0,33 %</strong> debido al efecto centrífugo es imperceptible a simple vista desde el espacio: la diferencia entre el diámetro ecuatorial y el polar es de solo 42 km en una esfera de ~12.742 km.</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 24%">Término</th>
+        <th style="width: 19%">Forma</th>
+        <th style="width: 25%">Escala aproximada</th>
+        <th style="width: 32%">Qué designa</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Brahmāṇḍa</strong></td>
+        <td>Esfera</td>
+        <td>Ø 500 M de <em>yojanas</em></td>
+        <td>Interior completo del universo material.</td>
+      </tr>
+      <tr>
+        <td><strong>Bhū-maṇḍala</strong></td>
+        <td>Disco plano</td>
+        <td>~4.000 M de millas</td>
+        <td>Plano medio del sistema planetario (comparable a la eclíptica).</td>
+      </tr>
+      <tr>
+        <td><strong>Bhū-gola (Tierra)</strong></td>
+        <td>Esferoide oblato</td>
+        <td>Ø ~12.742 km (0,33 %)</td>
+        <td>El planeta físico en el que caminamos, dentro de Bhārata-varṣa.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>El margen libre según Viśvanātha Cakravartī Ṭhākura (SB 5.20.38):</strong> en su comentario sánscrito (verso citado íntegro en la Entrada 8), calcula que el disco completo de Bhū-maṇḍala mide algo menos de 500 millones de <em>yojanas</em> y deja un espacio vacío de <strong>17 <em>lakhs</em> (1,7 millones de <em>yojanas</em>)</strong> en cada dirección entre el borde del disco y la pared del huevo cósmico. Así resulta concebible que Ananta Śeṣa sostenga el disco y que Varāhadeva lo rescate tras sumergirse.</li>
+      <li><strong>Referencia moderna en SB 5.16.1:</strong> en el significado de ese verso, Śrīla Prabhupāda toma la distancia Tierra-Sol (93 millones de millas / 150 millones de km) como referencia aproximada para ilustrar el radio de Bhū-maṇḍala hasta donde llega la luz solar.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-cols">
+      <div class="text-quote">
+        <p>«El sistema planetario conocido como Bhū-maṇḍala tiene la forma de una flor de loto, y sus siete islas son como el verticilo de esa flor. En el centro de ese verticilo está la isla de Jambūdvīpa, que mide un millón de yojanas [unos trece millones de kilómetros] de largo y de ancho. Jambūdvīpa es redonda como la hoja de una flor de loto.»</p>
+        <p class="cite">SB 5.16.5 · <a href="https://vedabase.cc/es/sb/5/16/5/">vedabase.cc/es/sb/5/16/5/</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«Del mismo modo que el monte Sumeru está rodeado por Jambūdvīpa, Jambūdvīpa también está rodeada por un océano de agua salada. Jambūdvīpa tiene una anchura de 100 000 yojanas [1 290 000 kilómetros]; esa misma es también la anchura del océano de agua salada. Así como el foso que rodea un fortín está a veces rodeado por un bosque ajardinado, el océano de agua salada que rodea a Jambūdvīpa está rodeado a su vez por Plakṣadvīpa. Plakṣadvīpa es el doble de ancha que el océano de agua salada, o en otras palabras, su anchura es de 200 000 yojanas [2 580 000 kilómetros].»</p>
+        <p class="cite">SB 5.20.2 · <a href="https://vedabase.cc/es/sb/5/20/2/">vedabase.cc/es/sb/5/20/2/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> Universo esférico (<em>brahmāṇḍa</em>) → disco circular plano (<em>Bhū-maṇḍala</em>) → planeta esférico (<em>bhū-gola</em>) dentro de Bhārata-varṣa.</p>
+    <p><strong>2.</strong> El término <em>maṇḍala</em> indica disco y el término <em>gola</em> indica esfera; confundir las escalas produce el falso choque entre «plana» y «redonda».</p>
+    <p><strong>3.</strong> Viśvanātha Cakravartī Ṭhākura explica con cifras exactas cómo encaja el disco dentro de la esfera dejando margen en los bordes.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 3 -->
+<section class="entry" id="e3">
+  <div class="entry-kicker">Geografía sagrada · Entrada 3</div>
+  <h1 class="entry-title">Dónde vivimos: Jambūdvīpa y Bhārata-varṣa</h1>
+  <p class="entry-subtitle">Las nueve regiones de la isla central y por qué los semidioses desean nacer aquí</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 5.4.9, 5.16.7, 5.19.20–21</p>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Dónde está nuestro lugar dentro de Bhū-maṇḍala?</p>
+        <p class="qa-a">En <strong>Bhārata-varṣa</strong>, la región meridional de Jambūdvīpa (la isla central), situada al sur de la cordillera del Himālaya.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Qué hay en los otros ocho varṣas?</p>
+        <p class="qa-a">«Cielos terrenales» (<em>bhauma-svarga</em> o <em>bhoga-bhūmi</em>): vidas de miles de años, salud estable y disfrute de méritos piadosos pasados.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Por qué es especial Bhārata-varṣa?</p>
+        <p class="qa-a">Es el único <em>karma-kṣetra</em> (campo de acción): la vida es breve y alterna placer y dificultad, lo que impulsa a practicar <em>bhakti-yoga</em> y salir del <em>saṁsāra</em>.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Por qué hoy Bhārata-varṣa se refiere solo a la India?</p>
+        <p class="qa-a">Śrīla Prabhupāda explica en SB 5.4.9 que antiguamente designaba todo el planeta; con el tiempo se redujo a la península india entre los Himalayas y el cabo Comorín.</p>
+      </div>
+    </div>
+  </div>
+
+  <figure class="svg-fig">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 448">
+  <defs>
+    <clipPath id="jambuClip">
+      <circle cx="240" cy="233" r="184"/>
+    </clipPath>
+  </defs>
+
+  <rect width="640" height="448" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="22" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">MAPA CENITAL DE JAMBŪDVĪPA (100.000 YOJANAS)</text>
+
+  <!-- Saltwater ocean halo -->
+  <circle cx="240" cy="233" r="193" fill="#D5E1E8" stroke="#3B5B6D" stroke-width="1.2" opacity="0.9"/>
+  <!-- Jambudvipa disc -->
+  <circle cx="240" cy="233" r="184" fill="#F4ECDA" stroke="#1E2430" stroke-width="1.8"/>
+
+  <g clip-path="url(#jambuClip)">
+    <!-- Highlight Bharata-varsa at bottom -->
+    <rect x="40" y="358" width="400" height="70" fill="#B88A44" opacity="0.32"/>
+    <!-- Highlight Ilavrta at center -->
+    <rect x="160" y="188" width="160" height="90" fill="#EFE0BF" opacity="0.85"/>
+
+    <!-- Horizontal mountain ranges (west-east) -->
+    <!-- North: Srngavan, Sveta, Nila -->
+    <rect x="40" y="106" width="400" height="10" fill="#8C6A4A" opacity="0.72"/>
+    <rect x="40" y="146" width="400" height="10" fill="#8C6A4A" opacity="0.72"/>
+    <rect x="40" y="186" width="400" height="10" fill="#7A5C3E" opacity="0.85"/>
+    <!-- South: Nisadha, Hemakuta, Himalaya -->
+    <rect x="40" y="270" width="400" height="10" fill="#7A5C3E" opacity="0.85"/>
+    <rect x="40" y="310" width="400" height="10" fill="#8C6A4A" opacity="0.72"/>
+    <rect x="40" y="350" width="400" height="11" fill="#3B5B6D" opacity="0.92"/>
+
+    <!-- Vertical mountain ranges (Malyavan west, Gandhamadana east between Nila & Nisadha) -->
+    <rect x="158" y="196" width="10" height="74" fill="#7A5C3E" opacity="0.82"/>
+    <rect x="312" y="196" width="10" height="74" fill="#7A5C3E" opacity="0.82"/>
+
+    <!-- Mount Sumeru -->
+    <polygon points="240,207 258,218 258,248 240,259 222,248 222,218" fill="#C9963B" stroke="#5A4024" stroke-width="1.2"/>
+    <polygon points="240,216 250,222 250,244 240,250 230,244 230,222" fill="#E6C374" stroke="#7A5C3E" stroke-width="0.7"/>
+    <circle cx="240" cy="233" r="3" fill="#5A4024"/>
+  </g>
+
+  <!-- Labels inside Jambudvipa -->
+  <g font-family="'Avenir Next', sans-serif" text-anchor="middle" fill="#1E2430">
+    <!-- North varsas -->
+    <text x="240" y="90" font-size="10" font-weight="600">Kuru-varṣa</text>
+    <text x="240" y="132" font-size="9.5" font-weight="600">Hiraṇmaya-varṣa</text>
+    <text x="240" y="172" font-size="9.5" font-weight="600">Ramyaka-varṣa</text>
+
+    <!-- North mountain labels -->
+    <text x="240" y="114.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Śṛṅgavān</text>
+    <text x="240" y="154.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Śveta</text>
+    <text x="240" y="194.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Nīla</text>
+
+    <!-- Center row -->
+    <text x="112" y="231" font-size="9.5" font-weight="600">Ketumāla-</text>
+    <text x="112" y="243" font-size="9.5" font-weight="600">varṣa</text>
+    <text x="368" y="231" font-size="9.5" font-weight="600">Bhadrāśva-</text>
+    <text x="368" y="243" font-size="9.5" font-weight="600">varṣa</text>
+
+    <text x="240" y="209" font-size="8.6" font-weight="700" fill="#5A4024">Ilāvṛta-varṣa</text>
+    <text x="240" y="266" font-size="8" font-weight="700" fill="#5A4024">Sumeru</text>
+
+    <!-- Side range vertical labels -->
+    <text x="163" y="233" font-size="7.2" fill="#FBF8F2" font-weight="700" transform="rotate(-90 163 233)">Mālyavān</text>
+    <text x="317" y="233" font-size="7.2" fill="#FBF8F2" font-weight="700" transform="rotate(90 317 233)">Gandhamādana</text>
+
+    <!-- South mountain labels -->
+    <text x="240" y="278.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Niṣadha</text>
+    <text x="240" y="318.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Hemakūṭa</text>
+    <text x="240" y="358.8" font-size="7.6" fill="#FBF8F2" font-weight="700">Himālaya (10.000 yojanas)</text>
+
+    <!-- South varsas -->
+    <text x="240" y="299" font-size="9.5" font-weight="600">Hari-varṣa</text>
+    <text x="240" y="339" font-size="9.5" font-weight="600">Kimpuruṣa-varṣa</text>
+    <text x="240" y="384" font-size="11" font-weight="700" fill="#1E2430">Bhārata-varṣa</text>
+    <text x="240" y="398" font-size="8" fill="#4A3A22">(karma-kṣetra)</text>
+  </g>
+
+  <!-- Compass directions -->
+  <g font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" fill="#3B5B6D" text-anchor="middle">
+    <text x="240" y="36">N</text>
+    <text x="240" y="439">S</text>
+    <text x="36" y="236">O</text>
+    <text x="444" y="236">E</text>
+  </g>
+
+  <!-- Right panel legend -->
+  <g transform="translate(462, 56)" font-family="'Avenir Next', sans-serif" fill="#1E2430">
+    <text x="0" y="0" font-size="10.5" font-weight="700" fill="#7A5C3E">Claves del mapa</text>
+
+    <rect x="0" y="14" width="14" height="10" fill="#C9963B" stroke="#5A4024" stroke-width="0.7"/>
+    <text x="21" y="23" font-size="8.8" font-weight="600">Monte Sumeru</text>
+    <text x="21" y="35" font-size="8" fill="#4A4A4A">Altura: 100.000 yojanas</text>
+    <text x="21" y="46" font-size="8" fill="#4A4A4A">(84.000 sobre el suelo).</text>
+
+    <rect x="0" y="62" width="14" height="10" fill="#8C6A4A" opacity="0.8"/>
+    <text x="21" y="71" font-size="8.8" font-weight="600">6 cordilleras mayores</text>
+    <text x="21" y="83" font-size="8" fill="#4A4A4A">3 al norte y 3 al sur;</text>
+    <text x="21" y="94" font-size="8" fill="#4A4A4A">cada una mide 10.000 yojanas</text>
+    <text x="21" y="105" font-size="8" fill="#4A4A4A">de alto (SB 5.16.9).</text>
+
+    <rect x="0" y="121" width="14" height="10" fill="#3B5B6D"/>
+    <text x="21" y="130" font-size="8.8" font-weight="600">Himālaya</text>
+    <text x="21" y="142" font-size="8" fill="#4A4A4A">Separa Kimpuruṣa-varṣa</text>
+    <text x="21" y="153" font-size="8" fill="#4A4A4A">de Bhārata-varṣa.</text>
+
+    <rect x="0" y="170" width="14" height="10" fill="#B88A44" opacity="0.45" stroke="#B88A44" stroke-width="0.7"/>
+    <text x="21" y="179" font-size="8.8" font-weight="600">Bhārata-varṣa</text>
+    <text x="21" y="191" font-size="8" fill="#4A4A4A">Único karma-kṣetra donde</text>
+    <text x="21" y="202" font-size="8" fill="#4A4A4A">se practica bhakti para</text>
+    <text x="21" y="213" font-size="8" fill="#4A4A4A">salir del saṁsāra.</text>
+
+    <rect x="0" y="230" width="14" height="10" fill="#F4ECDA" stroke="#8C6A4A" stroke-width="0.7"/>
+    <text x="21" y="239" font-size="8.8" font-weight="600">Otros 8 varṣas</text>
+    <text x="21" y="251" font-size="8" fill="#4A4A4A">Cielos terrenales</text>
+    <text x="21" y="262" font-size="8" fill="#4A4A4A">(bhoga-bhūmi).</text>
+
+    <rect x="0" y="279" width="14" height="10" fill="#D5E1E8" stroke="#3B5B6D" stroke-width="0.7"/>
+    <text x="21" y="288" font-size="8.8" font-weight="600">Lavaṇodadhi</text>
+    <text x="21" y="300" font-size="8" fill="#4A4A4A">Océano de agua salada</text>
+    <text x="21" y="311" font-size="8" fill="#4A4A4A">que rodea la isla.</text>
+
+    <text x="0" y="344" font-size="7.7" fill="#7A5C3E" font-style="italic">1 yojana ≈ 8 millas ≈ 12,9 km</text>
+  </g>
+</svg>
+    <figcaption><strong>Figura 3.1.</strong> Mapa cenital de Jambūdvīpa con sus nueve regiones (<em>varṣas</em>), las seis cordilleras transversales, Mālyavān al oeste, Gandhamādana al este y el monte Sumeru en el centro.</figcaption>
+  </figure>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">Sumeru y las nueve regiones</h2>
+    <p class="first-para"><span class="dc">E</span>n el centro exacto de Jambūdvīpa se alza el monte dorado <strong>Sumeru</strong>, en la región de <em>Ilāvṛta-varṣa</em>. Actúa como eje del plano medio, con forma de pistilo de loto invertido (más ancho arriba que en la base) y <strong>100.000 <em>yojanas</em></strong> de altura total: 16.000 bajo tierra y 84.000 sobre la superficie (SB 5.16.7).</p>
+    <p>Seis cordilleras horizontales (de este a oeste) y dos verticales (Mālyavān al oeste y Gandhamādana al este) dividen Jambūdvīpa en <strong>nueve <em>varṣas</em></strong>: Ilāvṛta, Kuru, Hiraṇmaya, Ramyaka, Ketumāla, Bhadrāśva, Hari-varṣa, Kimpuruṣa-varṣa y Bhārata-varṣa.</p>
+    <h2>Bhoga-bhūmi frente a karma-kṣetra</h2>
+    <p>Los otros ocho <em>varṣas</em> y las demás islas de Bhū-maṇḍala son <em>bhoga-bhūmi</em> (tierra de disfrute). Allí se consumen buenos méritos pasados sin que se cree fácilmente karma nuevo ni surja urgencia por liberarse del ciclo de nacimientos y muertes.</p>
+    <p>Solo en <strong>Bhārata-varṣa</strong> (<em>karma-kṣetra</em>) la vida humana combina brevedad, placer y sufrimiento. En el verso anterior a la alabanza de los semidioses (SB 5.19.20), el <em>Bhāgavatam</em> precisa el método: cortar el nudo de la ignorancia mediante la asociación con devotos puros y el servicio al Señor Vāsudeva.</p>
+  </div>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>Una raíz gigantesca:</strong> según SB 5.16.7, de las 100.000 <em>yojanas</em> de altura de Sumeru (1.290.000 km), <strong>16.000 <em>yojanas</em> (205.000 km)</strong> están enterradas dentro de la Tierra y 84.000 (1.080.000 km) sobresalen.</li>
+      <li><strong>Origen del nombre Bhārata:</strong> el planeta recibió ese nombre en honor al rey devoto Bharata, el mayor de los cien hijos de Ṛṣabhadeva (SB 5.4.9).</li>
+      <li><strong>Cita de Caitanya Mahāprabhu:</strong> en ese mismo significado (SB 5.4.9), Śrīla Prabhupāda cita <em>Cc. Ādi 9.41</em> sobre hacer de la vida humana un éxito y trabajar por el beneficio de todas las personas.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-cols">
+      <div class="text-quote">
+        <p>«Una de esas divisiones o varṣas recibe el nombre de Ilāvṛta; está situada en el centro del verticilo del loto. En Ilāvṛta-varṣa se encuentra el monte Sumeru, que está hecho de oro. El monte Sumeru es como el pistilo del loto del sistema planetario Bhū-maṇḍala. Su altura es igual a la anchura de Jambūdvīpa, es decir, 100 000 yojanas [1 290 000 kilómetros]. De esa cifra, 16 000 yojanas [205 000 kilómetros] están dentro de la Tierra; por lo tanto, la altura de la montaña sobre la superficie de la Tierra es de 84 000 yojanas [1 080 000 kilómetros].»</p>
+        <p class="cite">SB 5.16.7 · <a href="https://vedabase.cc/es/sb/5/16/7/">vedabase.cc/es/sb/5/16/7/</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«Puesto que la forma humana de vida es la posición sublime desde la que se puede alcanzar la iluminación espiritual, todos los semidioses del cielo hablan de este modo: ¡Qué afortunados son los seres humanos que han nacido en la región de Bhārata-varṣa! En el pasado deben de haber realizado austeridades y actividades piadosas, o la Suprema Personalidad de Dios en persona debe de haberse sentido complacido con ellos. De lo contrario, ¿cómo podrían ocuparse en tantas variedades de servicio devocional? En cuanto a nosotros, los semidioses, solo nos queda aspirar a nacer como seres humanos en Bhārata-varṣa y de ese modo poder realizar servicio devocional; pero esos seres humanos ya lo han logrado.»</p>
+        <p class="cite">SB 5.19.21 · <a href="https://vedabase.cc/es/sb/5/19/21/">vedabase.cc/es/sb/5/19/21/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> Vivimos en Bhārata-varṣa, en el extremo sur de Jambūdvīpa, lejos del lujo estático de los otros ocho <em>varṣas</em>.</p>
+    <p><strong>2.</strong> La brevedad y las dificultades de la vida aquí hacen posible practicar <em>bhakti-yoga</em>, algo que incluso los semidioses envidian sanamente.</p>
+    <p><strong>3.</strong> Antiguamente todo el planeta se llamaba Bhārata-varṣa; el principio espiritual aplica hoy a cualquier ser humano.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 4 -->
+<section class="entry" id="e4">
+  <div class="entry-kicker">Escalas · Entrada 4</div>
+  <h1 class="entry-title">Cómo están conectados los dos Himalayas</h1>
+  <p class="entry-subtitle">El Himālaya cósmico de diez mil yojanas y la cordillera de la frontera norte de la India</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 5.4.9, 5.16.9–10, 5.17.9, 5.19.16–18 · 770705dcvrn</p>
+
+  <figure class="hero-fig compact">
+    <img src="file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/ch3_himalayas.jpg" alt="Picos nevados del Himalaya bajo constelaciones con un río sagrado descendiendo hacia el valle">
+    <figcaption>Los Himalayas terrestres: umbral visible de Bhārata-varṣa y punto de descenso de las aguas sagradas.</figcaption>
+  </figure>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Son dos lugares distintos o el mismo?</p>
+        <p class="qa-a">No son dos lugares ajenos, sino dos escalas (una cósmica/sutil y otra terrestre/visible) de la misma frontera geográfica sagrada.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Cómo los conecta el propio Bhāgavatam?</p>
+        <p class="qa-a">Con tres puentes directos: el descenso del Ganges (<em>Alakanandā</em>) hasta Gaṅgā-sāgara y Prayāga, los ríos y montañas reales de la India (SB 5.19.16–18) y la definición actual en SB 5.4.9.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Por qué medimos 8,85 km y no 129.000 km?</p>
+        <p class="qa-a">Por dos claves complementarias: el límite de percepción tridimensional en <em>Kali-yuga</em> (SB 5.16.10) y la proyección entre escalas de mapas purāṇicos.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Se puede verificar con instrumentos humanos?</p>
+        <p class="qa-a">Śrīla Prabhupāda responde en SB 5.16.10 que nuestro conocimiento experimental no puede certificar ni refutar las medidas dadas por Śukadeva Gosvāmī.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">El contraste de escala</h2>
+    <p class="first-para"><span class="dc">E</span>n el <em>Bhāgavata Purāṇa</em> (SB 5.16.9), al sur de Ilāvṛta-varṣa se extienden de este a oeste tres grandes cordilleras: <strong>Niṣadha, Hemakūṭa e Himālaya</strong>. Cada una mide <strong>10.000 <em>yojanas</em></strong> (~80.000 millas / ~129.000 km de altura, unas diez veces el diámetro de la Tierra) y delimita Hari-varṣa, Kimpuruṣa-varṣa y Bhārata-varṣa.</p>
+    <p>En la geografía física actual, los Himalayas de la frontera norte de la India tienen unos <strong>2.400 km de longitud</strong> y una altura máxima de <strong>8,85 km</strong> (Everest).</p>
+    <h2>Tres enlaces textuales directos</h2>
+    <p>El propio <em>Bhāgavatam</em> evita tratar al Himālaya cósmico como una fábula desconectada de la India real:</p>
+    <ul>
+      <li><strong>El curso del Ganges (SB 5.17.9):</strong> la rama <em>Alakanandā</em> desciende desde Brahmapurī (junto a Meru), cae sobre las cumbres de Hemakūṭa e Himakūṭa (Himālaya), cruza Bhārata-varṣa y desemboca en el océano de agua salada al sur. En el significado, Śrīla Prabhupāda identifica esa desembocadura con <strong>Gaṅgā-sāgara</strong> (bahía de Bengala) y cita <strong>Prayāga</strong> como encuentro con el Yamunā.</li>
+      <li><strong>Montañas y ríos reales (SB 5.19.16–18):</strong> dentro de ese mismo Bhārata-varṣa nombra lugares trazables en cualquier mapa actual: <strong>Govardhana, Vindhya, Sahya, Citrakūṭa, Veṅkaṭa, Mahendra</strong> y ríos como <strong>Yamunā, Godāvarī, Narmadā, Kāverī, Sarayū, Sarasvatī, Brahmaputra y Sindhu</strong>.</li>
+      <li><strong>Reducción histórica del término (SB 5.4.9, significado):</strong> <em>«En el momento actual, Bhārata-bhūmi, o Bhārata-varṣa, es una pequeña extensión de tierra que va desde las montañas Himalayas hasta el cabo Comorín.»</em></li>
+    </ul>
+    <h2>Dos claves para entender la conexión</h2>
+    <h3>1. Percepción multidimensional (Śrīla Prabhupāda)</h3>
+    <p>En SB 5.16.10, Śrīla Prabhupāda subraya que Bhū-maṇḍala no es solo la corteza física que miden nuestros sentidos limitados, sino un plano completo con regiones (Kimpuruṣa, Hari-varṣa, Ilāvṛta-varṣa) habitadas por seres de longevidad y percepción semidivinas. Nuestros sentidos actuales solo registran la franja terrestre de Bhārata-varṣa y sus Himalayas físicos; las 10.000 <em>yojanas</em> pertenecen al plano completo, fuera de la medición empírica ordinaria.</p>
+    <h3>2. Proyección fractal / correspondencia de escalas</h3>
+    <p>En los estudios de cosmología purāṇica (Sadāpūta dāsa / Richard L. Thompson), el mapa de Jambūdvīpa y el mapa de la India se reflejan en escalas distintas, como una proyección del plano mayor sobre el menor. Así, los Himalayas de la frontera india (con sitios sagrados como <strong>Badarikāśrama, Gaṅgotrī y Kailāsa</strong>) actúan como contraparte física local y umbral visible de la barrera cósmica que separa el plano humano de los <em>varṣas</em> celestiales al norte.</p>
+  </div>
+
+  <figure class="svg-fig compact">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 315">
+  <rect width="640" height="315" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="24" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">EL HIMĀLAYA EN DOS ESCALAS CONECTADAS POR EL GANGES</text>
+
+  <!-- TOP PANEL: Cosmic Scale -->
+  <g transform="translate(20, 40)">
+    <rect width="600" height="112" rx="5" fill="#F4ECDA" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="16" y="20" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" fill="#7A5C3E">ESCALA CÓSMICA · JAMBŪDVĪPA (SB 5.16.9 y SB 5.17.9)</text>
+
+    <!-- Mountain profiles -->
+    <line x1="22" y1="92" x2="578" y2="92" stroke="#7A5C3E" stroke-width="1.2"/>
+    <!-- Meru -->
+    <polygon points="48,92 66,34 86,34 104,92" fill="#C9963B" stroke="#5A4024" stroke-width="1"/>
+    <text x="76" y="105" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" text-anchor="middle" fill="#1E2430">Meru / Brahmapurī</text>
+    <!-- Hemakuta -->
+    <polygon points="175,92 212,48 249,92" fill="#8C6A4A" opacity="0.85" stroke="#5A4024" stroke-width="0.9"/>
+    <text x="212" y="105" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="600" text-anchor="middle" fill="#1E2430">Hemakūṭa</text>
+    <!-- Himalaya / Himakuta -->
+    <polygon points="295,92 336,44 377,92" fill="#3B5B6D" opacity="0.88" stroke="#1E2430" stroke-width="0.9"/>
+    <polygon points="325,57 336,44 347,57 341,54 336,58 331,54" fill="#FBF8F2" opacity="0.9"/>
+    <text x="336" y="105" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" text-anchor="middle" fill="#1E2430">Himālaya (~128.000 km)</text>
+
+    <!-- Alakananda (Ganges) flowing path -->
+    <path d="M84,36 C135,34 170,40 212,48 C258,56 290,42 336,44 C382,46 410,88 468,90 L562,90" fill="none" stroke="#2F6E8E" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="458" y="80" font-family="'Avenir Next', sans-serif" font-size="8.2" font-weight="700" text-anchor="middle" fill="#2F6E8E">Alakanandā (Ganges)</text>
+    <text x="530" y="105" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="600" text-anchor="middle" fill="#1E2430">Océano salado</text>
+    <text x="430" y="54" font-family="'Avenir Next', sans-serif" font-size="8.2" font-weight="600" fill="#7A5C3E">Bhārata-varṣa</text>
+    <text x="272" y="82" font-family="'Avenir Next', sans-serif" font-size="7.3" text-anchor="middle" fill="#5A4024">Kimpuruṣa</text>
+  </g>
+
+  <!-- Vertical bridge arrows -->
+  <g stroke="#B88A44" stroke-width="1.3" stroke-dasharray="3 2">
+    <line x1="356" y1="154" x2="356" y2="177"/>
+    <line x1="488" y1="154" x2="488" y2="177"/>
+  </g>
+  <rect x="245" y="157" width="150" height="16" rx="8" fill="#B88A44"/>
+  <text x="320" y="168.5" font-family="'Avenir Next', sans-serif" font-size="7.6" font-weight="700" text-anchor="middle" fill="#FBF8F2">Correspondencia y percepción</text>
+
+  <!-- BOTTOM PANEL: Terrestrial India Scale -->
+  <g transform="translate(20, 180)">
+    <rect width="600" height="114" rx="5" fill="#EFF3F5" stroke="#CBD5DC" stroke-width="1"/>
+    <text x="16" y="20" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" fill="#3B5B6D">ESCALA TERRESTRE ACTUAL · INDIA (SB 5.4.9, SB 5.19.16–18)</text>
+
+    <!-- Baseline -->
+    <line x1="22" y1="92" x2="578" y2="92" stroke="#3B5B6D" stroke-width="1.2"/>
+
+    <!-- Physical Himalayas (much smaller visual symbol with annotation) -->
+    <polygon points="80,92 106,52 132,92" fill="#3B5B6D" opacity="0.88"/>
+    <polygon points="116,92 140,60 164,92" fill="#3B5B6D" opacity="0.72"/>
+    <polygon points="97,66 106,52 115,66 110,63 106,66 102,63" fill="#FBF8F2"/>
+    <text x="122" y="45" font-family="'Avenir Next', sans-serif" font-size="8.2" font-weight="700" text-anchor="middle" fill="#1E2430">Himalayas (8,85 km · Everest)</text>
+    <text x="122" y="106" font-family="'Avenir Next', sans-serif" font-size="7.7" text-anchor="middle" fill="#4A4A4A">Badarikāśrama · Gaṅgotrī</text>
+
+    <!-- River across northern plain -->
+    <path d="M126,64 C162,74 202,88 265,88 L430,88" fill="none" stroke="#2F6E8E" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="265" cy="88" r="3.4" fill="#1E2430"/>
+    <text x="265" y="77" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#1E2430">Prayāga</text>
+    <text x="265" y="106" font-family="'Avenir Next', sans-serif" font-size="7.4" text-anchor="middle" fill="#4A4A4A">(Ganges + Yamunā)</text>
+
+    <circle cx="430" cy="88" r="3.4" fill="#2F6E8E"/>
+    <text x="430" y="77" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#2F6E8E">Gaṅgā-sāgara</text>
+    <text x="430" y="106" font-family="'Avenir Next', sans-serif" font-size="7.4" text-anchor="middle" fill="#4A4A4A">Bahía de Bengala</text>
+
+    <!-- Cape Comorin -->
+    <path d="M498,92 L544,92" stroke="#8C6A4A" stroke-width="3"/>
+    <circle cx="536" cy="88" r="3.4" fill="#7A5C3E"/>
+    <text x="530" y="77" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#7A5C3E">Cabo Comorín</text>
+    <text x="530" y="106" font-family="'Avenir Next', sans-serif" font-size="7.3" text-anchor="middle" fill="#4A4A4A">Extremo sur de India</text>
+
+    <!-- Note box right-top -->
+    <text x="578" y="42" font-family="'Avenir Next', sans-serif" font-size="7.7" text-anchor="end" fill="#4A4A4A">El mismo texto nombra Govardhana, Vindhya,</text>
+    <text x="578" y="53" font-family="'Avenir Next', sans-serif" font-size="7.7" text-anchor="end" fill="#4A4A4A">Yamunā, Godāvarī, Narmadā, Kāverī y Sindhu.</text>
+  </g>
+</svg>
+    <figcaption><strong>Figura 4.1.</strong> Conexión entre el Himālaya cósmico de Jambūdvīpa (arriba) y los Himalayas terrestres de la frontera india (abajo), unidos por el descenso de la rama Alakanandā del Ganges hacia Gaṅgā-sāgara.</figcaption>
+  </figure>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>Observación aérea en 1977 (770705dcvrn):</strong> al discutir el Himalaya en Vṛndāvana el 5 de julio de 1977, Śrīla Prabhupāda señaló que los aviones comerciales vuelan a 30.000–40.000 pies y aun así evitan cruzar directamente las zonas más altas del Himalaya debido a las turbulencias y accidentes.</li>
+      <li><strong>Proporción exacta 1 a 10:</strong> el Himālaya cósmico mide 10.000 <em>yojanas</em> de altura, exactamente una décima parte de las 100.000 <em>yojanas</em> del monte central Sumeru.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-cols">
+      <div class="text-quote">
+        <p>«De la misma manera, al sur de Ilāvṛta-varṣa hay tres montañas que se extienden de este a oeste y que, de norte a sur, reciben los nombres de Niṣadha, Hemakūṭa e Himālaya. Cada una de ellas mide 10 000 yojanas [129 000 kilómetros] de altura. Marcan los límites de los tres varṣas denominados Hari-varṣa, Kimpuruṣa-varṣa y Bhārata-varṣa [India].»</p>
+        <p class="cite">SB 5.16.9 · <a href="https://vedabase.cc/es/sb/5/16/9/">vedabase.cc/es/sb/5/16/9/</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«Las dimensiones que se han dado en estos versos, como 10 000 y 100 000 <em>yojanas,</em> deben considerarse correctas, pues proceden de Śukadeva Gosvāmī. Con nuestro conocimiento experimental no podemos certificar ni desmentir las afirmaciones del <em>Śrīmad-Bhāgavatam.</em> Simplemente debemos escuchar esas afirmaciones de labios de las autoridades.»</p>
+        <p class="cite">SB 5.16.10, significado · <a href="https://vedabase.cc/es/sb/5/16/10/">vedabase.cc/es/sb/5/16/10/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> El propio texto enlaza el Himālaya cósmico con la India real mediante el Ganges (<em>Alakanandā</em> hasta Gaṅgā-sāgara), ríos y montañas reales (SB 5.19.16–18) y SB 5.4.9.</p>
+    <p><strong>2.</strong> La diferencia de tamaño (129.000 km frente a 8,85 km) responde al límite de percepción multidimensional en <em>Kali-yuga</em> y a la proyección entre escalas.</p>
+    <p><strong>3.</strong> Los Himalayas físicos son la manifestación terrestre y visible (y el umbral sagrado) de la cordillera cósmica del Canto 5.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 5 -->
+<section class="entry" id="e5">
+  <div class="entry-kicker">Aguas, polos e inclinación · Entrada 5</div>
+  <h1 class="entry-title">Ananta Śeṣa, las dos aguas, polos e inclinación</h1>
+  <p class="entry-subtitle">Qué océano rodea Jambūdvīpa, cómo sostiene Śeṣa el cosmos y por qué hay seis meses de sol polar</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 5.20.2, 5.21.4, 5.21.8–9, 5.24.7, 5.25.1–2 · Sūrya-siddhānta</p>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Flota la Tierra cerca del agua cósmica?</p>
+        <p class="qa-a">Flota en el espacio por la energía del Señor (BG 15.13), pero hay dos aguas distintas: el océano salado <em>Lavaṇodadhi</em> en el plano medio y el Océano Garbhodaka 100.000 <em>yojanas</em> más abajo.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Ananta Śeṣa sostiene a Bhū-maṇḍala directamente o flota sobre Él?</p>
+        <p class="qa-a">Ambas cosas, porque Su sostén es energético (<em>Saṅkarṣaṇa</em>), no mecánico como una mesa: SB 5.25.1 Lo sitúa 30.000 <em>yojanas</em> bajo Pātāla, y SB 5.25.2 dice que todo descansa sobre una sola capucha.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿No les llega el Sol a los polos porque la Tierra no se mueve?</p>
+        <p class="qa-a">No. A ambos polos SÍ les llega el Sol durante seis meses seguidos, seguidos de seis meses de noche. La causa es la inclinación relativa de ~23,5°.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Está inclinada bhū-gola?</p>
+        <p class="qa-a">El ángulo entre el ecuador y el recorrido anual del Sol es siempre ~23,5°. Si pones el eje vertical se inclina el Sol; si pones la eclíptica horizontal se inclina la Tierra.</p>
+      </div>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 24%">Océano</th>
+        <th style="width: 38%">Ubicación en el Canto 5</th>
+        <th style="width: 38%">Función cósmica</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Lavaṇodadhi</strong><br>(agua salada)</td>
+        <td>En el mismo plano de Bhū-maṇḍala, rodeando Jambūdvīpa (SB 5.20.2).</td>
+        <td>Primero de los siete océanos concéntricos que separan las islas del disco medio.</td>
+      </tr>
+      <tr>
+        <td><strong>Océano Garbhodaka</strong></td>
+        <td>En el fondo del universo, debajo de Naraka y Ananta Śeṣa (30.000 <em>yojanas</em> bajo Pātāla, SB 5.25.1).</td>
+        <td>Aguas cósmicas sobre las cuales descansa Garbhodakaśāyī Viṣṇu y de donde Varāhadeva rescató la Tierra.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">Las distancias bajo Bhū-maṇḍala</h2>
+    <p class="first-para"><span class="dc">C</span>uando se habla de «el agua cercana a la Tierra», conviene separar <em>Lavaṇodadhi</em> (que rodea Jambūdvīpa en el mismo plano) del <strong>Océano Garbhodaka</strong> (en el fondo del huevo cósmico). Entre Bhū-maṇḍala y Pātāla hay siete planos subterráneos separados por 10.000 <em>yojanas</em> cada uno (70.000 <em>yojanas</em> ≈ 560.000 millas, SB 5.24.7), y <strong>30.000 <em>yojanas</em> (~240.000 millas) debajo de Pātāla</strong> reside Ananta Śeṣa sobre Garbhodaka (SB 5.25.1).</p>
+    <p>Ananta Śeṣa no funciona como un pilar de piedra bajo un techo: es <em>Saṅkarṣaṇa</em> («el que atrae y mantiene todo unido»). Con Su potencia sostiene directamente los siete planos inferiores y Bhū-maṇḍala, de modo que flotan estables sobre Él sin desplomarse.</p>
+    <h2>Por qué los polos son fríos</h2>
+    <p>Tanto el Polo Norte como el Polo Sur disfrutan de <strong>seis meses continuos de sol</strong> y <strong>seis meses de oscuridad</strong>. Son helados porque durante su verano polar el Sol gira muy bajo, casi rasando el horizonte: sus rayos llegan oblicuos y reparten poco calor por metro cuadrado.</p>
+    <p>Esto responde a la oscilación anual entre el norte (<em>uttarāyaṇa</em>, de diciembre a junio) y el sur (<em>dakṣiṇāyana</em>, de junio a diciembre) descrita en SB 5.21.4. En la descripción de Meru (SB 5.21.8–9) se añade la simetría geométrica de la luz: donde es amanecer, en el lado opuesto es atardecer; donde es mediodía, en el extremo opuesto es medianoche.</p>
+    <h2>Dos formas de dibujar los 23,5°</h2>
+    <p>En el <em>Śrīmad-Bhāgavatam</em> y el <em>Sūrya-siddhānta</em>, el eje Meru-Dhruvaloka se coloca vertical y se inclina el plano del recorrido anual solar (24° en tablas clásicas). En la astronomía moderna se coloca horizontal la eclíptica y entonces el eje terrestre aparece inclinado <strong>23,44°</strong>. Es el mismo ángulo relativo visto desde dos marcos.</p>
+  </div>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>El día de los semidioses:</strong> en la tradición purāṇica y el <em>Sūrya-siddhānta</em>, los seis meses de luz solar continua y los seis de noche en el Polo Norte (eje de Meru) equivalen exactamente a un día y una noche de los semidioses.</li>
+      <li><strong>Una semilla de mostaza:</strong> en sánscrito, SB 5.25.2 usa la expresión <em>ekasminn eva śīrṣaṇi dhriyamāṇam</em>: todo <em>kṣiti-maṇḍalam</em> sostenido sobre una sola de las miles de capuchas de Ananta Śeṣa como una semilla de mostaza blanca.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-cols">
+      <div class="text-quote">
+        <p>«Cuando el Sol pasa por Meṣa [Aries] y Tulā [Libra], el día y la noche tienen la misma duración. Cuando pasa por los cinco signos encabezados por Vṛṣabha [Tauro], la duración de los días aumenta [hasta Cáncer], y luego poco a poco va disminuyendo media hora al mes, hasta que el día y la noche vuelven a ser iguales [en Libra].»</p>
+        <p class="cite">SB 5.21.4 · <a href="https://vedabase.cc/es/sb/5/21/4/">vedabase.cc/es/sb/5/21/4/</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«Śukadeva Gosvāmī continuó: Este gran universo, que reposa sobre una de las miles de capuchas del Señor Anantadeva, es como una semilla de mostaza blanca. Comparado con la capucha del Señor Ananta, su tamaño es infinitesimal.»</p>
+        <p class="cite">SB 5.25.2 · <a href="https://vedabase.cc/es/sb/5/25/2/">vedabase.cc/es/sb/5/25/2/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> No confundas <em>Lavaṇodadhi</em> (plano medio) con el Océano Garbhodaka (100.000 <em>yojanas</em> abajo, junto a Ananta Śeṣa).</p>
+    <p><strong>2.</strong> Ananta Śeṣa sostiene todo el sistema con Su energía (<em>Saṅkarṣaṇa</em>), no como un soporte mecánico.</p>
+    <p><strong>3.</strong> Los seis meses de día y noche polar no se deben a que la Tierra esté quieta, sino a la inclinación relativa de ~23,5° entre ecuador y recorrido solar.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 6 -->
+<section class="entry" id="e6">
+  <div class="entry-kicker">Astronomía · Entrada 6</div>
+  <h1 class="entry-title">¿Gira la Tierra o gira el cielo?</h1>
+  <p class="entry-subtitle">Kāla-cakra, Dhruvaloka, marcos de referencia y los movimientos lentos compatibles</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 5.21.12, 5.22.2, 5.23.2–3 · Āryabhaṭīya · Sūrya-siddhānta</p>
+
+  <figure class="hero-fig">
+    <img src="file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/ch5_chariot_sky.jpg" alt="Rueda celestial con anillos de astrolabio girando alrededor de una estrella polar central sobre montañas">
+    <figcaption>Kāla-cakra, la rueda del tiempo: anillos celestiales girando en torno a Dhruvaloka, la Estrella Polar.</figcaption>
+  </figure>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Gira la Tierra a miles de km/h según el Bhāgavatam?</p>
+        <p class="qa-a">No. En el Canto 5, Bhū-maṇḍala permanece fijo y las luminarias giran en torno a Dhruvaloka impulsadas por <em>kāla</em> y el viento cósmico (<em>vāyu</em>).</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Pueden girar la Tierra y el cielo a la vez cada 24 h?</p>
+        <p class="qa-a">No como dos giros independientes de 24 h: se sumarían (días de 12 h) o se cancelarían (un lado siempre de día y otro siempre de noche).</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Es posible un movimiento ínfimo de la Tierra?</p>
+        <p class="qa-a">Sí. Existen movimientos sumamente lentos que no alteran el ciclo diario, como la precesión de ~25.772 años reconocida también en el <em>Jyotiṣa</em>.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Por qué la física asigna el giro diario a la Tierra?</p>
+        <p class="qa-a">Por mediciones hechas sobre la propia superficie sin mirar al cielo: el péndulo de Foucault, los giroscopios láser y el efecto Coriolis (15°/hora).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">Velocidades en ambos modelos</h2>
+    <p class="first-para"><span class="dc">L</span>a física moderna asigna a la Tierra una rotación de <strong>~1.670 km/h en el ecuador</strong> (una vuelta cada 23 h 56 min) y una órbita solar de más de 107.000 km/h. El Canto 5 fija Bhū-maṇḍala y atribuye la velocidad al carro solar sobre Mānasottara: <strong>3.400.800 <em>yojanas</em></strong> (~27,2 millones de millas / ~43,8 millones de km) cada <em>muhūrta</em> de 48 minutos (SB 5.21.12).</p>
+    <p>Para explicar el movimiento diario y el avance anual entre constelaciones, Śukadeva Gosvāmī recurre a dos imágenes: hormigas caminando sobre una rueda de alfarero (SB 5.22.2) y bueyes atados a un poste central para trillar arroz (SB 5.23.3).</p>
+    <h2>Dos corrientes dentro del Jyotiṣa clásico</h2>
+    <ul>
+      <li><strong>Línea mayoritaria (<em>Sūrya-siddhānta</em>, Bhāskarācārya):</strong> mantiene la Tierra esférica quieta y hace girar las estrellas y el Sol por acción del viento cósmico (<em>pravaha-vāyu</em>), en sintonía con el <em>Bhāgavatam</em>.</li>
+      <li><strong>Āryabhaṭa (s. V d. C., <em>Āryabhaṭīya</em>):</strong> propuso que la Tierra esférica rota sobre su eje cada día, comparando el efecto con quien viaja en un barco y ve retroceder los árboles quietos de la orilla.</li>
+    </ul>
+    <h2>Marcos de referencia y movimientos lentos</h2>
+    <p>En física, el marco geocéntrico (suelo fijo, cielo girando) y el marco inercial (Tierra rotando) describen el mismo giro relativo de 15°/hora desde dos puntos de vista. Las pruebas terrestres (Foucault, giroscopios láser y Coriolis) llevan a la física moderna a atribuirlo al marco inercial.</p>
+    <p>En paralelo coexisten tres movimientos muy lentos o ínfimos:</p>
+    <ul>
+      <li><strong>Precesión (<em>ayana-calana</em>):</strong> bamboleo del eje que tarda ~<strong>25.772 años</strong> (~50″ de arco/año; ~1° en toda una vida humana). Origina el <em>ayanāṁśa</em> entre el zodíaco sideral védico y el tropical.</li>
+      <li><strong>Nutación y oscilación de Chandler:</strong> micro-oscilaciones del eje de unos segundos de arco o pocos metros en la superficie.</li>
+      <li><strong>Deriva continental:</strong> pocos centímetros por año.</li>
+    </ul>
+  </div>
+
+  <figure class="svg-fig">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280">
+  <rect width="640" height="280" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="23" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">DOS MARCOS DE REFERENCIA PARA EL MISMO GIRO RELATIVO DE ~23,5°</text>
+
+  <!-- LEFT PANEL: Bhagavatam Frame -->
+  <g transform="translate(18, 36)">
+    <rect width="292" height="226" rx="5" fill="#F6F1E6" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="146" y="21" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#7A5C3E">MARCO DEL BHĀGAVATAM (SB 5.21–23)</text>
+    <text x="146" y="34" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Plano fijo · Cielo y Sol giran alrededor de Dhruvaloka</text>
+
+    <!-- Vertical polar axis -->
+    <line x1="146" y1="54" x2="146" y2="176" stroke="#1E2430" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <!-- Polestar -->
+    <circle cx="146" cy="54" r="5" fill="#B88A44" stroke="#5A4024" stroke-width="1"/>
+    <text x="158" y="57" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" fill="#1E2430">Dhruvaloka (fijo)</text>
+
+    <!-- Star wheel ring (kala-cakra) -->
+    <ellipse cx="146" cy="96" rx="88" ry="18" fill="none" stroke="#3B5B6D" stroke-width="1.4" stroke-dasharray="6 3"/>
+    <path d="M214,83 A88,18 0 0,1 232,93" fill="none" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="234,96 228,89 235,88" fill="#3B5B6D"/>
+    <text x="34" y="75" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="600" fill="#3B5B6D">kāla-cakra</text>
+
+    <!-- Inclined solar path (+/- 23.5 deg) -->
+    <ellipse cx="146" cy="130" rx="76" ry="14" fill="none" stroke="#C98A2E" stroke-width="1.6" transform="rotate(-23.5 146 130)"/>
+    <circle cx="214" cy="100" r="6" fill="#C98A2E" stroke="#7A4C10" stroke-width="1"/>
+    <text x="225" y="102" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" fill="#9A671A">Sol</text>
+    <text x="58" y="150" font-family="'Avenir Next', sans-serif" font-size="7" fill="#9A671A">uttarāyaṇa /</text>
+    <text x="58" y="159" font-family="'Avenir Next', sans-serif" font-size="7" fill="#9A671A">dakṣiṇāyana</text>
+
+    <!-- Angle arc -->
+    <path d="M204,130 A58,58 0 0,0 198,108" fill="none" stroke="#7A5C3E" stroke-width="1"/>
+    <text x="210" y="122" font-family="'Avenir Next', sans-serif" font-size="7.5" font-weight="700" fill="#7A5C3E">~23,5°</text>
+
+    <!-- Horizontal fixed Bhu-mandala disc -->
+    <ellipse cx="146" cy="176" rx="92" ry="11" fill="#C8B28E" stroke="#7A5C3E" stroke-width="1.2"/>
+    <text x="146" y="179" font-family="'Avenir Next', sans-serif" font-size="7.2" font-weight="700" text-anchor="middle" fill="#1E2430">Bhū-maṇḍala (fijo sobre Ananta Śeṣa)</text>
+
+    <text x="146" y="206" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Día/noche: giro de kāla-cakra y el Sol (vāyu)</text>
+    <text x="146" y="217" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#666">Sin rotación diaria de Bhū-maṇḍala</text>
+  </g>
+
+  <!-- Equivalence symbol -->
+  <text x="320" y="154" font-family="'Charter', Georgia, serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B88A44">⇄</text>
+
+  <!-- RIGHT PANEL: Modern Inertial Frame -->
+  <g transform="translate(330, 36)">
+    <rect width="292" height="226" rx="5" fill="#EFF3F5" stroke="#CBD5DC" stroke-width="1"/>
+    <text x="146" y="21" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#3B5B6D">MARCO INERCIAL MODERNO</text>
+    <text x="146" y="34" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Eclíptica horizontal · Tierra esférica inclinada 23,44°</text>
+
+    <!-- Horizontal ecliptic plane -->
+    <line x1="36" y1="126" x2="256" y2="126" stroke="#C98A2E" stroke-width="1.3" stroke-dasharray="5 3"/>
+    <circle cx="48" cy="126" r="8" fill="#C98A2E" stroke="#7A4C10" stroke-width="1"/>
+    <text x="48" y="144" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#9A671A">Sol</text>
+
+    <!-- Vertical reference line -->
+    <line x1="156" y1="62" x2="156" y2="188" stroke="#7C8A94" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+    <!-- Earth sphere tilted 23.44 deg -->
+    <g transform="rotate(23.44 156 126)">
+      <circle cx="156" cy="126" r="38" fill="#3B5B6D" opacity="0.24" stroke="#1E2430" stroke-width="1.5"/>
+      <!-- Equator -->
+      <ellipse cx="156" cy="126" rx="38" ry="9" fill="none" stroke="#1E2430" stroke-width="0.9" stroke-dasharray="3 2"/>
+      <!-- Axis -->
+      <line x1="156" y1="68" x2="156" y2="184" stroke="#1E2430" stroke-width="1.5"/>
+      <!-- Polar caps -->
+      <path d="M139,92 A38,38 0 0,1 173,92 Z" fill="#FBF8F2" opacity="0.9"/>
+      <path d="M139,160 A38,38 0 0,0 173,160 Z" fill="#FBF8F2" opacity="0.9"/>
+      <!-- Daily rotation arrow around N pole -->
+      <path d="M144,79 A12,4 0 1,1 168,79" fill="none" stroke="#7A5C3E" stroke-width="1.2"/>
+      <polygon points="168,79 162,75 163,82" fill="#7A5C3E"/>
+      <text x="156" y="61" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" text-anchor="middle" fill="#1E2430">N</text>
+      <text x="156" y="196" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" text-anchor="middle" fill="#1E2430">S</text>
+    </g>
+
+    <!-- Precession arc at top -->
+    <ellipse cx="156" cy="70" rx="22" ry="5" fill="none" stroke="#B88A44" stroke-width="1.1"/>
+    <text x="220" y="70" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="600" fill="#7A5C3E">Precesión:</text>
+    <text x="220" y="80" font-family="'Avenir Next', sans-serif" font-size="7" fill="#7A5C3E">25.772 años</text>
+
+    <!-- Tilt angle label -->
+    <text x="171" y="99" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="700" fill="#7A5C3E">23,44°</text>
+
+    <text x="146" y="206" font-family="'Avenir Next', sans-serif" font-size="8" text-anchor="middle" fill="#4A4A4A">Rotación diaria: ~15°/hora (Coriolis, Foucault)</text>
+    <text x="146" y="217" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#666">6 meses de día y 6 de noche en cada polo</text>
+  </g>
+</svg>
+    <figcaption><strong>Figura 5.1.</strong> Comparación de los dos marcos de referencia para el mismo giro relativo diario y el mismo ángulo de ~23,5° entre el ecuador y el recorrido solar.</figcaption>
+  </figure>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>Más de mil años antes de Copérnico:</strong> Āryabhaṭa formuló la rotación diaria de la Tierra esférica en el siglo V d. C. usando la metáfora de una barca que avanza por un río.</li>
+      <li><strong>Sin mirar las estrellas:</strong> los huracanes giran en sentidos opuestos en el hemisferio norte y en el sur por el efecto Coriolis, que mide directamente esa velocidad angular de 15° por hora.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-single">
+      <div class="text-quote">
+        <p>«Establecida por la suprema voluntad de la Suprema Personalidad de Dios, la Estrella Polar, el planeta de Mahārāja Dhruva, brilla constantemente como pivote central en torno al que giran todas las estrellas y planetas. El muy poderoso factor tiempo, que es invisible y jamás duerme, hace que esos astros giren sin cesar en torno a ella.»</p>
+        <p class="cite">Śrīmad-Bhāgavatam 5.23.2 · <a href="https://vedabase.cc/es/sb/5/23/2/">vedabase.cc/es/sb/5/23/2/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> No pueden sumarse dos giros diarios de 24 h; el <em>Bhāgavatam</em> y la astronomía moderna eligen marcos distintos para el mismo giro relativo.</p>
+    <p><strong>2.</strong> Un movimiento terrestre muy lento sí coexiste sin contradicción: la precesión de ~25.772 años (<em>ayana-calana</em>).</p>
+    <p><strong>3.</strong> Foucault, los giroscopios láser y el efecto Coriolis son las mediciones locales que sustentan los 15°/hora de rotación terrestre en la física actual.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 7 -->
+<section class="entry" id="e7">
+  <div class="entry-kicker">Física y śāstra · Entrada 7</div>
+  <h1 class="entry-title">Australia, gravedad, aire y densidad</h1>
+  <p class="entry-subtitle">Por qué nadie se cae en el hemisferio sur, qué es ākarṣaṇa-śakti y dónde fallan la mandarina y el vaso</p>
+  <p class="entry-meta">Bhagavad-gītā 15.13 · Śrīmad-Bhāgavatam 5.23.3 · Siddhānta-śiromaṇi (s. XII)</p>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">Si no existiera la «ley de la gravedad», ¿cómo no se caen en Australia?</p>
+        <p class="qa-a">En una esfera rodeada de espacio no existe un «abajo» cósmico. «Abajo» es siempre hacia el centro de la Tierra por la atracción que Bhāskarācārya llamó <em>ākarṣaṇa-śakti</em>.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Niega Śrīla Prabhupāda que las cosas caigan al suelo?</p>
+        <p class="qa-a">No. En SB 5.23.3 rechaza atribuir el orden de los astros a una ley impersonal ciega sin Dios, no el hecho de que una piedra caiga en Sídney o en Madrid.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Es «solo densidad» lo mismo que ākarṣaṇa-śakti?</p>
+        <p class="qa-a">No, es lo opuesto. <em>Ākarṣaṇa</em> significa «atracción» hacia el centro (equivalente clásico de la gravedad), no flotabilidad por densidad.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿La mandarina, la mariposa o el vaso refutan la gravedad?</p>
+        <p class="qa-a">No. La densidad (g/cm³) no tiene dirección: sin una fuerza que tire hacia abajo, ni la mandarina ni la torre de líquidos saben dónde está el fondo.</p>
+      </div>
+    </div>
+  </div>
+
+  <figure class="svg-fig compact">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 315">
+  <defs>
+    <radialGradient id="earthCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B88A44" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#8C6A4A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3B5B6D" stop-opacity="0.18"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="315" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="24" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">POR QUÉ NO SE CAEN EN AUSTRALIA: «ABAJO» APUNTA AL CENTRO</text>
+
+  <!-- Sphere -->
+  <circle cx="240" cy="172" r="90" fill="url(#earthCore)" stroke="#1E2430" stroke-width="1.8"/>
+  <circle cx="240" cy="172" r="14" fill="#B88A44" stroke="#5A4024" stroke-width="1.1"/>
+  <text x="240" y="175" font-family="'Avenir Next', sans-serif" font-size="6.8" font-weight="700" text-anchor="middle" fill="#FBF8F2">Centro</text>
+
+  <!-- Subtle equator/meridian -->
+  <ellipse cx="240" cy="172" rx="90" ry="20" fill="none" stroke="#3B5B6D" stroke-width="0.7" stroke-dasharray="3 3" opacity="0.7"/>
+
+  <!-- Observer 1: Spain (top-left, -120 deg from +x => 240 deg math, angle=-125 from right) -->
+  <!-- Wait: angle in SVG (y down): 0=right, 90=down, -90=up -->
+  <!-- Spain: -120 deg (upper-left) -->
+  <g transform="translate(240,172) rotate(-30)">
+    <!-- inward arrow (abajo) -->
+    <line x1="0" y1="-88" x2="0" y2="-24" stroke="#7A5C3E" stroke-width="2" stroke-dasharray="3 2"/>
+    <polygon points="0,-18 -5,-27 5,-27" fill="#7A5C3E"/>
+    <!-- stick person standing on top -->
+    <circle cx="0" cy="-108" r="4.5" fill="#1E2430"/>
+    <line x1="0" y1="-103" x2="0" y2="-95" stroke="#1E2430" stroke-width="2"/>
+    <line x1="-5" y1="-100" x2="5" y2="-100" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="-4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <!-- outward arrow (arriba) -->
+    <line x1="0" y1="-116" x2="0" y2="-130" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="0,-135 -4,-128 4,-128" fill="#3B5B6D"/>
+  </g>
+  <text x="132" y="48" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">España</text>
+  <text x="132" y="60" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#3B5B6D">↑ arriba (cielo)</text>
+
+  <!-- Observer 2: India (upper-right, +42 deg) -->
+  <g transform="translate(240,172) rotate(58)">
+    <line x1="0" y1="-88" x2="0" y2="-24" stroke="#7A5C3E" stroke-width="2" stroke-dasharray="3 2"/>
+    <polygon points="0,-18 -5,-27 5,-27" fill="#7A5C3E"/>
+    <circle cx="0" cy="-108" r="4.5" fill="#1E2430"/>
+    <line x1="0" y1="-103" x2="0" y2="-95" stroke="#1E2430" stroke-width="2"/>
+    <line x1="-5" y1="-100" x2="5" y2="-100" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="-4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-116" x2="0" y2="-130" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="0,-135 -4,-128 4,-128" fill="#3B5B6D"/>
+  </g>
+  <text x="368" y="96" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="start" fill="#1E2430">India</text>
+  <text x="368" y="108" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="start" fill="#3B5B6D">↑ arriba (cielo)</text>
+
+  <!-- Observer 3: Australia (lower-right, +148 deg) -->
+  <g transform="translate(240,172) rotate(148)">
+    <line x1="0" y1="-88" x2="0" y2="-24" stroke="#7A5C3E" stroke-width="2" stroke-dasharray="3 2"/>
+    <polygon points="0,-18 -5,-27 5,-27" fill="#7A5C3E"/>
+    <circle cx="0" cy="-108" r="4.5" fill="#1E2430"/>
+    <line x1="0" y1="-103" x2="0" y2="-95" stroke="#1E2430" stroke-width="2"/>
+    <line x1="-5" y1="-100" x2="5" y2="-100" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="-4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-95" x2="4" y2="-90" stroke="#1E2430" stroke-width="1.6"/>
+    <line x1="0" y1="-116" x2="0" y2="-130" stroke="#3B5B6D" stroke-width="1.5"/>
+    <polygon points="0,-135 -4,-128 4,-128" fill="#3B5B6D"/>
+  </g>
+  <text x="328" y="284" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="start" fill="#1E2430">Australia</text>
+  <text x="328" y="296" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="start" fill="#3B5B6D">↑ arriba (cielo)</text>
+
+  <!-- Opposite label: NO cosmic down -->
+  <text x="90" y="254" font-family="'Avenir Next', sans-serif" font-size="7.7" text-anchor="middle" fill="#8C4A3A" font-style="italic">No existe un «abajo»</text>
+  <text x="90" y="265" font-family="'Avenir Next', sans-serif" font-size="7.7" text-anchor="middle" fill="#8C4A3A" font-style="italic">cósmico fuera del globo</text>
+
+  <!-- Right explanation box -->
+  <g transform="translate(432, 62)">
+    <rect width="188" height="202" rx="5" fill="#F4ECDA" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="14" y="24" font-family="'Avenir Next', sans-serif" font-size="10" font-weight="700" fill="#7A5C3E">Principio clásico</text>
+    <text x="14" y="42" font-family="'Charter', Georgia, serif" font-size="9" fill="#1E2430" font-style="italic">Siddhānta-śiromaṇi (s. XII)</text>
+
+    <line x1="14" y1="52" x2="174" y2="52" stroke="#D9CEBC" stroke-width="0.9"/>
+
+    <text x="14" y="70" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">Bhāskarācārya llamó</text>
+    <text x="14" y="83" font-family="'Avenir Next', sans-serif" font-size="8.8" font-weight="700" fill="#7A5C3E">ākarṣaṇa-śakti</text>
+    <text x="14" y="96" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">a la potencia natural de la</text>
+    <text x="14" y="109" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">Tierra para atraer hacia su</text>
+    <text x="14" y="122" font-family="'Avenir Next', sans-serif" font-size="8.6" fill="#2A2A2A">propio centro.</text>
+
+    <line x1="14" y1="138" x2="174" y2="138" stroke="#D9CEBC" stroke-width="0.9"/>
+
+    <text x="14" y="156" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A">Para la visión del</text>
+    <text x="14" y="169" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A" font-style="italic">Śrīmad-Bhāgavatam,</text>
+    <text x="14" y="182" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A">esa atracción es energía</text>
+    <text x="14" y="195" font-family="'Avenir Next', sans-serif" font-size="8.4" fill="#2A2A2A">de Kṛṣṇa (BG 15.13).</text>
+  </g>
+</svg>
+    <figcaption><strong>Figura 6.1.</strong> Sobre una esfera rodeada de espacio por todos lados, «abajo» apunta siempre hacia el centro (<em>ākarṣaṇa-śakti</em>) y «arriba» hacia el cielo abierto.</figcaption>
+  </figure>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">Australia y Bhāskarācārya</h2>
+    <p class="first-para"><span class="dc">S</span>iglos antes de Newton, los astrónomos védicos clásicos (<em>Sūrya-siddhānta</em> y el <em>Siddhānta-śiromaṇi</em> de Bhāskarācārya, siglo XII) respondieron cómo se sostienen los habitantes del lado opuesto de la esfera (<em>bhū-gola</em>): la Tierra posee <strong><em>ākarṣaṇa-śakti</em></strong> («potencia de atracción», misma raíz sánscrita que <em>Saṅkarṣaṇa</em> y <em>Kṛṣṇa</em>) hacia su propio centro. Por eso en Australia sienten el suelo bajo los pies y el cielo encima.</p>
+    <h2>Gravedad ciega frente a energía personal</h2>
+    <p>Al criticar «la ley de la gravedad» en SB 5.23.3, Śrīla Prabhupāda apunta contra el materialismo impersonal. El <em>Bhāgavatam</em> y el <em>Gītā</em> (BG 15.13) no enseñan la tesis moderna de «solo densidad»: enseñan que los planetas flotan gracias a la energía personal de Kṛṣṇa actuando mediante el aire (<em>vāyu</em>), el tiempo (<em>kāla</em>) y el karma, como nubes cargadas de toneladas de agua o grandes águilas <em>śyena</em>.</p>
+    <h2>Mandarinas y mariposas</h2>
+    <ul>
+      <li><strong>La mandarina en el agua:</strong> con cáscara flota porque la piel porosa retiene aire y su densidad media es menor que la del agua; pelada se hunde. Sin una fuerza descendente previa no actúa el principio de Arquímedes, porque la densidad no señala hacia dónde está «abajo».</li>
+      <li><strong>Las mariposas:</strong> la atracción depende de la masa de cada objeto. Sobre un océano de billones de toneladas el tirón total es enorme; sobre una mariposa de medio gramo equivale a medio gramo. Sus alas la vencen empujando el aire (el mismo control aerodinámico citado en SB 5.23.3).</li>
+    </ul>
+    <h2>El vaso con capas (torre de densidades)</h2>
+    <p>En el experimento clásico se vierten miel, jabón líquido, agua, aceite y alcohol, y se dejan caer un tornillo, una uva, un tapón de plástico y un corcho. La pregunta clave es simple: <strong>¿por qué la miel va al fondo y el alcohol arriba, y no hacia una pared lateral?</strong> Bajo la atracción hacia abajo, 1 cm³ de miel pesa más que 1 cm³ de aceite, así que la miel desplaza al aceite hacia arriba.</p>
+    <p>Dos pruebas directas lo confirman: en una <strong>centrifugadora horizontal</strong>, la miel deja de ir «abajo» y viaja <strong>hacia el borde exterior</strong>; en <strong>caída libre</strong> (vuelo parabólico u órbita), los líquidos conservan su densidad pero <strong>dejan de separarse en capas verticales</strong> y flotan en esferas.</p>
+  </div>
+
+  <figure class="svg-fig compact">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 278">
+  <rect width="640" height="278" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="23" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">LA TORRE DE DENSIDADES: QUIEN ORDENA LA FILA ES LA FUERZA</text>
+
+  <!-- PANEL 1: Normal Gravity -->
+  <g transform="translate(18, 38)">
+    <rect width="192" height="222" rx="5" fill="#F6F1E6" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="96" y="20" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">1 · Con atracción ↓</text>
+    <text x="96" y="32" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#7A5C3E">(ākarṣaṇa-śakti / gravedad)</text>
+
+    <!-- Beaker -->
+    <g transform="translate(46, 48)">
+      <!-- Layers bottom to top: miel, jabon, agua, aceite, alcohol -->
+      <rect x="4" y="104" width="76" height="24" fill="#8C5A22"/>
+      <rect x="4" y="80" width="76" height="24" fill="#5E7F8D"/>
+      <rect x="4" y="56" width="76" height="24" fill="#8BB2C4"/>
+      <rect x="4" y="32" width="76" height="24" fill="#DFBE68"/>
+      <rect x="4" y="8" width="76" height="24" fill="#E8DED0"/>
+      <!-- Glass outline -->
+      <path d="M2,0 L2,126 Q2,130 6,130 L78,130 Q82,130 82,126 L82,0" fill="none" stroke="#1E2430" stroke-width="1.8"/>
+      <!-- Layer labels inside -->
+      <g font-family="'Avenir Next', sans-serif" font-size="7.5" font-weight="600" text-anchor="middle">
+        <text x="42" y="23" fill="#4A4A4A">Alcohol</text>
+        <text x="42" y="47" fill="#5A4010">Aceite</text>
+        <text x="42" y="71" fill="#1E2430">Agua</text>
+        <text x="42" y="95" fill="#FBF8F2">Jabón</text>
+        <text x="42" y="119" fill="#FBF8F2">Miel</text>
+      </g>
+    </g>
+
+    <!-- Downward force arrow -->
+    <line x1="146" y1="68" x2="146" y2="152" stroke="#7A5C3E" stroke-width="2.2"/>
+    <polygon points="146,162 140,150 152,150" fill="#7A5C3E"/>
+    <text x="155" y="112" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" fill="#7A5C3E">g</text>
+
+    <text x="96" y="198" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#1E2430">Capas ordenadas abajo</text>
+    <text x="96" y="210" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#555">Lo más denso tira más ↓</text>
+  </g>
+
+  <!-- PANEL 2: Centrifuge -->
+  <g transform="translate(224, 38)">
+    <rect width="192" height="222" rx="5" fill="#F6F1E6" stroke="#D9CEBC" stroke-width="1"/>
+    <text x="96" y="20" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">2 · En centrifugadora →</text>
+    <text x="96" y="32" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#3B5B6D">(aceleración lateral)</text>
+
+    <!-- Spinning pivot on left -->
+    <circle cx="24" cy="112" r="5" fill="#1E2430"/>
+    <line x1="24" y1="112" x2="54" y2="112" stroke="#1E2430" stroke-width="2"/>
+    <path d="M18,95 A18,18 0 0,1 32,96" fill="none" stroke="#3B5B6D" stroke-width="1.2"/>
+    <polygon points="35,98 28,98 32,92" fill="#3B5B6D"/>
+
+    <!-- Horizontal tube rotated sideways -->
+    <g transform="translate(54, 82)">
+      <rect x="0" y="3" width="21" height="54" fill="#E8DED0"/>
+      <rect x="21" y="3" width="21" height="54" fill="#DFBE68"/>
+      <rect x="42" y="3" width="21" height="54" fill="#8BB2C4"/>
+      <rect x="63" y="3" width="21" height="54" fill="#5E7F8D"/>
+      <rect x="84" y="3" width="22" height="54" fill="#8C5A22"/>
+      <path d="M0,1 L104,1 Q108,1 108,5 L108,55 Q108,59 104,59 L0,59" fill="none" stroke="#1E2430" stroke-width="1.8"/>
+      <text x="95" y="33" font-family="'Avenir Next', sans-serif" font-size="6.8" font-weight="600" text-anchor="middle" fill="#FBF8F2">Miel</text>
+      <text x="11" y="33" font-family="'Avenir Next', sans-serif" font-size="6.2" font-weight="600" text-anchor="middle" fill="#4A4A4A">Alc.</text>
+    </g>
+
+    <!-- Lateral arrow -->
+    <line x1="64" y1="158" x2="146" y2="158" stroke="#3B5B6D" stroke-width="2.2"/>
+    <polygon points="156,158 144,152 144,164" fill="#3B5B6D"/>
+    <text x="110" y="172" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="700" text-anchor="middle" fill="#3B5B6D">Fuerza hacia afuera</text>
+
+    <text x="96" y="198" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#1E2430">La miel se va al borde</text>
+    <text x="96" y="210" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#555">Sigue la fuerza, no el «suelo»</text>
+  </g>
+
+  <!-- PANEL 3: Free Fall / Microgravity -->
+  <g transform="translate(430, 38)">
+    <rect width="192" height="222" rx="5" fill="#EFF3F5" stroke="#CBD5DC" stroke-width="1"/>
+    <text x="96" y="20" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#1E2430">3 · En caída libre (g = 0)</text>
+    <text x="96" y="32" font-family="'Avenir Next', sans-serif" font-size="7.5" text-anchor="middle" fill="#555">(sin fuerza neta vertical)</text>
+
+    <!-- Beaker floating with unlayered spheres -->
+    <g transform="translate(54, 48)">
+      <path d="M2,0 L2,126 Q2,130 6,130 L78,130 Q82,130 82,126 L82,0" fill="#FBF8F2" stroke="#1E2430" stroke-width="1.6" stroke-dasharray="4 2"/>
+      <!-- Mixed floating blobs -->
+      <circle cx="28" cy="34" r="14" fill="#8C5A22" opacity="0.9"/>
+      <circle cx="60" cy="48" r="11" fill="#8BB2C4" opacity="0.9"/>
+      <circle cx="48" cy="84" r="13" fill="#DFBE68" opacity="0.92"/>
+      <circle cx="24" cy="96" r="10" fill="#5E7F8D" opacity="0.9"/>
+      <circle cx="64" cy="108" r="9" fill="#D5C6B0" opacity="0.9"/>
+      <circle cx="22" cy="64" r="8" fill="#DFBE68" opacity="0.85"/>
+      <circle cx="52" cy="22" r="7" fill="#5E7F8D" opacity="0.85"/>
+      <circle cx="68" cy="76" r="6" fill="#8C5A22" opacity="0.85"/>
+      <text x="28" y="36" font-family="'Avenir Next', sans-serif" font-size="6.4" font-weight="700" text-anchor="middle" fill="#FBF8F2">Miel</text>
+      <text x="48" y="86" font-family="'Avenir Next', sans-serif" font-size="6.2" font-weight="600" text-anchor="middle" fill="#5A4010">Aceite</text>
+    </g>
+
+    <text x="96" y="198" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="600" text-anchor="middle" fill="#1E2430">Sin capas verticales</text>
+    <text x="96" y="210" font-family="'Avenir Next', sans-serif" font-size="7.2" text-anchor="middle" fill="#555">La densidad sola no tiene dirección</text>
+  </g>
+</svg>
+    <figcaption><strong>Figura 7.1.</strong> La misma torre de líquidos en tres condiciones: (1) bajo atracción hacia abajo, (2) girando en centrifugadora horizontal y (3) en caída libre sin fuerza neta vertical.</figcaption>
+  </figure>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>Cuerpo vivo frente a cuerpo muerto (BG 15.13, sig.):</strong> Śrīla Prabhupāda pone el ejemplo cotidiano de que un ser vivo puede flotar en el agua mientras conserva el alma en el cuerpo, pero al morir se hunde de inmediato (hasta que la descomposición genera gases).</li>
+      <li><strong>Aviones modernos en SB 5.23.3:</strong> en el mismo significado sobre cómo flotan los astros mediante el control del aire, Śrīla Prabhupāda compara el principio con los aviones Boeing que se sostienen a gran altura ajustando el flujo del aire.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-cols">
+      <div class="text-quote">
+        <p>«Yo entro en cada planeta y mediante Mi energía ellos permanecen en órbita. Yo Me convierto en la luna y de tal modo proveo el jugo vital a todos los vegetales.»</p>
+        <p class="cite">Bhagavad-gītā Tal Como Es 15.13 · <a href="https://vedabase.cc/es/bg/15/13/">vedabase.cc/es/bg/15/13/</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«En este verso se responde también a la pregunta de por qué flotan las estrellas y los planetas. No se debe a la ley de la gravedad, sino a la influencia del aire. Es esa influencia lo que permite que las nubes, enormes y pesadas, floten en el aire, y que las grandes águilas vuelen por el cielo.»</p>
+        <p class="cite">SB 5.23.3, significado · <a href="https://vedabase.cc/es/sb/5/23/3/">vedabase.cc/es/sb/5/23/3/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> La densidad decide el orden en la fila; la atracción (gravedad o <em>ākarṣaṇa-śakti</em>) decide hacia dónde apunta la fila.</p>
+    <p><strong>2.</strong> En Australia nadie está boca abajo porque en una esfera «abajo» apunta siempre hacia el centro terrestre.</p>
+    <p><strong>3.</strong> El <em>Bhāgavatam</em> no sustituye la gravedad por «solo densidad»; sitúa la energía personal de Kṛṣṇa detrás de toda atracción y sostén.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 8 -->
+<section class="entry" id="e8">
+  <div class="entry-kicker">Método y autoridad · Entrada 8</div>
+  <h1 class="entry-title">La postura de Śrīla Prabhupāda</h1>
+  <p class="entry-subtitle">Más allá de «plana o redonda»: acintya, crítica al cientificismo y diálogos de 1977</p>
+  <p class="entry-meta">Conversación en Vṛndāvana, 5 de julio de 1977 (770705dcvrn) · SB 5.16.1, 5.20.38</p>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Defendió Prabhupāda la Tierra plana o el globo?</p>
+        <p class="qa-a">Ninguna de las dos etiquetas modernas. Se atuvo a <em>Bhū-maṇḍala</em>, el disco escalonado del Quinto Canto descrito por Śukadeva Gosvāmī.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Por qué desconfiaba de las teorías científicas?</p>
+        <p class="qa-a">Porque dependen de sentidos imperfectos y cambian cada pocos años: la ciencia dice «probablemente», mientras el <em>śāstra</em> recibido habla con autoridad.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Qué respondió en 1977 ante las aparentes paradojas?</p>
+        <p class="qa-a">Que la creación del Señor es <em>acintya</em> (inconcebible) para la mente condicionada y debe recibirse desde el <em>Bhāgavatam</em>.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Rechazó citar cualquier dato moderno?</p>
+        <p class="qa-a">No. En el significado de SB 5.16.1 usó los 150 millones de km de la luz solar como referencia ilustrativa para el radio de Bhū-maṇḍala.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">La falsa dicotomía</h2>
+    <p class="first-para"><span class="dc">L</span>a postura de Śrīla Prabhupāda sobre la forma de la Tierra no cabe en el debate moderno «Tierra plana frente a globo». En sus libros y conversaciones rechazó tanto la cosmografía materialista occidental (una pequeña esfera girando a ciegas sin dirección divina) como la especulación sentimental. Su referencia fue siempre <strong>Bhū-maṇḍala</strong>: un vasto disco con islas y océanos concéntricos de 500 millones de <em>yojanas</em> en torno al monte Sumeru (125 millones hasta Lokāloka en SB 5.20.38).</p>
+    <p>Cuando un dato moderno servía para aproximar una escala sin contradecir el principio espiritual, lo citó con pragmatismo: así ocurre en SB 5.16.1, donde toma los 93 millones de millas (150 millones de km) de distancia de la luz solar como radio referencial de Bhū-maṇḍala.</p>
+    <h2>Kūpa-maṇḍūka-nyāya y certeza del śāstra</h2>
+    <p>En la conversación de Vṛndāvana del 5 de julio de 1977 (<em>770705dcvrn</em>), Śrīla Prabhupāda recurrió a la lógica <em>kūpa-maṇḍūka-nyāya</em> (la rana en el pozo): quien solo conoce un charco pretende medir con él el océano Pacífico o el Atlántico. Señaló que antes los científicos decían que la Tierra era plana, luego redonda, y en el futuro volverán a cambiar.</p>
+    <p>Por eso distinguió entre la palabra «probablemente» del empirismo humano y la certeza recibida en sucesión discipular desde Śukadeva Gosvāmī y Śrīla Viśvanātha Cakravartī Ṭhākura.</p>
+    <h2>Acintya y los debates de 1977 en Vṛndāvana</h2>
+    <p>En los últimos meses de su <em>līlā</em> manifiesto en 1977, discípulos como Bhakti-prema, Tamāla Kṛṣṇa y Yaśodā-nandana trabajaban en el diseño del futuro Planetario Védico y preguntaron cómo explicar los viajes entre Los Ángeles y Japón dentro de un mapa muchísimo mayor. Śrīla Prabhupāda citó <em>acintyāḥ khalu ye bhāvā na tāṁs tarkeṇa yojayet</em> (<em>Mahābhārata, Bhīṣma-parva</em> 5.22: «no intentes someter a la lógica lo que es inconcebible») y les instó a estudiar el Quinto Canto con humildad, reconociendo los límites de la percepción humana.</p>
+  </div>
+
+  <figure class="svg-fig compact">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232">
+  <rect width="640" height="232" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="22" font-family="'Avenir Next', sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#7A5C3E">LA POSTURA DE ŚRĪLA PRABHUPĀDA: MÁS ALLÁ DE LA FALSA DICOTOMÍA</text>
+
+  <!-- Left panel: Modern debate -->
+  <rect x="18" y="36" width="268" height="180" rx="6" fill="#F4EFE4" stroke="#3B5B6D" stroke-width="1.3"/>
+  <text x="152" y="55" font-family="'Avenir Next', sans-serif" font-size="8.6" font-weight="700" text-anchor="middle" letter-spacing="0.5" fill="#3B5B6D">DEBATE MODERNO (FALSA DICOTOMÍA)</text>
+
+  <!-- Dashed sensory-limit ring -->
+  <rect x="34" y="66" width="236" height="114" rx="52" fill="#FFFFFF" fill-opacity="0.65" stroke="#3B5B6D" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="152" y="85" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="600" text-anchor="middle" fill="#3B5B6D">Límite sensorial · kūpa-maṇḍūka-nyāya</text>
+  <text x="152" y="96" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#5E5650">(la rana que mide el océano con su pozo)</text>
+
+  <!-- Two opposing pills -->
+  <rect x="46" y="110" width="90" height="36" rx="5" fill="#EDE5D6" stroke="#7A5C3E" stroke-width="1"/>
+  <text x="91" y="126" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" text-anchor="middle" fill="#1E2430">«Tierra plana»</text>
+  <text x="91" y="138" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#5E5650">modelo literalista</text>
+
+  <line x1="138" y1="128" x2="164" y2="128" stroke="#3B5B6D" stroke-width="1.3"/>
+  <polygon points="142,124.5 136,128 142,131.5" fill="#3B5B6D"/>
+  <polygon points="160,124.5 166,128 160,131.5" fill="#3B5B6D"/>
+
+  <rect x="166" y="110" width="94" height="36" rx="5" fill="#EDE5D6" stroke="#7A5C3E" stroke-width="1"/>
+  <text x="213" y="126" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" text-anchor="middle" fill="#1E2430">«Globo ciego»</text>
+  <text x="213" y="138" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#5E5650">sin dirección divina</text>
+
+  <text x="152" y="167" font-family="'Avenir Next', sans-serif" font-size="7" font-style="italic" text-anchor="middle" fill="#5E5650">Solo especulación empírica</text>
+  <text x="152" y="201" font-family="'Avenir Next', sans-serif" font-size="7.5" font-weight="600" text-anchor="middle" fill="#3B5B6D">Teorías cambiantes («probablemente»)</text>
+
+  <!-- Center bridge / transcendence symbol -->
+  <circle cx="318" cy="126" r="16" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.2"/>
+  <text x="318" y="131" font-family="'Avenir Next', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#7A5C3E">≠</text>
+  <text x="318" y="156" font-family="'Avenir Next', sans-serif" font-size="6.8" font-weight="600" text-anchor="middle" fill="#7A5C3E">Trasciende</text>
+  <text x="318" y="165" font-family="'Avenir Next', sans-serif" font-size="6.8" font-weight="600" text-anchor="middle" fill="#7A5C3E">el marco</text>
+
+  <!-- Right panel: Fifth Canto Cosmology -->
+  <rect x="350" y="36" width="272" height="180" rx="6" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.4"/>
+  <text x="486" y="55" font-family="'Avenir Next', sans-serif" font-size="8.6" font-weight="700" text-anchor="middle" letter-spacing="0.5" fill="#7A5C3E">COSMOLOGÍA DEL QUINTO CANTO (ŚĀSTRA)</text>
+
+  <!-- Node 1: Received authority -->
+  <rect x="370" y="66" width="232" height="34" rx="5" fill="#FFFFFF" stroke="#B88A44" stroke-width="1.1"/>
+  <text x="486" y="81" font-family="'Avenir Next', sans-serif" font-size="7.8" font-weight="700" text-anchor="middle" fill="#1E2430">Autoridad recibida (paramparā)</text>
+  <text x="486" y="93" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#5E5650">Śukadeva Gosvāmī · Viśvanātha Cakravartī Ṭhākura</text>
+
+  <line x1="486" y1="100" x2="486" y2="112" stroke="#B88A44" stroke-width="1.3"/>
+  <polygon points="482.5,110 486,116 489.5,110" fill="#B88A44"/>
+
+  <!-- Node 2: Two side-by-side pillars -->
+  <rect x="366" y="117" width="116" height="48" rx="5" fill="#EDE5D6" stroke="#B88A44" stroke-width="1"/>
+  <text x="424" y="133" font-family="'Avenir Next', sans-serif" font-size="7.9" font-weight="700" text-anchor="middle" fill="#1E2430">Bhū-maṇḍala</text>
+  <text x="424" y="145" font-family="'Avenir Next', sans-serif" font-size="6.7" text-anchor="middle" fill="#5E5650">500 M yojanas · 14 planos</text>
+  <text x="424" y="156" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#7A5C3E">(SB 5.20.38)</text>
+
+  <rect x="490" y="117" width="116" height="48" rx="5" fill="#EDE5D6" stroke="#B88A44" stroke-width="1"/>
+  <text x="548" y="133" font-family="'Avenir Next', sans-serif" font-size="7.9" font-weight="700" text-anchor="middle" fill="#1E2430">Acintya</text>
+  <text x="548" y="145" font-family="'Avenir Next', sans-serif" font-size="6.7" text-anchor="middle" fill="#5E5650">rebasa la lógica limitada</text>
+  <text x="548" y="156" font-family="'Avenir Next', sans-serif" font-size="6.4" text-anchor="middle" fill="#7A5C3E">(5 jul 1977 · 770705dcvrn)</text>
+
+  <line x1="486" y1="165" x2="486" y2="177" stroke="#B88A44" stroke-width="1.3"/>
+  <polygon points="482.5,175 486,181 489.5,175" fill="#B88A44"/>
+
+  <!-- Bottom note -->
+  <rect x="370" y="182" width="232" height="26" rx="4" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.9"/>
+  <text x="486" y="198" font-family="'Avenir Next', sans-serif" font-size="6.9" font-weight="600" text-anchor="middle" fill="#7A5C3E">Acepta cifras prácticas (SB 5.16.1) sin subordinar el śāstra</text>
+</svg>
+    <figcaption><strong>Figura 8.1.</strong> Contraste entre el debate polarizado moderno (enmarcado en la lógica de la rana en el pozo) y el método de Śrīla Prabhupāda: autoridad del <em>śāstra</em>, <em>Bhū-maṇḍala</em> y el principio de <em>acintya</em>.</figcaption>
+  </figure>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>La parábola del zapatero y el fruto de baniano (770705dcvrn):</strong> cuando Nārada contó que el Señor pasaba un elefante por el ojo de una aguja, el erudito escéptico se rió. El zapatero devoto lo creyó de inmediato señalando el fruto diminuto del baniano bajo el que cosía: dentro caben cientos de semillas, y cada semilla contiene un árbol gigante.</li>
+      <li><strong>Rigor documental:</strong> las cuatro citas siguientes son palabras documentadas de Śrīla Prabhupāda (1944–1977). Nunca se incluyen en este libro reconstrucciones imaginarias ni frases atribuidas sin fuente verificable.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc</div>
+    <div class="texts-cols">
+      <div class="text-quote">
+        <p>«Sabios eruditos libres del error, la ilusión y la tendencia a engañar, han descrito de este modo los sistemas planetarios, indicando sus respectivas características, medidas y posición. Después de mucha reflexión, su conclusión ha sido que la distancia entre Sumeru y la montaña Lokāloka es un cuarto del diámetro del universo, o, en otras palabras, 125 000 000 yojanas [mil seiscientos millones de kilómetros].»</p>
+        <p class="cite">SB 5.20.38 · <a href="https://vedabase.cc/es/sb/5/20/38/">vedabase.cc/es/sb/5/20/38/</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«En este verso se explica que el sistema planetario conocido como Bhū-maṇḍala se extiende hasta los límites alcanzados por la luz del Sol. Según la ciencia moderna, la luz del Sol llega a la Tierra desde una distancia de 150 000 000 de kilómetros. Ateniéndonos a esa información actual, esos 150 000 000 de kilómetros pueden considerarse el radio de Bhū-maṇḍala.»</p>
+        <p class="cite">SB 5.16.1, significado · <a href="https://vedabase.cc/es/sb/5/16/1/">vedabase.cc/es/sb/5/16/1/</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«Antes tenían la impresión de que el mundo es plano. Y ahora dicen que es redondo. Así que, ¿qué dirán dentro de unos pocos años?»</p>
+        <p class="cite">Conversación, 5 jul 1977 (trad. fiel) · <a href="https://vedabase.cc/transcripts/770705dcvrn/">770705dcvrn</a></p>
+      </div>
+      <div class="text-quote">
+        <p>Bhakti-prema: «¿Todo lo que hemos concebido está equivocado?»<br>Śrīla Prabhupāda: «Todo lo que habéis concebido está equivocado.»<br>Bhakti-prema: «Sí. Muy buen punto.»<br>Śrīla Prabhupāda: «Sí. Por lo tanto, inconcebible.»</p>
+        <p class="cite">Conversación, 5 jul 1977 (trad. fiel) · <a href="https://vedabase.cc/transcripts/770705dcvrn/">770705dcvrn</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas</div>
+    <p><strong>1.</strong> Śrīla Prabhupāda no redujo el Quinto Canto a «Tierra plana» ni a «globo»; sostuvo la primacía de <em>Bhū-maṇḍala</em> según el <em>śāstra</em>.</p>
+    <p><strong>2.</strong> Ante las aparentes paradojas del Planetario Védico en 1977, enseñó el principio de <em>acintya</em>: la creación rebasa la lógica limitada.</p>
+    <p><strong>3.</strong> Usó cifras modernas como referencia puntual (SB 5.16.1), pero sin colocar el empirismo por encima de Śukadeva Gosvāmī.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- ENTRADA 9 -->
+<section class="entry" id="e9">
+  <div class="entry-kicker">Horizonte espiritual · Entrada 9</div>
+  <h1 class="entry-title">Más allá del huevo cósmico</h1>
+  <p class="entry-subtitle">Las siete cubiertas, el Océano Causal, el Brahmajyoti y Goloka Vṛndāvana</p>
+  <p class="entry-meta">Śrīmad-Bhāgavatam 3.13.34 · vedabase.cc/es</p>
+
+  <figure class="hero-fig compact">
+    <img src="file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/ch8_beyond_universe.jpg" alt="Cubiertas cósmicas concéntricas abriéndose hacia una luz dorada infinita con lotos distantes">
+    <figcaption>Las siete envolturas del universo abriéndose hacia la luz eterna del mundo espiritual.</figcaption>
+  </figure>
+
+  <div class="qa-band">
+    <div class="band-label">Preguntas y respuestas</div>
+    <div class="qa-cols">
+      <div class="qa-item">
+        <p class="qa-q">¿Qué hay fuera de nuestro universo esférico?</p>
+        <p class="qa-a">Siete cubiertas materiales cuyo espesor se multiplica de diez en diez, y más allá el Océano Causal (<em>Kāraṇodaka</em>), donde reposa Mahā-Viṣṇu.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Existe solo un universo como el nuestro?</p>
+        <p class="qa-a">No. De los poros de Mahā-Viṣṇu brotan innumerables universos, cada uno con su propio Brahmā, su Bhū-maṇḍala y sus catorce planos.</p>
+      </div>
+      <div class="qa-item">
+        <p class="qa-q">¿Cuál es el destino último que señala el Bhāgavatam?</p>
+        <p class="qa-a">Los planetas eternos de <em>Vaikuṇṭha</em> y, en el centro, <em>Goloka Vṛndāvana</em>, la morada personal de Śrī Kṛṣṇa, más allá del <em>Brahmajyoti</em>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-bar">Más detalles</div>
+  <div class="two-col">
+    <h2 class="first-h2">Las siete cubiertas y Mahā-Viṣṇu</h2>
+    <p class="first-para"><span class="dc">E</span>l <em>Śrīmad-Bhāgavatam</em> describe los catorce planos, el disco de Bhū-maṇḍala y las montañas de cien mil kilómetros con un objetivo práctico: ubicar al lector dentro del conjunto mayor y evitar que tome su entorno inmediato como la totalidad.</p>
+    <p>Cada universo esférico está encerrado por siete capas sucesivas: <strong>tierra, agua, fuego, aire, éter, ego falso y energía material total (<em>mahat-tattva</em>)</strong>. Cada cubierta es diez veces más gruesa que la anterior. Fuera de ellas se extiende el <strong>Océano Causal (<em>Kāraṇodaka</em>)</strong>, donde reposa Mahā-Viṣṇu generando innumerables universos desde los poros de Su cuerpo.</p>
+    <h2>Vaikuṇṭha y Goloka Vṛndāvana</h2>
+    <p>Más allá del Océano Causal brilla la refulgencia del <strong>Brahmajyoti</strong>, y en ella flotan los planetas eternos de <strong>Vaikuṇṭha</strong>, libres de nacimiento, enfermedad, vejez y muerte. En el centro está <strong>Goloka Vṛndāvana</strong>, la morada personal de Śrī Kṛṣṇa.</p>
+    <p>El cierre vuelve al inicio de la guía: aunque nuestro cuerpo humano en Bhārata-varṣa es pequeño y breve, ofrece la posibilidad concreta de salir de las siete cubiertas mediante el servicio devocional amoroso.</p>
+  </div>
+
+  <div class="curio-box">
+    <div class="curio-title">Curiosidades y datos concretos</div>
+    <ul>
+      <li><strong>Proporción cósmica:</strong> frente a los innumerables universos que emanan de los poros de Mahā-Viṣṇu (SB 3.13.34), tanto los 129.000 km del Himālaya cósmico como los 4.000 millones de millas de Bhū-maṇḍala resultan diminutos.</li>
+    </ul>
+  </div>
+
+  <div class="texts-panel">
+    <div class="texts-heading">En los textos · vedabase.cc/es</div>
+    <div class="texts-single">
+      <div class="text-quote">
+        <p>«Todos los sabios dijeron, con gran respeto: ¡Oh, inconquistable disfrutador de todo sacrificio! ¡Toda gloria, toda victoria sean Tuyas! Te mueves en Tu forma que personifica los Vedas, y en los poros capilares de Tu cuerpo están sumergidos los océanos. Por ciertos motivos [para levantar la Tierra] ahora has adoptado la forma de un jabalí.»</p>
+        <p class="cite">Śrīmad-Bhāgavatam 3.13.34 · <a href="https://vedabase.cc/es/sb/3/13/34/">vedabase.cc/es/sb/3/13/34/</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway-box">
+    <div class="takeaway-title">Qué te llevas (síntesis del libro)</div>
+    <p><strong>1.</strong> <em>Brahmāṇḍa</em> es esférico; <em>Bhū-maṇḍala</em> es su disco plano central con catorce planos; nuestra Tierra física (<em>bhū-gola</em>) es un esferoide dentro de Bhārata-varṣa.</p>
+    <p><strong>2.</strong> Los dos Himalayas están unidos por el Ganges, ríos y montañas reales, la percepción multidimensional y la escala proyectada. Como enseñó Śrīla Prabhupāda en 1977, la creación es <em>acintya</em>.</p>
+    <p><strong>3.</strong> Ni la gravedad impersonal ni la «densidad sin dirección» sustituyen la causa última: todo se sostiene por la energía personal de Kṛṣṇa, cuyo mundo eterno espera más allá de las siete cubiertas.</p>
+  </div>
+
+  <div class="ornament"><span class="ornament-line"></span><span class="ornament-diamond"></span><span class="ornament-line"></span></div>
+</section>
+
+<!-- APÉNDICE -->
+<section class="entry" id="apendice">
+  <div class="entry-kicker">Apéndice · Consulta rápida</div>
+  <h1 class="entry-title">Glosario esencial y referencias verificadas</h1>
+  <p class="entry-subtitle">Dieciséis términos sánscritos clave y veinte citas con enlace directo a vedabase.cc</p>
+
+  <div class="section-bar">Glosario breve</div>
+  <div class="glossary-cols">
+    <div class="glossary-item"><strong>Acintya:</strong> «inconcebible». Principio védico según el cual la potencia y estructura universal del Señor rebasan la lógica y la mente mundanas (<em>acintyāḥ khalu ye bhāvā</em>).</div>
+    <div class="glossary-item"><strong>Ākarṣaṇa-śakti:</strong> «potencia de atracción». Término de Bhāskarācārya (<em>Siddhānta-śiromaṇi</em>) para la fuerza que atrae los cuerpos hacia el centro de la Tierra esférica. No es densidad.</div>
+    <div class="glossary-item"><strong>Ayanāṁśa / ayana-calana:</strong> desplazamiento angular lento por la precesión de los equinoccios (~25.772 años por ciclo), que separa el zodíaco sideral védico del tropical.</div>
+    <div class="glossary-item"><strong>Bhārata-varṣa:</strong> región meridional de Jambūdvīpa; único <em>karma-kṣetra</em> donde el ser humano puede practicar <em>bhakti</em> y salir del <em>saṁsāra</em>. Hoy designa a la península india.</div>
+    <div class="glossary-item"><strong>Bhū-gola:</strong> literalmente «esfera terrestre» o globo. En SB 5.20.38 designa la esfera universal ligada a Bhū-maṇḍala; en el <em>Sūrya-siddhānta</em> designa nuestro planeta esférico.</div>
+    <div class="glossary-item"><strong>Bhū-maṇḍala:</strong> disco circular horizontal con forma de flor de loto en el plano medio del universo, con siete islas y siete océanos hasta la montaña Lokāloka.</div>
+    <div class="glossary-item"><strong>Bila-svarga:</strong> los siete sistemas planetarios subterráneos (Atala a Pātāla), opulentos e iluminados por joyas, distintos de Naraka (infierno).</div>
+    <div class="glossary-item"><strong>Brahmāṇḍa:</strong> «huevo de Brahmā», el universo material esférico rodeado por siete cubiertas en el Océano Causal.</div>
+    <div class="glossary-item"><strong>Dhruvaloka:</strong> planeta de Mahārāja Dhruva (la Estrella Polar), pivote fijo alrededor del cual giran las luminarias en SB 5.23.</div>
+    <div class="glossary-item"><strong>Jambūdvīpa:</strong> la isla central de Bhū-maṇḍala, dividida en nueve <em>varṣas</em> con el monte dorado Sumeru en el centro.</div>
+    <div class="glossary-item"><strong>Kāla-cakra:</strong> «rueda del tiempo». Estructura celeste que arrastra a las constelaciones y planetas alrededor de Dhruvaloka.</div>
+    <div class="glossary-item"><strong>Kūpa-maṇḍūka-nyāya:</strong> «lógica de la rana en el pozo». Analogía sobre el error de medir todo el universo usando solo nuestra experiencia local.</div>
+    <div class="glossary-item"><strong>Lokāloka:</strong> cordillera circular exterior que rodea los siete océanos y marca el límite de la luz solar (125 M <em>yojanas</em> de Sumeru).</div>
+    <div class="glossary-item"><strong>Śāstra:</strong> escritura revelada recibida en sucesión discipular autoritativa, frente a la especulación basada en sentidos imperfectos.</div>
+    <div class="glossary-item"><strong>Uttarāyaṇa / Dakṣiṇāyana:</strong> movimiento anual aparente del Sol hacia el norte (diciembre a junio) y hacia el sur (junio a diciembre).</div>
+    <div class="glossary-item"><strong>Yojana:</strong> unidad clásica de distancia. En los libros de Śrīla Prabhupāda se traduce habitualmente como unas 8 millas (~12,9 km).</div>
+  </div>
+
+  <div class="section-bar">Tabla de referencias verificadas (vedabase.cc)</div>
+  <table class="allow-break">
+    <thead>
+      <tr>
+        <th style="width: 18%">Referencia</th>
+        <th style="width: 50%">Tema tratado en esta enciclopedia</th>
+        <th style="width: 32%">Enlace verificado</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>BG 15.13</strong></td><td>Kṛṣṇa sostiene los planetas en órbita con Su energía.</td><td><a href="https://vedabase.cc/es/bg/15/13/">vedabase.cc/es/bg/15/13/</a></td></tr>
+      <tr><td><strong>SB 3.13.34</strong></td><td>Innumerables universos en los poros de Mahā-Viṣṇu; Varāhadeva.</td><td><a href="https://vedabase.cc/es/sb/3/13/34/">vedabase.cc/es/sb/3/13/34/</a></td></tr>
+      <tr><td><strong>SB 5.4.9</strong></td><td>Reducción del término Bhārata-varṣa (Himalayas a cabo Comorín).</td><td><a href="https://vedabase.cc/es/sb/5/4/9/">vedabase.cc/es/sb/5/4/9/</a></td></tr>
+      <tr><td><strong>SB 5.16.1</strong></td><td>Radio de Bhū-maṇḍala hasta los límites de la luz solar (150 M km).</td><td><a href="https://vedabase.cc/es/sb/5/16/1/">vedabase.cc/es/sb/5/16/1/</a></td></tr>
+      <tr><td><strong>SB 5.16.4</strong></td><td>Límite de la especulación humana para describir el universo.</td><td><a href="https://vedabase.cc/es/sb/5/16/4/">vedabase.cc/es/sb/5/16/4/</a></td></tr>
+      <tr><td><strong>SB 5.16.5</strong></td><td>Bhū-maṇḍala como loto y Jambūdvīpa circular como su hoja.</td><td><a href="https://vedabase.cc/es/sb/5/16/5/">vedabase.cc/es/sb/5/16/5/</a></td></tr>
+      <tr><td><strong>SB 5.16.7</strong></td><td>Monte Sumeru en Ilāvṛta-varṣa (100.000 <em>yojanas</em> de altura).</td><td><a href="https://vedabase.cc/es/sb/5/16/7/">vedabase.cc/es/sb/5/16/7/</a></td></tr>
+      <tr><td><strong>SB 5.16.9</strong></td><td>Niṣadha, Hemakūṭa e Himālaya (10.000 <em>yojanas</em> cada uno).</td><td><a href="https://vedabase.cc/es/sb/5/16/9/">vedabase.cc/es/sb/5/16/9/</a></td></tr>
+      <tr><td><strong>SB 5.16.10</strong></td><td>Límite de la verificación empírica frente al <em>Bhāgavatam</em>.</td><td><a href="https://vedabase.cc/es/sb/5/16/10/">vedabase.cc/es/sb/5/16/10/</a></td></tr>
+      <tr><td><strong>SB 5.17.9</strong></td><td>Rama Alakanandā del Ganges hacia Gaṅgā-sāgara y Prayāga.</td><td><a href="https://vedabase.cc/es/sb/5/17/9/">vedabase.cc/es/sb/5/17/9/</a></td></tr>
+      <tr><td><strong>SB 5.19.16–18</strong></td><td>Montañas y ríos reales de la India dentro de Bhārata-varṣa.</td><td><a href="https://vedabase.cc/es/sb/5/19/16/">vedabase.cc/es/sb/5/19/16/</a></td></tr>
+      <tr><td><strong>SB 5.19.20–21</strong></td><td><em>Bhakti-yoga</em> y alabanza de los semidioses a Bhārata-varṣa.</td><td><a href="https://vedabase.cc/es/sb/5/19/21/">vedabase.cc/es/sb/5/19/21/</a></td></tr>
+      <tr><td><strong>SB 5.20.2</strong></td><td>Jambūdvīpa (100.000 <em>yojanas</em>), océano salado y Plakṣadvīpa.</td><td><a href="https://vedabase.cc/es/sb/5/20/2/">vedabase.cc/es/sb/5/20/2/</a></td></tr>
+      <tr><td><strong>SB 5.20.35, 38</strong></td><td>Tierra dorada, Lokāloka (125 M <em>yojanas</em>) y Viśvanātha Cakravartī.</td><td><a href="https://vedabase.cc/es/sb/5/20/38/">vedabase.cc/es/sb/5/20/38/</a></td></tr>
+      <tr><td><strong>SB 5.21.4, 8–9, 12</strong></td><td>Ciclo solar anual, oposición día/noche y velocidad solar.</td><td><a href="https://vedabase.cc/es/sb/5/21/4/">vedabase.cc/es/sb/5/21/4/</a></td></tr>
+      <tr><td><strong>SB 5.22.2</strong></td><td>Analogía de la rueda de alfarero y las hormigas (<em>kāla-cakra</em>).</td><td><a href="https://vedabase.cc/es/sb/5/22/2/">vedabase.cc/es/sb/5/22/2/</a></td></tr>
+      <tr><td><strong>SB 5.23.2–3</strong></td><td>Dhruvaloka, <em>vāyu</em>, nubes, aves, Boeing y crítica a la gravedad ciega.</td><td><a href="https://vedabase.cc/es/sb/5/23/3/">vedabase.cc/es/sb/5/23/3/</a></td></tr>
+      <tr><td><strong>SB 5.24.7</strong></td><td>Los siete sistemas planetarios subterráneos (<em>bila-svarga</em>).</td><td><a href="https://vedabase.cc/es/sb/5/24/7/">vedabase.cc/es/sb/5/24/7/</a></td></tr>
+      <tr><td><strong>SB 5.25.1–2</strong></td><td>Ananta Śeṣa (30.000 <em>yojanas</em> bajo Pātāla) y semilla de mostaza.</td><td><a href="https://vedabase.cc/es/sb/5/25/1/">vedabase.cc/es/sb/5/25/1/</a></td></tr>
+      <tr><td><strong>770705dcvrn</strong></td><td>Conversación sobre Bhū-maṇḍala (Vṛndāvana, 5 jul 1977, orig. inglés).</td><td><a href="https://vedabase.cc/transcripts/770705dcvrn/">vedabase.cc/transcripts/770705dcvrn/</a></td></tr>
+    </tbody>
+  </table>
+
+  <p class="small-note">Fuentes complementarias citadas en contexto histórico y científico: <em>Mahābhārata</em> (<em>Bhīṣma-parva</em> 5.22), <em>Caitanya-caritāmṛta</em> (<em>Ādi-līlā</em> 9.41), <em>Sūrya-siddhānta</em> (cap. 12, <em>Bhūgolādhyāya</em>), <em>Āryabhaṭīya</em> (Āryabhaṭa, s. V), <em>Siddhānta-śiromaṇi</em> (Bhāskarācārya, s. XII) y los estudios sobre cosmología del Quinto Canto de Sadāpūta dāsa (Richard L. Thompson).</p>
+</section>
+
+</body>
+</html>
