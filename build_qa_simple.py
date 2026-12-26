@@ -226,7 +226,7 @@ h2.q-title {{
   list-style: none;
 }}
 
-.qa-block li {{
+.qa-block ul > li {{
   position: relative;
   margin-bottom: 1.1mm;
   font-size: 9.5pt;
@@ -234,13 +234,30 @@ h2.q-title {{
   text-align: left;
 }}
 
-.qa-block li::before {{
+.qa-block ul > li::before {{
   content: "•";
   color: #A8823A;
   font-size: 8.5pt;
   position: absolute;
   left: -3.4mm;
   top: 0;
+}}
+
+.qa-block ol {{
+  margin: 0.8mm 0 2.2mm 0;
+  padding-left: 5mm;
+}}
+
+.qa-block ol > li {{
+  margin-bottom: 1.1mm;
+  font-size: 9.3pt;
+  line-height: 1.36;
+  text-align: left;
+}}
+
+.qa-block ol > li::marker {{
+  color: #6E2C10;
+  font-weight: 600;
 }}
 
 .quote-inline {{
@@ -370,17 +387,50 @@ a {{
   color: #5E5650;
   break-inside: avoid;
 }}
+
+table.mini-tbl {{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2mm 0 2.4mm 0;
+  font-size: 7.7pt;
+  line-height: 1.28;
+  hyphens: none;
+}}
+table.mini-tbl thead {{
+  display: table-header-group;
+}}
+table.mini-tbl th {{
+  background: #FAF6EE;
+  color: #6E2C10;
+  font-weight: 600;
+  text-align: left;
+  padding: 1.3mm 1.8mm;
+  border-top: 0.7pt solid #A8823A;
+  border-bottom: 0.6pt solid #A8823A;
+}}
+table.mini-tbl td {{
+  padding: 1.15mm 1.8mm;
+  border-bottom: 0.3pt solid #E3D6BC;
+  vertical-align: top;
+}}
+table.mini-tbl tr {{
+  break-inside: avoid;
+  page-break-inside: avoid;
+}}
 """
 
 
 def build_html() -> str:
     fig1 = load_svg("fig1_brahmanda_14_lokas.svg")
     fig2 = load_svg("fig2_tres_escalas.svg")
+    fig3 = load_svg("fig3_jambudvipa_mapa.svg")
     fig4 = load_svg("fig4_himalayas_dos_escalas.svg")
     fig5 = load_svg("fig5_kala_cakra_marcos.svg")
     fig6 = load_svg("fig6_australia_akarsana.svg")
     fig7 = load_svg("fig7_torre_densidades.svg")
     fig8 = load_svg("fig8_prabhupada_acintya.svg")
+    fig9 = load_svg("fig9_brujula_meru_magnetismo.svg")
+    fig10 = load_svg("fig10_refutacion_sailing.svg")
 
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -397,8 +447,8 @@ def build_html() -> str:
   </div>
   <div class="banner-kicker">Edición sencilla · Preguntas y respuestas</div>
   <h1 class="banner-title">Cosmología del Śrīmad-Bhāgavatam</h1>
-  <p class="banner-subtitle">Doce preguntas progresivas con diagramas a color</p>
-  <p class="banner-intro">Guía directa y fácil de leer, en el orden natural en que surgen las dudas: desde los dos Himalayas y los catorce planos hasta la rotación, los polos, la gravedad, la densidad y la postura documentada de Śrīla Prabhupāda.</p>
+  <p class="banner-subtitle">Veinte preguntas progresivas con diagramas a color</p>
+  <p class="banner-intro">Guía directa y fácil de leer, en el orden natural en que surgen las dudas: desde los dos Himalayas, los catorce planos, la rotación, la gravedad y la postura de Śrīla Prabhupāda hasta el imperio de los Pāṇḍavas en Jambūdvīpa, el magnetismo de la brújula, Dhruvaloka y el análisis de <em>Sailing to Jambūdvīpa</em>.</p>
 </header>
 
 <!-- Q1 -->
@@ -572,8 +622,147 @@ def build_html() -> str:
   <p class="takeaway"><strong>En una frase:</strong> más allá de etiquetas simplistas, Śrīla Prabhupāda puso la autoridad de Śukadeva Gosvāmī y el principio de <em>acintya</em> por encima de teorías científicas cambiantes.</p>
 </section>
 
+<!-- Q13 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">13</span><h2 class="q-title">¿Qué dominaban exactamente los Pāṇḍavas y Mahārāja Parīkṣit? ¿<em>Bhū-gola</em>, <em>Jambūdvīpa</em> o las siete islas?</h2></div>
+  <p>El <em>Śrīmad-Bhāgavatam</em> distingue dos escalas de soberanía: <strong>Mahārāja Priyavrata</strong> (en una era muy anterior) creó y gobernó las <strong>siete islas</strong> (<em>sapta-dvīpa</em>) de todo Bhū-maṇḍala, repartiendo cada una a uno de sus siete hijos (SB 5.1.31–33). Al final de Dvāpara-yuga, <strong>Mahārāja Yudhiṣṭhira</strong>, los Pāṇḍavas y <strong>Mahārāja Parīkṣit</strong> ejercieron la soberanía directa sobre <strong>Jambūdvīpa</strong> y sus <em>varṣas</em>.</p>
+  <div class="quote-inline">«Incluso hasta los planetas celestiales llegaron las noticias acerca de las posesiones mundanas de Mahārāja Yudhiṣṭhira, los sacrificios mediante los cuales llegaría a un mejor destino, su reina, sus leales hermanos, sus extensas tierras, su soberanía en el planeta Tierra, y su fama, etc.»<span class="cite">SB 1.12.5 · <a href="https://vedabase.cc/es/sb/1/12/5/">vedabase.cc/es/sb/1/12/5/</a></span></div>
+  <div class="quote-inline">«Entonces Mahārāja Parīkṣit conquistó todas las partes del planeta terrenal —Bhadrāśva, Ketumāla, Bharata, la porción septentrional de Kurujāṅgala, Kimpuruṣa, etc.— y exigió tributos a sus respectivos gobernantes.»<span class="cite">SB 1.16.12 · <a href="https://vedabase.cc/es/sb/1/16/12/">vedabase.cc/es/sb/1/16/12/</a></span></div>
+  <div class="sub-label">Los nueve <em>varṣas</em> de Jambūdvīpa y sus ocho cordilleras (SB 5.16.6–10, 5.17–19)</div>
+  <p>Jambūdvīpa mide 100.000 <em>yojanas</em> de diámetro (~1.300.000 km; SB 5.1.33, 5.16.7). En su centro (Ilāvṛta-varṣa) se alza el monte dorado <strong>Sumeru</strong> (100.000 <em>yojanas</em> de alto, 16.000 bajo tierra y 84.000 encima, 32.000 de ancho en la cima), coronado por la ciudad de Brahmā (<em>Śātakaumbhī</em>, SB 5.16.28). Al norte de Ilāvṛta están las cordilleras <em>Nīla, Śveta y Śṛṅgavān</em>; al sur, <em>Niṣadha, Hemakūṭa e Himālaya</em>; al oeste y este, <em>Mālyavān y Gandhamādana</em>.</p>
+  <table class="mini-tbl">
+    <thead><tr><th><em>Varṣa</em></th><th>Posición (respecto a Sumeru)</th><th>Devoto principal</th><th>Forma del Señor</th><th>Cita</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Ilāvṛta-varṣa</strong></td><td>Centro (alrededor de Sumeru)</td><td>Señor Śiva</td><td>Saṅkarṣaṇa</td><td><a href="https://vedabase.cc/es/sb/5/17/16/">SB 5.17.16</a></td></tr>
+      <tr><td><strong>Bhadrāśva-varṣa</strong></td><td>Este (tras Gandhamādana)</td><td>Bhadraśravā</td><td>Hayaśīrṣa / Hayagrīva</td><td><a href="https://vedabase.cc/es/sb/5/18/1/">SB 5.18.1</a></td></tr>
+      <tr><td><strong>Hari-varṣa</strong></td><td>Sur (tras Niṣadha)</td><td>Prahlāda Mahārāja</td><td>Nṛsiṁhadeva</td><td><a href="https://vedabase.cc/es/sb/5/18/7/">SB 5.18.7</a></td></tr>
+      <tr><td><strong>Ketumāla-varṣa</strong></td><td>Oeste (tras Mālyavān)</td><td>Lakṣmīdevī y Saṁvatsara</td><td>Kāmadeva (Pradyumna)</td><td><a href="https://vedabase.cc/es/sb/5/18/15/">SB 5.18.15</a></td></tr>
+      <tr><td><strong>Ramyaka-varṣa</strong></td><td>Norte (tras Nīla)</td><td>Vaivasvata Manu</td><td>Matsya</td><td><a href="https://vedabase.cc/es/sb/5/18/24/">SB 5.18.24</a></td></tr>
+      <tr><td><strong>Hiraṇmaya-varṣa</strong></td><td>Norte (tras Śveta)</td><td>Aryamā</td><td>Kūrma</td><td><a href="https://vedabase.cc/es/sb/5/18/29/">SB 5.18.29</a></td></tr>
+      <tr><td><strong>Uttarakuru-varṣa</strong></td><td>Extremo norte (tras Śṛṅgavān)</td><td>Bhūmi (madre Tierra)</td><td>Varāha</td><td><a href="https://vedabase.cc/es/sb/5/18/34/">SB 5.18.34</a></td></tr>
+      <tr><td><strong>Kimpuruṣa-varṣa</strong></td><td>Sur (entre Hemakūṭa e Himālaya)</td><td>Hanumān</td><td>Śrī Rāmacandra</td><td><a href="https://vedabase.cc/es/sb/5/19/1/">SB 5.19.1</a></td></tr>
+      <tr><td><strong>Bhārata-varṣa</strong></td><td>Extremo sur (al sur del Himālaya)</td><td>Nārada Muni y habitantes</td><td>Nara-Nārāyaṇa</td><td><a href="https://vedabase.cc/es/sb/5/19/9/">SB 5.19.9</a></td></tr>
+    </tbody>
+  </table>
+  <figure class="svg-fig">
+    {fig3}
+    <figcaption><strong>Diagrama 8.</strong> Disposición de los nueve <em>varṣas</em> y las ocho cordilleras de Jambūdvīpa en torno al monte Sumeru.</figcaption>
+  </figure>
+  <div class="sub-label">Las siete islas concéntricas de Bhū-maṇḍala hasta Lokāloka (SB 5.1.32–33, 5.20)</div>
+  <p>Cada isla dobla en anchura a la anterior y está rodeada por un océano de su misma anchura. Más allá del agua dulce se extiende una región habitada, la tierra dorada reflectante (<em>Kāñcanī-bhūmi</em>, SB 5.20.35) y la cordillera <strong>Lokāloka</strong> (límite de los rayos solares, SB 5.20.34, 5.20.37–38).</p>
+  <table class="mini-tbl">
+    <thead><tr><th>#</th><th>Isla (<em>dvīpa</em>)</th><th>Anchura (<em>yojanas</em>)</th><th>Océano que la rodea</th><th>Hijo de Priyavrata</th><th>Adoración a Viṣṇu vía</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><strong>Jambūdvīpa</strong></td><td>100.000</td><td>Agua salada (<em>kṣāroda</em>)</td><td>Āgnīdhra</td><td>Formas directas de Nārāyaṇa</td></tr>
+      <tr><td>2</td><td><strong>Plakṣadvīpa</strong></td><td>200.000</td><td>Jugo de caña (<em>ikṣu-rasoda</em>)</td><td>Idhmajihva</td><td>Sūrya (Sol) · SB 5.20.3–5</td></tr>
+      <tr><td>3</td><td><strong>Śālmalīdvīpa</strong></td><td>400.000</td><td>Licor (<em>suroda</em>)</td><td>Yajñabāhu</td><td>Soma (Luna) · SB 5.20.7, 11</td></tr>
+      <tr><td>4</td><td><strong>Kuśadvīpa</strong></td><td>800.000</td><td>Ghee (<em>ghṛtoda</em>)</td><td>Hiraṇyaretā</td><td>Agni (fuego) · SB 5.20.13, 16</td></tr>
+      <tr><td>5</td><td><strong>Krauñcadvīpa</strong></td><td>1.600.000</td><td>Leche (<em>kṣīroda</em>)</td><td>Ghṛtapṛṣṭha</td><td>Varuṇa (agua) · SB 5.20.18, 22</td></tr>
+      <tr><td>6</td><td><strong>Śākadvīpa</strong></td><td>3.200.000</td><td>Yogur (<em>dadhi-maṇḍoda</em>)</td><td>Medhātithi</td><td>Vāyu (aire) · SB 5.20.24, 27</td></tr>
+      <tr><td>7</td><td><strong>Puṣkaradvīpa</strong></td><td>6.400.000</td><td>Agua dulce (<em>śuddhoda</em>)</td><td>Vītihotra</td><td>Brahmā · SB 5.20.29, 32</td></tr>
+    </tbody>
+  </table>
+  <p class="takeaway"><strong>En una frase:</strong> Priyavrata dividió y gobernó las siete islas de Bhū-maṇḍala; Yudhiṣṭhira y Parīkṣit gobernaron Jambūdvīpa y sus <em>varṣas</em> por tributo (<em>balim</em>).</p>
+</section>
+
+<!-- Q14 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">14</span><h2 class="q-title">¿Esos otros <em>varṣas</em> e islas son «reinos sutiles invisibles en Kali-yuga»?</h2></div>
+  <p>En sentido coloquial suele decirse así, pero conviene precisar dos matices técnicos y textuales:</p>
+  <ul>
+    <li><strong>No son reinos mentales ni fantasmales:</strong> en el <em>Bhāgavatam</em> se llaman <strong><em>bhaumāni svarga-padāni</em></strong> («lugares celestiales en la Tierra», SB 5.17.11). En esos ocho <em>varṣas</em>, los habitantes tienen cuerpos reales muy refinados, viven <strong>10.000 años</strong> con la fuerza de diez mil elefantes, en jardines y lagos llenos de flores, y conciben un solo hijo al final de su vida (SB 5.17.12–13). En islas exteriores como Plakṣadvīpa viven 1.000 años (SB 5.20.3–4).</li>
+    <li><strong>Honestidad textual sobre «invisibles en Kali-yuga»:</strong> ningún verso del <em>Śrīmad-Bhāgavatam</em> dice literalmente «los Pāṇḍavas gobernaban dimensiones sutiles cerradas en Kali-yuga». Esa fórmula es una síntesis interpretativa moderna (por ejemplo, de Sadāpūta dāsa). Lo que sí dice textualmente el <em>Bhāgavatam</em> son cuatro hechos concretos: (1) Yudhiṣṭhira y Parīkṣit gobernaron Jambūdvīpa (SB 1.12.5, 1.16.12); (2) los otros ocho <em>varṣas</em> son <em>bhauma-svarga</em> (SB 5.17.11–12); (3) hasta Parīkṣit existía comunicación interplanetaria y los semidioses se volvían visibles en sus sacrificios (SB 1.16.3, 1.19.18), y a planos superiores «no se permite ninguna entrada forzosa» (SB 1.12.5, significado); (4) con Kali-yuga la humanidad pierde cualificación (SB 1.15.45, 1.1.10).</li>
+    <li><strong>Tensión real entre el Canto 1 y el Canto 5:</strong> en el Canto 1 (escrito en la India hacia 1962–1965), Śrīla Prabhupāda traduce <em>jambū-dvīpa</em> como «el globo o planeta en el que residimos» (SB 1.12.5) y en SB 1.16.12 llama a los <em>varṣas</em> «continentes en el contexto geográfico moderno» (relacionando <em>Ilāvṛta</em> con el Mediterráneo y <em>Kimpuruṣa</em> con Nepal, Bután, Tíbet y China). En el Canto 5 (1975) sigue las medidas puránicas de 100.000 <em>yojanas</em>. La hipótesis de «proyección entre escalas» busca conciliar ambos registros, aunque ni el <em>Bhāgavatam</em> ni Prabhupāda formulan esa teoría explícitamente.</li>
+  </ul>
+  <div class="quote-inline">«Allí no se permite ninguna entrada forzosa. Los insignificantes científicos e ingenieros materiales que han descubierto vehículos para viajar unos pocos miles de kilómetros por el espacio exterior no serán admitidos. Ese no es el modo de llegar a los planetas superiores. Uno debe cualificarse para entrar en tales planetas dichosos mediante el sacrificio y el servicio.»<span class="cite">SB 1.12.5, significado · <a href="https://vedabase.cc/es/sb/1/12/5/">vedabase.cc/es/sb/1/12/5/</a></span></div>
+  <p class="takeaway"><strong>En una frase:</strong> son reinos reales de un plano más elevado (<em>bhauma-svarga</em>), no mentales; decir que se volvieron «invisibles en Kali-yuga» es una síntesis interpretativa, no una cita literal.</p>
+</section>
+
+<!-- Q15 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">15</span><h2 class="q-title">¿Cómo podía gobernar Mahārāja Parīkṣit esos planos si parecía un ser terrenal?</h2></div>
+  <ul>
+    <li><strong>No era un «ser inferior»:</strong> en la visión védica, el rango no depende de la longevidad ni del lujo, sino de la conciencia de Kṛṣṇa. Sūta Gosvāmī lo llama <strong><em>mahā-bhāgavata</em></strong> (devoto puro de primera clase, SB 1.16.1). Los propios semidioses acudían y se hacían visibles en sus sacrificios (SB 1.16.3) y arrojaron flores y tocaron tambores celestiales cuando se sentó a ayunar hasta la muerte (SB 1.19.18).</li>
+    <li><strong>Toda Jambūdvīpa pertenece a <em>Bhūrloka</em>:</strong> los ocho <em>varṣas</em> se llaman <em>bhauma-svarga</em> («cielos en la Tierra», SB 5.17.11) porque están en el plano medio, no en Svargaloka. Al regirlos, Yudhiṣṭhira y Parīkṣit seguían el papel de emperadores (<em>samrāṭ</em>) del plano terrestre, como Priyavrata, Āgnīdhra o Pṛthu.</li>
+    <li><strong>Soberanía por tributo simbólico (<em>balim</em>):</strong> en su clase sobre SB 1.16.12 (<a href="https://vedabase.cc/transcripts/740109sbla/">740109sbla</a>, 9 de enero de 1974), Prabhupāda explica que el emperador no reemplazaba a los reyes locales ni administraba cada país como un Estado moderno: confirmaba que siguieran el <em>dharma</em> y exigía un tributo simbólico de reconocimiento.</li>
+    <li><strong>Valor único de Bhārata-varṣa:</strong> incluso los semidioses envidian nacer como seres humanos en Bhārata-varṣa porque es el <em>karma-kṣetra</em> donde el contraste de las tres modalidades despierta el deseo de liberación y facilita el <em>bhakti-yoga</em> (SB 5.19.19–21).</li>
+  </ul>
+  <p class="takeaway"><strong>En una frase:</strong> Parīkṣit no era un mortal débil mandando sobre seres superiores, sino un <em>mahā-bhāgavata</em> honrado por los propios semidioses que ejercía soberanía por tributo sobre <em>Bhūrloka</em>.</p>
+</section>
+
+<!-- Q16 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">16</span><h2 class="q-title">¿Por qué la brújula siempre apunta al norte? ¿Qué dicen los <em>Vedas</em> y tratados sánscritos sobre el magnetismo?</h2></div>
+  <p><strong>Ni los <em>Vedas</em>, ni el <em>Śrīmad-Bhāgavatam</em>, ni los <em>Purāṇas</em> ni el <em>Sūrya-siddhānta</em> explican por qué una aguja magnética apunta al norte.</strong> Atribuir a las escrituras que «la brújula apunta al monte Meru» es especulación moderna.</p>
+  <ul>
+    <li><strong>El imán (<em>ākarṣa</em>) en el <em>Bhāgavatam</em>:</strong> el texto usa la atracción entre el hierro y el imán como hecho natural conocido para ilustrar que todo movimiento responde a una fuerza superior, la voluntad de Kṛṣṇa (SB 4.11.17, 5.18.38 y 7.5.14).</li>
+    <li><strong>Tratados sánscritos clásicos:</strong> la <em>Suśruta-saṁhitā</em> y obras alquímicas como el <em>Rasaratna-samuccaya</em> llaman al imán <em>ayaskānta</em> («amante del hierro»), <em>cumbaka</em> («el que atrae/besa») o <em>kāntaloha</em>, y distinguen cinco tipos según su fuerza (<em>bhramaka, cumbaka, karṣaka, drāvaka y romakānta</em>). El <em>Yuktikalpataru</em> (s. XI) desaconseja clavos de hierro en barcos oceánicos por temor a rocas magnéticas marinas. Y el <em>matsya-yantra</em> (pez de hierro imantado en aceite) aparece en crónicas medievales de navegación india (como el <em>Kanz al-Tujjār</em>, s. XIII); en los <em>Purāṇas</em> ese nombre designa un diagrama sagrado de <em>Vāstu</em>, no una brújula.</li>
+    <li><strong>Qué dijo Śrīla Prabhupāda sobre la brújula:</strong> el 3 de julio de 1977 en Vṛndāvana (<a href="https://vedabase.cc/transcripts/770703dcvrn/">770703dcvrn</a>), cuando Tamāla Kṛṣṇa planteó que los aviones siguen su brújula hacia el oeste o el este, Prabhupāda no negó el instrumento: respondió que funciona dentro de nuestro ámbito condicionado, pero bajo un control superior.</li>
+  </ul>
+  <div class="quote-inline">«Mi querido Dhruva, la Suprema Personalidad de Dios está libre de la contaminación de las modalidades materiales de la naturaleza. Él es la causa remota de la creación de esta manifestación cósmica material, pues da el impulso que produce muchas otras causas y efectos, haciendo que todo el universo se mueva, como un hierro movido por la fuerza intrínseca de un imán.»<span class="cite">SB 4.11.17 · <a href="https://vedabase.cc/es/sb/4/11/17/">vedabase.cc/es/sb/4/11/17/</a></span></div>
+  <div class="quote-inline">Tamāla Kṛṣṇa: «So something's wrong with their instrument. When they fly from Los Angeles and their compass...»<br>Śrīla Prabhupāda: «Nothing is wrong. From their estimate it is all right. But there is superior power.»<span class="cite">Conversación en Vṛndāvana, 3 de julio de 1977 · <a href="https://vedabase.cc/transcripts/770703dcvrn/">770703dcvrn</a></span></div>
+  <p class="takeaway"><strong>En una frase:</strong> los <em>Vedas</em> usan el imán para enseñar que Kṛṣṇa mueve la materia, no para explicar la brújula; Prabhupāda aceptó que el instrumento sirve dentro de nuestro límite.</p>
+</section>
+
+<!-- Q17 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">17</span><h2 class="q-title">¿Qué hay al norte de <em>bhū-gola</em>? ¿Su Polo Norte es magnético? ¿Cómo se entiende su magnetismo?</h2></div>
+  <ul>
+    <li><strong>En <em>Jambūdvīpa</em> (Canto 5):</strong> al norte de Bhārata-varṣa se suceden Himālaya, Kimpuruṣa-varṣa, Hemakūṭa, Hari-varṣa, Niṣadha e Ilāvṛta-varṣa con el monte dorado <strong>Sumeru</strong>; más al norte, Nīla, Ramyaka, Śveta, Hiraṇmaya, Śṛṅgavān y Uttarakuru (SB 5.16.7–9). En el cielo, sobre ese eje, brilla <strong>Dhruvaloka</strong> (SB 5.23.2).</li>
+    <li><strong>En el <em>Sūrya-siddhānta</em> (cap. 12–13):</strong> hablando de la esfera terrestre (<em>bhū-gola</em>), el Polo Norte (llamado allí <em>Meru</em>) es el extremo geométrico del eje que apunta directamente bajo la estrella polar (<em>Dhruva</em>); el Polo Sur es <em>Baḍavānala</em>. <strong>Ningún texto védico lo define como un polo magnético.</strong></li>
+    <li><strong>Cómo se entiende el magnetismo de <em>bhū-gola</em>:</strong> en dos planos que no chocan. En el plano físico (el <em>cómo</em>), el campo magnético terrestre es un fenómeno real de <em>prakṛti</em> alineado aproximadamente con el eje norte–sur (coherente con el <em>«Nothing is wrong»</em> de Prabhupāda). En el plano causal védico (el <em>por qué último</em>), toda atracción natural (<em>ākarṣa</em>, SB 4.11.17, 7.5.14) está sostenida por la energía de Kṛṣṇa.</li>
+  </ul>
+  <p class="takeaway"><strong>En una frase:</strong> el Polo Norte védico de <em>bhū-gola</em> es celeste (eje hacia Dhruva), no magnético; el magnetismo medible es una propiedad física de <em>prakṛti</em> sostenida por Kṛṣṇa.</p>
+</section>
+
+<!-- Q18 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">18</span><h2 class="q-title">Si la brújula apunta al norte, ¿por qué no apunta a Meru? ¿Y por qué aun así nos sirve?</h2></div>
+  <ul>
+    <li><strong>El polo magnético se mueve; Meru es fijo:</strong> la aguja no señala el Polo Norte geográfico/celeste (el eje fijo), sino el <strong>polo norte magnético</strong>, que hoy está desplazado cientos de kilómetros y ha avanzado más de 2.000 km desde Canadá hacia Siberia en el último siglo (~40–50 km al año).</li>
+    <li><strong>Meru es de oro, no un imán:</strong> el <em>Bhāgavatam</em> describe Sumeru hecho de oro puro (SB 5.16.7), que no es magnético. Además, basta acercar un imán pequeño a una brújula para desviarla: la aguja obedece al campo magnético local de <em>bhū-gola</em>.</li>
+    <li><strong>Por qué sigue sirviendo en la práctica:</strong> en latitudes medias y bajas el desvío (<em>declinación magnética</em>) es pequeño (en España hoy oscila entre 0° y 2°), de modo que basta para orientarse a pie. En barcos y aviones se corrige mediante cartas que se actualizan cada pocos años. Cerca de los polos geográficos, la brújula <strong>deja de ser fiable</strong> y puede señalar hacia el este, el oeste o el sur; allí se emplean giróscopos y GPS.</li>
+  </ul>
+  <figure class="svg-fig">
+    {fig9}
+    <figcaption><strong>Diagrama 9.</strong> Diferencia entre el eje celeste fijo (Meru / Dhruva), el polo magnético móvil de <em>bhū-gola</em> y el mito europeo de <em>Rupes Nigra</em>.</figcaption>
+  </figure>
+  <p class="takeaway"><strong>En una frase:</strong> la brújula sigue el campo magnético móvil de <em>bhū-gola</em> (no a Meru), y nos sirve porque su declinación es pequeña lejos de los polos.</p>
+</section>
+
+<!-- Q19 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">19</span><h2 class="q-title">¿Se mueve Dhruvaloka? ¿Existe <em>Rupes Nigra</em> en el concepto védico?</h2></div>
+  <ul>
+    <li><strong>Dhruvaloka no se mueve:</strong> la propia palabra sánscrita <em>dhruva</em> significa «fijo, inamovible». En SB 5.23.2 se la describe como el pivote central fijo alrededor del cual giran el Sol, la Luna, los planetas y las estrellas, impulsados por el tiempo (<em>kāla</em>) como bueyes atados a un poste central de trilla (SB 5.23.3). En astronomía observacional, la estrella visible Polaris sí se aleja lentamente del polo celeste norte a lo largo de milenios por la precesión de los equinoccios, pero en el <em>Bhāgavatam</em> Dhruvaloka permanece fija durante todo el <em>kalpa</em>.</li>
+    <li><strong><em>Rupes Nigra</em> no existe en los <em>Vedas</em>:</strong> esa «Roca Negra» magnética en el Polo Norte proviene exclusivamente de la cartografía europea medieval y renacentista (el relato <em>Inventio Fortunata</em> del siglo XIV y los mapas árticos de Gerardus Mercator de 1569 y 1595). En internet suele confundirse con el monte Sumeru por un parecido visual superficial, pero Sumeru es de oro puro (SB 5.16.7) y ningún texto sánscrito lo describe como una roca negra ni como un imán.</li>
+  </ul>
+  <div class="quote-inline">«Establecida por la suprema voluntad de la Suprema Personalidad de Dios, la Estrella Polar, el planeta de Mahārāja Dhruva, brilla constantemente como pivote central en torno al que giran todas las estrellas y planetas. El muy poderoso factor tiempo, que es invisible y jamás duerme, hace que esos astros giren sin cesar en torno a ella.»<span class="cite">SB 5.23.2 · <a href="https://vedabase.cc/es/sb/5/23/2/">vedabase.cc/es/sb/5/23/2/</a></span></div>
+  <p class="takeaway"><strong>En una frase:</strong> Dhruvaloka es el pivote inmóvil del <em>Bhāgavatam</em>, y <em>Rupes Nigra</em> es una leyenda cartográfica europea del siglo XVI ajena a los <em>Vedas</em>.</p>
+</section>
+
+<!-- Q20 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">20</span><h2 class="q-title">Análisis crítico: ¿se sostiene el ensayo <em>Sailing to Jambūdvīpa</em> (<em>iskcon-truth.com</em>)?</h2></div>
+  <p>En <em>Sailing to Jambūdvīpa</em> (Parte 1, 2015), Māyeśvara dāsa defiende que el <em>Bhāgavatam</em> avala la Tierra plana moderna y que el resto de Bhārata-varṣa y Jambūdvīpa serían alcanzables en barco. Se le pueden conceder dos puntos: en el Canto 5 Bhū-maṇḍala es un disco plano circular, y dibujar una esfera azul flotando sobre el océano salado (como en una animación de <em>Vedic Cosmos</em>) es una solución gráfica discutible. Pero el resto de su tesis cae por <strong>siete fallos concretos</strong>:</p>
+  <ol style="margin:0.8mm 0 2mm 0;padding-left:5mm;font-size:9.3pt;line-height:1.36;">
+    <li style="margin-bottom:1.1mm;"><strong>Autorrefutación con el <em>Golādhyāya</em>:</strong> cita el significado de Prabhupāda en CC Antya 2.10, que remite al <em>Siddhānta-śiromaṇi</em>, cap. 1 (<em>Golādhyāya</em>). Esa palabra significa «Capítulo sobre la Esfera»: la misma obra que prueba los nueve <em>khaṇḍas</em> enseña que nuestra Tierra es una esfera sostenida por <em>ākarṣaṇa-śakti</em> y refuta la apariencia plana por su gran circunferencia.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Omisiones selectivas de Śrīla Prabhupāda:</strong> oculta que en el palabra por palabra de SB 1.12.5 Prabhupāda define <em>jambū-dvīpa</em> como «el globo o planeta en el que residimos», que en SB 1.16.12 llama «continentes» a los <em>varṣas</em>, que en la propia conversación de 1977 dice <em>«No, about this earth globe»</em>, y que el 5 de julio de 1977 (<em>770705dcvrn</em>) rechazó tanto la etiqueta «plana» como «redonda» en favor de <em>acintya</em>.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Incompatibilidad con el terraplanismo de 2015:</strong> internet pone el Ártico en el centro y un Sol diminuto (~50 km) a ~5.000 km de altura. El <em>Bhāgavatam</em> pone a Sumeru en el centro de Ilāvṛta-varṣa, a Bhārata-varṣa en el borde sur, y una órbita solar de <strong>95.100.000 <em>yojanas</em></strong> sobre Mānasottara (SB 5.21.7).</li>
+    <li style="margin-bottom:1.1mm;"><strong>Pruebas observables sin la NASA:</strong> la esfericidad se midió dos mil años antes de la NASA. Dos polos celestes con giro opuesto (antihorario en el norte, horario en el sur), ocasos reales a 0°, sol de medianoche antártico en diciembre y vuelos directos como Sídney–Santiago (~12,5 h) refutan un disco plano único.</li>
+    <li style="margin-bottom:1.1mm;"><strong>El «viaje en barco» se contradice solo:</strong> el propio pasaje del <em>Mārkaṇḍeya Purāṇa</em> que el autor cita llama a las nueve divisiones «mutuamente inaccesibles» (y él mismo confiesa no saber cómo encajarlo). Además, no existen Himalayas físicos de 129.000 km bloqueando los vuelos actuales sobre el Everest de 8,85 km.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Mal uso del peregrinaje de los Pāṇḍavas (<em>Vana Parva</em>):</strong> el autor admite que los Pāṇḍavas eran seres extraordinarios guiados por Lomaśa Muni y que Arjuna viajaba incluso a Indraloka; su viaje no prueba que hoy podamos navegar hacia esos <em>varṣas</em> en barco ordinario.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Lectura forzada de 1977 sobre Varāhadeva:</strong> en ese diálogo solo se aclaró qué levantó Varāha en SB 3.13.41 (<em>Bhū-maṇḍala</em> / <em>Bhūmi</em>), sin avalar nunca el terraplanismo de internet.</li>
+  </ol>
+  <figure class="svg-fig">
+    {fig10}
+    <figcaption><strong>Diagrama 10.</strong> Contraste entre <em>Sailing to Jambūdvīpa</em> (terraplanismo 2015), la astronomía india clásica y el <em>Śrīmad-Bhāgavatam</em>.</figcaption>
+  </figure>
+  <p class="takeaway"><strong>En una frase:</strong> reducir Bhū-maṇḍala a un disco plano navegable en barco contradice a la vez la observación más básica, el <em>Golādhyāya</em> y el propio Quinto Canto.</p>
+</section>
+
 <footer class="footer-note">
-  <strong>Fuentes verificadas:</strong> todas las citas escriturales proceden literalmente de las ediciones en español en <a href="https://vedabase.cc/es/">vedabase.cc/es</a> (<em>BG 15.13; SB 3.13.34; SB 5.4.9, 5.16.1, 5.16.4–5, 5.16.7, 5.16.9–10, 5.17.9, 5.19.16–21, 5.20.2, 5.20.35, 5.20.38, 5.21.4, 5.21.8–9, 5.21.12, 5.22.2, 5.23.2–3, 5.24.7, 5.25.1–2</em>) y de la transcripción íntegra en <a href="https://vedabase.cc/transcripts/770705dcvrn/">vedabase.cc/transcripts/770705dcvrn/</a>. Composición en EB Garamond.
+  <strong>Fuentes verificadas:</strong> todas las citas escriturales proceden literalmente de las ediciones en español en <a href="https://vedabase.cc/es/">vedabase.cc/es</a> (<em>BG 15.13; CC Antya 2.10; SB 1.1.10, 1.12.5, 1.15.45, 1.16.1, 1.16.3, 1.16.12, 1.19.18, 3.13.34, 4.11.17, 5.1.31–33, 5.4.9, 5.16.1, 5.16.4–10, 5.16.28, 5.17.9, 5.17.11–14, 5.17.16, 5.18.1, 5.18.7, 5.18.15, 5.18.24, 5.18.29, 5.18.34, 5.18.38, 5.19.1, 5.19.9, 5.19.16–21, 5.20.2–38, 5.21.4, 5.21.7–9, 5.21.12, 5.22.2, 5.23.1–3, 5.24.7, 5.25.1–2, 7.5.14</em>) y de las transcripciones en <a href="https://vedabase.cc/transcripts/740109sbla/">740109sbla</a>, <a href="https://vedabase.cc/transcripts/770703dcvrn/">770703dcvrn</a> y <a href="https://vedabase.cc/transcripts/770705dcvrn/">770705dcvrn</a>. Composición en EB Garamond.
 </footer>
 
 </body>
@@ -587,7 +776,8 @@ def main():
     print(f"Wrote {HTML_OUT} ({len(html):,} chars)")
 
     cleaned = re.sub(r"<svg.*?</svg>", "", html, flags=re.S)
-    em_hits = [ln for ln in cleaned.splitlines() if "—" in ln]
+    no_quotes = re.sub(r'<div class="quote-inline">.*?</div>', "", cleaned, flags=re.S)
+    em_hits = [ln for ln in no_quotes.splitlines() if "—" in ln]
     print(f"EM_DASHES_OUTSIDE_QUOTES: {len(em_hits)}")
     bad_glyphs = [g for g in ("✦", "♦") if g in cleaned]
     print(f"MISSING_GLYPH_HITS: {bad_glyphs}")

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232">
+  <rect width="640" height="232" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="21" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#7A5C3E">COMPARATIVA: TERRAPLANISMO 2015 · ASTRONOMÍA VÉDICA · ŚRĪMAD-BHĀGAVATAM</text>
+
+  <!-- Column headers -->
+  <rect x="18" y="34" width="114" height="26" rx="4" fill="#EDE5D6" stroke="#D9CEBC" stroke-width="0.8"/>
+  <text x="75" y="50" font-family="'Avenir Next', sans-serif" font-size="7.2" font-weight="700" text-anchor="middle" fill="#5E5650">CRITERIO</text>
+
+  <rect x="138" y="34" width="156" height="26" rx="4" fill="#F3E5E2" stroke="#B23A2E" stroke-width="1"/>
+  <text x="216" y="45" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="700" text-anchor="middle" fill="#8C2B22">SAILING TO JAMBŪDVĪPA</text>
+  <text x="216" y="54" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">(Terraplanismo 2015)</text>
+
+  <rect x="300" y="34" width="158" height="26" rx="4" fill="#E8EEF2" stroke="#3B5B6D" stroke-width="1"/>
+  <text x="379" y="45" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="700" text-anchor="middle" fill="#3B5B6D">JYOTIṢA CLÁSICO</text>
+  <text x="379" y="54" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">Sūrya-siddhānta · Golādhyāya</text>
+
+  <rect x="464" y="34" width="158" height="26" rx="4" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.1"/>
+  <text x="543" y="45" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="700" text-anchor="middle" fill="#7A5C3E">ŚRĪMAD-BHĀGAVATAM</text>
+  <text x="543" y="54" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">Cantos 1 y 5 · Śrīla Prabhupāda</text>
+
+  <!-- Row 1: Center -->
+  <rect x="18" y="66" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="85" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Centro del mapa</text>
+
+  <rect x="138" y="66" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="80" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Ártico en el centro</text>
+  <text x="216" y="90" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">muro de hielo antártico</text>
+
+  <rect x="300" y="66" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="80" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Meru = eje Polo Norte</text>
+  <text x="379" y="90" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">Baḍavānala = Polo Sur</text>
+
+  <rect x="464" y="66" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="80" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Sumeru en Ilāvṛta-varṣa</text>
+  <text x="543" y="90" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">Bhārata-varṣa al extremo sur</text>
+
+  <!-- Row 2: Shape -->
+  <rect x="18" y="103" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="122" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Nuestra Tierra</text>
+
+  <rect x="138" y="103" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="117" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Disco plano ordinario</text>
+  <text x="216" y="127" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">niega el globo</text>
+
+  <rect x="300" y="103" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="117" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Esfera (bhū-gola)</text>
+  <text x="379" y="127" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">sostenida por ākarṣaṇa-śakti</text>
+
+  <rect x="464" y="103" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="117" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Bhū-maṇḍala (disco plano)</text>
+  <text x="543" y="127" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">y acintya (no «plana» simplista)</text>
+
+  <!-- Row 3: Sun and Poles -->
+  <rect x="18" y="140" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="159" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Sol y polos</text>
+
+  <rect x="138" y="140" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="154" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Sol pequeño (~50 km)</text>
+  <text x="216" y="164" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">falla en polo sur celeste y ocaso</text>
+
+  <rect x="300" y="140" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="154" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Dos polos opuestos</text>
+  <text x="379" y="164" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">6 meses día / 6 meses noche</text>
+
+  <rect x="464" y="140" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="154" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Órbita 95,1 M yojanas</text>
+  <text x="543" y="164" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">sobre Mānasottara (SB 5.21.7)</text>
+
+  <!-- Row 4: Access to other varṣas -->
+  <rect x="18" y="177" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="196" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Otros varṣas</text>
+
+  <rect x="138" y="177" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="191" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">«Navegables en barco»</text>
+  <text x="216" y="201" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">contradice Himālaya 129.000 km</text>
+
+  <rect x="300" y="177" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="191" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">9 khaṇḍas en Bhārata</text>
+  <text x="379" y="201" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">citado en CC Antya 2.10</text>
+
+  <rect x="464" y="177" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="191" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Bhauma-svarga (SB 5.17.11)</text>
+  <text x="543" y="201" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">sin entrada forzosa (SB 1.12.5)</text>
+
+  <text x="320" y="223" font-family="'Avenir Next', sans-serif" font-size="6.6" font-style="italic" text-anchor="middle" fill="#5E5650">El literalismo «navegable» choca a la vez con la astronomía observable, con el Golādhyāya y con el propio Canto 5.</text>
+</svg>

@@ -6,37 +6,37 @@
   <style>
 @font-face {
   font-family: 'EB Garamond';
-  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-Regular.otf') format('opentype');
+  src: url('file:///Users/jaganat/git_projects_local/cosmologia-bhagavatam/assets/fonts/EBGaramond-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: 'EB Garamond';
-  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-Italic.otf') format('opentype');
+  src: url('file:///Users/jaganat/git_projects_local/cosmologia-bhagavatam/assets/fonts/EBGaramond-Italic.otf') format('opentype');
   font-weight: 400;
   font-style: italic;
 }
 @font-face {
   font-family: 'EB Garamond';
-  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-Medium.otf') format('opentype');
+  src: url('file:///Users/jaganat/git_projects_local/cosmologia-bhagavatam/assets/fonts/EBGaramond-Medium.otf') format('opentype');
   font-weight: 500;
   font-style: normal;
 }
 @font-face {
   font-family: 'EB Garamond';
-  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-MediumItalic.otf') format('opentype');
+  src: url('file:///Users/jaganat/git_projects_local/cosmologia-bhagavatam/assets/fonts/EBGaramond-MediumItalic.otf') format('opentype');
   font-weight: 500;
   font-style: italic;
 }
 @font-face {
   font-family: 'EB Garamond';
-  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-SemiBold.otf') format('opentype');
+  src: url('file:///Users/jaganat/git_projects_local/cosmologia-bhagavatam/assets/fonts/EBGaramond-SemiBold.otf') format('opentype');
   font-weight: 600;
   font-style: normal;
 }
 @font-face {
   font-family: 'EB Garamond';
-  src: url('file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/fonts/EBGaramond-SemiBoldItalic.otf') format('opentype');
+  src: url('file:///Users/jaganat/git_projects_local/cosmologia-bhagavatam/assets/fonts/EBGaramond-SemiBoldItalic.otf') format('opentype');
   font-weight: 600;
   font-style: italic;
 }
@@ -200,7 +200,7 @@ h2.q-title {
   list-style: none;
 }
 
-.qa-block li {
+.qa-block ul > li {
   position: relative;
   margin-bottom: 1.1mm;
   font-size: 9.5pt;
@@ -208,13 +208,30 @@ h2.q-title {
   text-align: left;
 }
 
-.qa-block li::before {
+.qa-block ul > li::before {
   content: "•";
   color: #A8823A;
   font-size: 8.5pt;
   position: absolute;
   left: -3.4mm;
   top: 0;
+}
+
+.qa-block ol {
+  margin: 0.8mm 0 2.2mm 0;
+  padding-left: 5mm;
+}
+
+.qa-block ol > li {
+  margin-bottom: 1.1mm;
+  font-size: 9.3pt;
+  line-height: 1.36;
+  text-align: left;
+}
+
+.qa-block ol > li::marker {
+  color: #6E2C10;
+  font-weight: 600;
 }
 
 .quote-inline {
@@ -344,18 +361,48 @@ a {
   color: #5E5650;
   break-inside: avoid;
 }
+
+table.mini-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2mm 0 2.4mm 0;
+  font-size: 7.7pt;
+  line-height: 1.28;
+  hyphens: none;
+}
+table.mini-tbl thead {
+  display: table-header-group;
+}
+table.mini-tbl th {
+  background: #FAF6EE;
+  color: #6E2C10;
+  font-weight: 600;
+  text-align: left;
+  padding: 1.3mm 1.8mm;
+  border-top: 0.7pt solid #A8823A;
+  border-bottom: 0.6pt solid #A8823A;
+}
+table.mini-tbl td {
+  padding: 1.15mm 1.8mm;
+  border-bottom: 0.3pt solid #E3D6BC;
+  vertical-align: top;
+}
+table.mini-tbl tr {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
 </style>
 </head>
 <body>
 
 <header class="title-banner">
   <div class="banner-medallion">
-    <img src="file:///Volumes/VedabaseWork/git_projects/cosmologia-bhagavatam/assets/cover.jpg" alt="Illustration of Bhū-maṇḍala">
+    <img src="file:///Users/jaganat/git_projects_local/cosmologia-bhagavatam/assets/cover.jpg" alt="Illustration of Bhū-maṇḍala">
   </div>
   <div class="banner-kicker">Simple Edition · Questions &amp; Answers</div>
   <h1 class="banner-title">Cosmology of Śrīmad-Bhāgavatam</h1>
-  <p class="banner-subtitle">Twelve progressive questions with color diagrams</p>
-  <p class="banner-intro">A direct, readable guide following the natural order in which questions arise: from the two Himalayas and the fourteen planes to rotation, the poles, gravity, density, and Śrīla Prabhupāda's documented position.</p>
+  <p class="banner-subtitle">Twenty progressive questions with color diagrams</p>
+  <p class="banner-intro">A direct, readable guide following the natural order in which questions arise: from the two Himalayas, the fourteen planes, rotation, gravity, and Śrīla Prabhupāda's position to the Pāṇḍavas' rule over Jambūdvīpa, compass magnetism, Dhruvaloka, and a review of <em>Sailing to Jambūdvīpa</em>.</p>
 </header>
 
 <!-- Q1 -->
@@ -1112,8 +1159,403 @@ a {
   <p class="takeaway"><strong>In one sentence:</strong> past simple labels, Śrīla Prabhupāda placed Śukadeva Gosvāmī's authority and <em>acintya</em> above shifting scientific theories.</p>
 </section>
 
+<!-- Q13 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">13</span><h2 class="q-title">What exactly did the Pāṇḍavas and Mahārāja Parīkṣit rule? <em>Bhū-gola</em>, <em>Jambūdvīpa</em>, or all seven islands?</h2></div>
+  <p>The <em>Śrīmad-Bhāgavatam</em> distinguishes two scales of sovereignty: <strong>Mahārāja Priyavrata</strong> (in a far earlier age) formed and ruled all <strong>seven islands</strong> (<em>sapta-dvīpa</em>) of Bhū-maṇḍala, assigning one to each of his seven sons (SB 5.1.31–33). At the close of Dvāpara-yuga, <strong>Mahārāja Yudhiṣṭhira</strong>, the Pāṇḍavas, and <strong>Mahārāja Parīkṣit</strong> held direct sovereignty over <strong>Jambūdvīpa</strong> and its <em>varṣas</em>.</p>
+  <div class="quote-inline">"News even reached the celestial planets about Mahārāja Yudhiṣṭhira's worldly possessions, the sacrifices by which he would attain a better destination, his queen, his stalwart brothers, his extensive land, his sovereignty over the planet earth, and his fame, etc."<span class="cite">SB 1.12.5 · <a href="https://vedabase.cc/sb/1/12/5/">vedabase.cc/sb/1/12/5/</a></span></div>
+  <div class="quote-inline">"Mahārāja Parīkṣit then conquered all parts of the earthly planet—Bhadrāśva, Ketumāla, Bharata, the Northern portion of Kurujāṅgala, Kimpuruṣa, etc.—and exacted tributes from their respective rulers."<span class="cite">SB 1.16.12 · <a href="https://vedabase.cc/sb/1/16/12/">vedabase.cc/sb/1/16/12/</a></span></div>
+  <div class="sub-label">The nine <em>varṣas</em> of Jambūdvīpa and eight boundary ranges (SB 5.16.6–10, 5.17–19)</div>
+  <p>Jambūdvīpa spans 100,000 <em>yojanas</em> across (~800,000 miles; SB 5.1.33, 5.16.7). At its center (Ilāvṛta-varṣa) rises golden <strong>Mount Sumeru</strong> (100,000 <em>yojanas</em> tall, 16,000 below ground and 84,000 above, 32,000 wide at its summit), crowned by Brahmā's golden city (<em>Śātakaumbhī</em>, SB 5.16.28). North of Ilāvṛta stand <em>Nīla, Śveta, and Śṛṅgavān</em>; south stand <em>Niṣadha, Hemakūṭa, and Himālaya</em>; west and east stand <em>Mālyavān and Gandhamādana</em>.</p>
+  <table class="mini-tbl">
+    <thead><tr><th><em>Varṣa</em></th><th>Position (from Sumeru)</th><th>Chief devotee</th><th>Form of the Lord</th><th>Ref.</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Ilāvṛta-varṣa</strong></td><td>Center (around Sumeru)</td><td>Lord Śiva</td><td>Saṅkarṣaṇa</td><td><a href="https://vedabase.cc/sb/5/17/16/">SB 5.17.16</a></td></tr>
+      <tr><td><strong>Bhadrāśva-varṣa</strong></td><td>East (beyond Gandhamādana)</td><td>Bhadraśravā</td><td>Hayaśīrṣa / Hayagrīva</td><td><a href="https://vedabase.cc/sb/5/18/1/">SB 5.18.1</a></td></tr>
+      <tr><td><strong>Hari-varṣa</strong></td><td>South (beyond Niṣadha)</td><td>Prahlāda Mahārāja</td><td>Nṛsiṁhadeva</td><td><a href="https://vedabase.cc/sb/5/18/7/">SB 5.18.7</a></td></tr>
+      <tr><td><strong>Ketumāla-varṣa</strong></td><td>West (beyond Mālyavān)</td><td>Lakṣmīdevī &amp; Saṁvatsara</td><td>Kāmadeva (Pradyumna)</td><td><a href="https://vedabase.cc/sb/5/18/15/">SB 5.18.15</a></td></tr>
+      <tr><td><strong>Ramyaka-varṣa</strong></td><td>North (beyond Nīla)</td><td>Vaivasvata Manu</td><td>Matsya</td><td><a href="https://vedabase.cc/sb/5/18/24/">SB 5.18.24</a></td></tr>
+      <tr><td><strong>Hiraṇmaya-varṣa</strong></td><td>North (beyond Śveta)</td><td>Aryamā</td><td>Kūrma</td><td><a href="https://vedabase.cc/sb/5/18/29/">SB 5.18.29</a></td></tr>
+      <tr><td><strong>Uttarakuru-varṣa</strong></td><td>Far north (beyond Śṛṅgavān)</td><td>Bhūmi (Mother Earth)</td><td>Varāha</td><td><a href="https://vedabase.cc/sb/5/18/34/">SB 5.18.34</a></td></tr>
+      <tr><td><strong>Kimpuruṣa-varṣa</strong></td><td>South (Hemakūṭa–Himālaya)</td><td>Hanumān</td><td>Śrī Rāmacandra</td><td><a href="https://vedabase.cc/sb/5/19/1/">SB 5.19.1</a></td></tr>
+      <tr><td><strong>Bhārata-varṣa</strong></td><td>Far south (south of Himālaya)</td><td>Nārada Muni &amp; residents</td><td>Nara-Nārāyaṇa</td><td><a href="https://vedabase.cc/sb/5/19/9/">SB 5.19.9</a></td></tr>
+    </tbody>
+  </table>
+  <figure class="svg-fig">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 448">
+  <defs>
+    <clipPath id="jambuClip">
+      <circle cx="240" cy="233" r="184"/>
+    </clipPath>
+  </defs>
+
+  <rect width="640" height="448" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="22" font-family="'Avenir Next', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7A5C3E">TOP-DOWN MAP OF JAMBŪDVĪPA (100,000 YOJANAS)</text>
+
+  <circle cx="240" cy="233" r="193" fill="#D5E1E8" stroke="#3B5B6D" stroke-width="1.2" opacity="0.9"/>
+  <circle cx="240" cy="233" r="184" fill="#F4ECDA" stroke="#1E2430" stroke-width="1.8"/>
+
+  <g clip-path="url(#jambuClip)">
+    <rect x="40" y="358" width="400" height="70" fill="#B88A44" opacity="0.32"/>
+    <rect x="160" y="188" width="160" height="90" fill="#EFE0BF" opacity="0.85"/>
+
+    <rect x="40" y="106" width="400" height="10" fill="#8C6A4A" opacity="0.72"/>
+    <rect x="40" y="146" width="400" height="10" fill="#8C6A4A" opacity="0.72"/>
+    <rect x="40" y="186" width="400" height="10" fill="#7A5C3E" opacity="0.85"/>
+    <rect x="40" y="270" width="400" height="10" fill="#7A5C3E" opacity="0.85"/>
+    <rect x="40" y="310" width="400" height="10" fill="#8C6A4A" opacity="0.72"/>
+    <rect x="40" y="350" width="400" height="11" fill="#3B5B6D" opacity="0.92"/>
+
+    <rect x="158" y="196" width="10" height="74" fill="#7A5C3E" opacity="0.82"/>
+    <rect x="312" y="196" width="10" height="74" fill="#7A5C3E" opacity="0.82"/>
+
+    <polygon points="240,207 258,218 258,248 240,259 222,248 222,218" fill="#C9963B" stroke="#5A4024" stroke-width="1.2"/>
+    <polygon points="240,216 250,222 250,244 240,250 230,244 230,222" fill="#E6C374" stroke="#7A5C3E" stroke-width="0.7"/>
+    <circle cx="240" cy="233" r="3" fill="#5A4024"/>
+  </g>
+
+  <g font-family="'Avenir Next', sans-serif" text-anchor="middle" fill="#1E2430">
+    <text x="240" y="90" font-size="10" font-weight="600">Kuru-varṣa</text>
+    <text x="240" y="132" font-size="9.5" font-weight="600">Hiraṇmaya-varṣa</text>
+    <text x="240" y="172" font-size="9.5" font-weight="600">Ramyaka-varṣa</text>
+
+    <text x="240" y="114.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Śṛṅgavān</text>
+    <text x="240" y="154.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Śveta</text>
+    <text x="240" y="194.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Nīla</text>
+
+    <text x="112" y="231" font-size="9.5" font-weight="600">Ketumāla-</text>
+    <text x="112" y="243" font-size="9.5" font-weight="600">varṣa</text>
+    <text x="368" y="231" font-size="9.5" font-weight="600">Bhadrāśva-</text>
+    <text x="368" y="243" font-size="9.5" font-weight="600">varṣa</text>
+
+    <text x="240" y="209" font-size="8.6" font-weight="700" fill="#5A4024">Ilāvṛta-varṣa</text>
+    <text x="240" y="266" font-size="8" font-weight="700" fill="#5A4024">Sumeru</text>
+
+    <text x="163" y="233" font-size="7.2" fill="#FBF8F2" font-weight="700" transform="rotate(-90 163 233)">Mālyavān</text>
+    <text x="317" y="233" font-size="7.2" fill="#FBF8F2" font-weight="700" transform="rotate(90 317 233)">Gandhamādana</text>
+
+    <text x="240" y="278.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Niṣadha</text>
+    <text x="240" y="318.5" font-size="7.4" fill="#FBF8F2" font-weight="700">Hemakūṭa</text>
+    <text x="240" y="358.8" font-size="7.6" fill="#FBF8F2" font-weight="700">Himālaya (10,000 yojanas)</text>
+
+    <text x="240" y="299" font-size="9.5" font-weight="600">Hari-varṣa</text>
+    <text x="240" y="339" font-size="9.5" font-weight="600">Kimpuruṣa-varṣa</text>
+    <text x="240" y="384" font-size="11" font-weight="700" fill="#1E2430">Bhārata-varṣa</text>
+    <text x="240" y="398" font-size="8" fill="#4A3A22">(karma-kṣetra)</text>
+  </g>
+
+  <g font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" fill="#3B5B6D" text-anchor="middle">
+    <text x="240" y="36">N</text>
+    <text x="240" y="439">S</text>
+    <text x="36" y="236">W</text>
+    <text x="444" y="236">E</text>
+  </g>
+
+  <!-- Right panel legend -->
+  <g transform="translate(462, 56)" font-family="'Avenir Next', sans-serif" fill="#1E2430">
+    <text x="0" y="0" font-size="10.5" font-weight="700" fill="#7A5C3E">Map key</text>
+
+    <rect x="0" y="14" width="14" height="10" fill="#C9963B" stroke="#5A4024" stroke-width="0.7"/>
+    <text x="21" y="23" font-size="8.8" font-weight="600">Mount Sumeru</text>
+    <text x="21" y="35" font-size="8" fill="#4A4A4A">Height: 100,000 yojanas</text>
+    <text x="21" y="46" font-size="8" fill="#4A4A4A">(84,000 above ground).</text>
+
+    <rect x="0" y="62" width="14" height="10" fill="#8C6A4A" opacity="0.8"/>
+    <text x="21" y="71" font-size="8.8" font-weight="600">6 major ranges</text>
+    <text x="21" y="83" font-size="8" fill="#4A4A4A">3 north and 3 south;</text>
+    <text x="21" y="94" font-size="8" fill="#4A4A4A">each stands 10,000 yojanas</text>
+    <text x="21" y="105" font-size="8" fill="#4A4A4A">high (SB 5.16.9).</text>
+
+    <rect x="0" y="121" width="14" height="10" fill="#3B5B6D"/>
+    <text x="21" y="130" font-size="8.8" font-weight="600">Himālaya</text>
+    <text x="21" y="142" font-size="8" fill="#4A4A4A">Separates Kimpuruṣa-varṣa</text>
+    <text x="21" y="153" font-size="8" fill="#4A4A4A">from Bhārata-varṣa.</text>
+
+    <rect x="0" y="170" width="14" height="10" fill="#B88A44" opacity="0.45" stroke="#B88A44" stroke-width="0.7"/>
+    <text x="21" y="179" font-size="8.8" font-weight="600">Bhārata-varṣa</text>
+    <text x="21" y="191" font-size="8" fill="#4A4A4A">Only karma-kṣetra where</text>
+    <text x="21" y="202" font-size="8" fill="#4A4A4A">bhakti frees the soul</text>
+    <text x="21" y="213" font-size="8" fill="#4A4A4A">from saṁsāra.</text>
+
+    <rect x="0" y="230" width="14" height="10" fill="#F4ECDA" stroke="#8C6A4A" stroke-width="0.7"/>
+    <text x="21" y="239" font-size="8.8" font-weight="600">Other 8 varṣas</text>
+    <text x="21" y="251" font-size="8" fill="#4A4A4A">Earthly heavens</text>
+    <text x="21" y="262" font-size="8" fill="#4A4A4A">(bhoga-bhūmi).</text>
+
+    <rect x="0" y="279" width="14" height="10" fill="#D5E1E8" stroke="#3B5B6D" stroke-width="0.7"/>
+    <text x="21" y="288" font-size="8.8" font-weight="600">Lavaṇodadhi</text>
+    <text x="21" y="300" font-size="8" fill="#4A4A4A">Saltwater ocean</text>
+    <text x="21" y="311" font-size="8" fill="#4A4A4A">surrounding the island.</text>
+
+    <text x="0" y="344" font-size="7.7" fill="#7A5C3E" font-style="italic">1 yojana ≈ 8 miles ≈ 12.9 km</text>
+  </g>
+</svg>
+    <figcaption><strong>Diagram 8.</strong> Layout of the nine <em>varṣas</em> and eight boundary ranges of Jambūdvīpa around Mount Sumeru.</figcaption>
+  </figure>
+  <div class="sub-label">The seven concentric islands of Bhū-maṇḍala to Lokāloka (SB 5.1.32–33, 5.20)</div>
+  <p>Each island doubles the width of the previous one and is ringed by an ocean of equal width. Beyond the fresh-water ocean lie an inhabited zone, the mirror-like golden land (<em>Kāñcanī-bhūmi</em>, SB 5.20.35), and <strong>Lokāloka Mountain</strong>, the outer border of sunlight (SB 5.20.34, 5.20.37–38).</p>
+  <table class="mini-tbl">
+    <thead><tr><th>#</th><th>Island (<em>dvīpa</em>)</th><th>Width (<em>yojanas</em>)</th><th>Surrounding ocean</th><th>Son of Priyavrata</th><th>Worship of Viṣṇu via</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><strong>Jambūdvīpa</strong></td><td>100,000</td><td>Salt water (<em>kṣāroda</em>)</td><td>Āgnīdhra</td><td>Direct forms of Nārāyaṇa</td></tr>
+      <tr><td>2</td><td><strong>Plakṣadvīpa</strong></td><td>200,000</td><td>Sugarcane juice (<em>ikṣu-rasoda</em>)</td><td>Idhmajihva</td><td>Sūrya (Sun) · SB 5.20.3–5</td></tr>
+      <tr><td>3</td><td><strong>Śālmalīdvīpa</strong></td><td>400,000</td><td>Liquor (<em>suroda</em>)</td><td>Yajñabāhu</td><td>Soma (Moon) · SB 5.20.7, 11</td></tr>
+      <tr><td>4</td><td><strong>Kuśadvīpa</strong></td><td>800,000</td><td>Ghee (<em>ghṛtoda</em>)</td><td>Hiraṇyaretā</td><td>Agni (fire) · SB 5.20.13, 16</td></tr>
+      <tr><td>5</td><td><strong>Krauñcadvīpa</strong></td><td>1,600,000</td><td>Milk (<em>kṣīroda</em>)</td><td>Ghṛtapṛṣṭha</td><td>Varuṇa (water) · SB 5.20.18, 22</td></tr>
+      <tr><td>6</td><td><strong>Śākadvīpa</strong></td><td>3,200,000</td><td>Yogurt (<em>dadhi-maṇḍoda</em>)</td><td>Medhātithi</td><td>Vāyu (air) · SB 5.20.24, 27</td></tr>
+      <tr><td>7</td><td><strong>Puṣkaradvīpa</strong></td><td>6,400,000</td><td>Fresh water (<em>śuddhoda</em>)</td><td>Vītihotra</td><td>Brahmā · SB 5.20.29, 32</td></tr>
+    </tbody>
+  </table>
+  <p class="takeaway"><strong>In one sentence:</strong> Priyavrata divided and ruled all seven islands of Bhū-maṇḍala; Yudhiṣṭhira and Parīkṣit ruled Jambūdvīpa and its <em>varṣas</em> through tribute (<em>balim</em>).</p>
+</section>
+
+<!-- Q14 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">14</span><h2 class="q-title">Are the other <em>varṣas</em> and islands "subtle places invisible in Kali-yuga"?</h2></div>
+  <p>In casual speech people often put it that way, but two textual distinctions keep things clear:</p>
+  <ul>
+    <li><strong>Not mental or ghostly realms:</strong> the <em>Bhāgavatam</em> calls them <strong><em>bhaumāni svarga-padāni</em></strong> ("heavenly places on earth," SB 5.17.11). In those eight <em>varṣas</em>, inhabitants have real, refined bodies, live <strong>10,000 years</strong> with the strength of ten thousand elephants amid flowering gardens and lakes, and conceive one child at the end of life (SB 5.17.12–13). In outer islands like Plakṣadvīpa they live 1,000 years (SB 5.20.3–4).</li>
+    <li><strong>Textual honesty on "invisible in Kali-yuga":</strong> no verse in <em>Śrīmad-Bhāgavatam</em> literally says "the Pāṇḍavas ruled subtle dimensions sealed in Kali-yuga." That phrasing is a modern interpretive synthesis (used by scholars such as Sadāpūta dāsa). What the text actually states are four facts: (1) Yudhiṣṭhira and Parīkṣit ruled Jambūdvīpa (SB 1.12.5, 1.16.12); (2) the other eight <em>varṣas</em> are <em>bhauma-svarga</em> (SB 5.17.11–12); (3) up through Parīkṣit there were interplanetary communications and demigods became visible at his sacrifices (SB 1.16.3, 1.19.18), while "no forceful entrance is allowed" to higher planes (SB 1.12.5, purport); (4) Kali-yuga erodes human qualification (SB 1.15.45, 1.1.10).</li>
+    <li><strong>Real tension between Canto 1 and Canto 5:</strong> in Canto 1 (written in India, 1962–1965), Śrīla Prabhupāda glosses <em>jambū-dvīpa</em> as "the globe or planet of our residence" (SB 1.12.5) and calls the <em>varṣas</em> "continents in the modern geographical context" (SB 1.16.12, linking <em>Ilāvṛta</em> with the Mediterranean and <em>Kimpuruṣa</em> with Nepal, Bhutan, Tibet, and China). In Canto 5 (1975) he follows the Purāṇic scale of 100,000 <em>yojanas</em>. The two-scale projection hypothesis attempts to bridge both, though neither the <em>Bhāgavatam</em> nor Prabhupāda explicitly states that formula.</li>
+  </ul>
+  <div class="quote-inline">"No forceful entrance is allowed there. The tiny material scientists and engineers who have discovered vehicles to travel over a few thousand miles in outer space will not be allowed entrance. That is not the way to reach the better planets. One must qualify himself to enter into such happy planets by sacrifice and service."<span class="cite">SB 1.12.5, purport · <a href="https://vedabase.cc/sb/1/12/5/">vedabase.cc/sb/1/12/5/</a></span></div>
+  <p class="takeaway"><strong>In one sentence:</strong> they are real, elevated earthly planes (<em>bhauma-svarga</em>), not mental worlds; calling them "invisible in Kali-yuga" is an interpretive synthesis, not a verbatim quote.</p>
+</section>
+
+<!-- Q15 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">15</span><h2 class="q-title">How could Mahārāja Parīkṣit rule those planes if he seemed an ordinary earthly king?</h2></div>
+  <ul>
+    <li><strong>He was not an "inferior being":</strong> Vedic stature depends on Kṛṣṇa consciousness, not lifespan or luxury. Sūta Gosvāmī calls him a <strong><em>mahā-bhāgavata</em></strong> (first-class devotee, SB 1.16.1). Demigods became visible to common people at his horse sacrifices (SB 1.16.3) and showered flowers while beating celestial drums as he fasted until death (SB 1.19.18).</li>
+    <li><strong>All of Jambūdvīpa belongs to <em>Bhūrloka</em>:</strong> the eight <em>varṣas</em> are called <em>bhauma-svarga</em> ("heavenly places on earth," SB 5.17.11) because they lie within the middle plane, not in Svargaloka. In ruling them, Yudhiṣṭhira and Parīkṣit acted as emperors (<em>samrāṭ</em>) of the earthly plane, following Priyavrata, Āgnīdhra, and Pṛthu.</li>
+    <li><strong>Tribute sovereignty (<em>balim</em>):</strong> in his lecture on SB 1.16.12 (<a href="https://vedabase.cc/transcripts/740109sbla/">740109sbla</a>, Jan. 9, 1974), Prabhupāda explains that the emperor did not replace local rulers or manage every nation like a modern state: he confirmed they kept <em>dharma</em> and collected a token tribute of recognition.</li>
+    <li><strong>Spiritual rank of Bhārata-varṣa:</strong> even the demigods aspire for human birth in Bhārata-varṣa because it is the <em>karma-kṣetra</em> where mixed modes awaken the wish for liberation and make <em>bhakti-yoga</em> accessible (SB 5.19.19–21).</li>
+  </ul>
+  <p class="takeaway"><strong>In one sentence:</strong> Parīkṣit was not a weak mortal ruling superiors, but a <em>mahā-bhāgavata</em> honored by the demigods exercising tribute sovereignty over <em>Bhūrloka</em>.</p>
+</section>
+
+<!-- Q16 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">16</span><h2 class="q-title">Why does a compass always point north? What do the <em>Vedas</em> and Sanskrit treatises say about magnetism?</h2></div>
+  <p><strong>Neither the <em>Vedas</em>, <em>Śrīmad-Bhāgavatam</em>, the <em>Purāṇas</em>, nor the <em>Sūrya-siddhānta</em> explain why a magnetic compass points north.</strong> Claiming that scripture says "the compass points to Mount Meru" is modern speculation.</p>
+  <ul>
+    <li><strong>Lodestone (<em>ākarṣa</em>) in the <em>Bhāgavatam</em>:</strong> the text uses iron attracted by a magnet as a familiar example showing that all material motion follows a higher will, Kṛṣṇa's energy (SB 4.11.17, 5.18.38, and 7.5.14).</li>
+    <li><strong>Classical Sanskrit treatises:</strong> the <em>Suśruta-saṁhitā</em> and alchemical works such as <em>Rasaratna-samuccaya</em> call a magnet <em>ayaskānta</em> ("iron-lover"), <em>cumbaka</em> ("kisser/attractor"), or <em>kāntaloha</em>, listing five grades (<em>bhramaka, cumbaka, karṣaka, drāvaka, and romakānta</em>). The 11th-century <em>Yuktikalpataru</em> warns against iron nails in ocean ships because magnetic sea rocks might pull them. Medieval maritime records (such as the 13th-century <em>Kanz al-Tujjār</em>) mention an iron fish floated in oil (<em>matsya-yantra</em>); in the <em>Purāṇas</em>, that term denotes a sacred <em>Vāstu</em> diagram, not a compass.</li>
+    <li><strong>What Śrīla Prabhupāda said about the compass:</strong> on July 3, 1977 in Vṛndāvana (<a href="https://vedabase.cc/transcripts/770703dcvrn/">770703dcvrn</a>), when Tamāla Kṛṣṇa brought up airplanes flying by compass, Prabhupāda did not reject the instrument; he said it works within our conditioned estimate, under a superior power.</li>
+  </ul>
+  <div class="quote-inline">"My dear Dhruva, the Supreme Personality of Godhead is uncontaminated by the material modes of nature. He is the remote cause of the creation of this material cosmic manifestation. When He gives the impetus, many other causes and effects are produced, and thus the whole universe moves, just as iron moves by the integrated force of a magnet."<span class="cite">SB 4.11.17 · <a href="https://vedabase.cc/sb/4/11/17/">vedabase.cc/sb/4/11/17/</a></span></div>
+  <div class="quote-inline">Tamāla Kṛṣṇa: "So something's wrong with their instrument. When they fly from Los Angeles and their compass..."<br>Śrīla Prabhupāda: "Nothing is wrong. From their estimate it is all right. But there is superior power."<span class="cite">Conversation in Vṛndāvana, July 3, 1977 · <a href="https://vedabase.cc/transcripts/770703dcvrn/">770703dcvrn</a></span></div>
+  <p class="takeaway"><strong>In one sentence:</strong> the <em>Vedas</em> cite magnets to show Kṛṣṇa drives matter, not to explain compasses; Prabhupāda accepted the compass works within our limited sphere.</p>
+</section>
+
+<!-- Q17 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">17</span><h2 class="q-title">What lies north of <em>bhū-gola</em>? Is its North Pole magnetic? How is Earth's magnetism understood?</h2></div>
+  <ul>
+    <li><strong>In Jambūdvīpa (Fifth Canto):</strong> going north from Bhārata-varṣa you cross Himālaya, Kimpuruṣa-varṣa, Hemakūṭa, Hari-varṣa, Niṣadha, and Ilāvṛta-varṣa with golden <strong>Sumeru</strong>; farther north lie Nīla, Ramyaka, Śveta, Hiraṇmaya, Śṛṅgavān, and Uttarakuru (SB 5.16.7–9). Overhead along that axis shines <strong>Dhruvaloka</strong> (SB 5.23.2).</li>
+    <li><strong>In the <em>Sūrya-siddhānta</em> (ch. 12–13):</strong> speaking of the terrestrial sphere (<em>bhū-gola</em>), the North Pole (called <em>Meru</em> there) is the geometric end of the axis directly beneath the Pole Star (<em>Dhruva</em>); the South Pole is <em>Baḍavānala</em>. <strong>No Vedic text calls it a magnetic pole.</strong></li>
+    <li><strong>Understanding <em>bhū-gola</em>'s magnetism:</strong> two compatible levels apply. Physically (the <em>how</em>), the geomagnetic field is a real property of <em>prakṛti</em> roughly aligned with the north–south axis (consistent with Prabhupāda's "Nothing is wrong"). Causally (the ultimate <em>why</em>), all natural attraction (<em>ākarṣa</em>, SB 4.11.17, 7.5.14) is sustained by Kṛṣṇa's energy.</li>
+  </ul>
+  <p class="takeaway"><strong>In one sentence:</strong> <em>bhū-gola</em>'s Vedic North Pole is celestial (aligned with Dhruva), not magnetic; measured magnetism is a real property of <em>prakṛti</em> upheld by Kṛṣṇa.</p>
+</section>
+
+<!-- Q18 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">18</span><h2 class="q-title">If a compass points north, why doesn't it point to Meru? And why does it still work for us?</h2></div>
+  <ul>
+    <li><strong>The magnetic pole moves; Meru is fixed:</strong> a compass does not track the fixed geographic/celestial North Pole, but the <strong>magnetic North Pole</strong>, currently offset by hundreds of kilometers and drifting ~40–50 km per year from Canada toward Siberia (over 2,000 km in the past century).</li>
+    <li><strong>Meru is gold, not a magnet:</strong> the <em>Bhāgavatam</em> describes Sumeru as made of pure gold (SB 5.16.7), which is non-magnetic. Bring a small magnet near a compass and the needle turns away at once: it tracks the local magnetic field of <em>bhū-gola</em>.</li>
+    <li><strong>Why it still guides us:</strong> in mid and low latitudes the offset (<em>magnetic declination</em>) is small (0°–2° across Spain today), so it works fine for hiking. Ships and aircraft apply published declination corrections updated every few years. Near the geographic poles, compasses <strong>stop being reliable</strong> and may point east, west, or south; gyros and GPS take over there.</li>
+  </ul>
+  <figure class="svg-fig">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232">
+  <rect width="640" height="232" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="21" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#7A5C3E">CELESTIAL NORTH POLE (MERU / DHRUVA) VS. MOVING MAGNETIC POLE</text>
+
+  <!-- Left panel: Vedic celestial axis -->
+  <rect x="18" y="34" width="292" height="156" rx="6" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.3"/>
+  <text x="164" y="51" font-family="'Avenir Next', sans-serif" font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#7A5C3E">FIXED CELESTIAL AXIS (VEDAS · SŪRYA-SIDDHĀNTA)</text>
+
+  <!-- Dhruvaloka star -->
+  <circle cx="164" cy="70" r="5" fill="#B88A44"/>
+  <circle cx="164" cy="70" r="9" fill="none" stroke="#B88A44" stroke-width="0.9" stroke-dasharray="2 2"/>
+  <text x="179" y="73" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" fill="#6E2C10">Dhruvaloka (fixed · SB 5.23.2)</text>
+
+  <!-- Axis line -->
+  <line x1="164" y1="79" x2="164" y2="166" stroke="#7A5C3E" stroke-width="1.2" stroke-dasharray="3 2"/>
+
+  <!-- Bhu-gola sphere -->
+  <circle cx="164" cy="130" r="34" fill="#EDE5D6" stroke="#7A5C3E" stroke-width="1.3"/>
+  <ellipse cx="164" cy="130" rx="34" ry="9" fill="none" stroke="#7A5C3E" stroke-width="0.7" stroke-dasharray="2 2"/>
+  <!-- Golden Meru peak -->
+  <polygon points="157,98 164,85 171,98" fill="#D9A84E" stroke="#7A5C3E" stroke-width="0.8"/>
+  <text x="128" y="96" font-family="'Avenir Next', sans-serif" font-size="6.9" font-weight="700" text-anchor="end" fill="#7A5C3E">Meru (gold)</text>
+  <text x="128" y="105" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="end" fill="#5E5650">no magnetism</text>
+
+  <text x="164" y="133" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="700" text-anchor="middle" fill="#1E2430">Bhū-gola</text>
+  <text x="164" y="176" font-family="'Avenir Next', sans-serif" font-size="6.6" text-anchor="middle" fill="#5E5650">Baḍavānala (South Pole · ch. 12)</text>
+
+  <text x="164" y="185" font-family="'Avenir Next', sans-serif" font-size="6.5" font-weight="600" text-anchor="middle" fill="#7A5C3E">Fixed geometric and spiritual reference</text>
+
+  <!-- Right panel: Mobile magnetic pole -->
+  <rect x="330" y="34" width="292" height="156" rx="6" fill="#F4EFE4" stroke="#3B5B6D" stroke-width="1.3"/>
+  <text x="476" y="51" font-family="'Avenir Next', sans-serif" font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#3B5B6D">MOVING MAGNETIC FIELD (PHYSICS)</text>
+
+  <!-- Sphere -->
+  <circle cx="468" cy="126" r="36" fill="#E8EEF2" stroke="#3B5B6D" stroke-width="1.3"/>
+  <!-- Geographic axis -->
+  <line x1="468" y1="80" x2="468" y2="168" stroke="#7A5C3E" stroke-width="0.9" stroke-dasharray="2 2"/>
+  <text x="468" y="75" font-family="'Avenir Next', sans-serif" font-size="6.6" text-anchor="middle" fill="#7A5C3E">Geographic North (fixed)</text>
+
+  <!-- Magnetic dipole axis (tilted) -->
+  <line x1="484" y1="87" x2="452" y2="165" stroke="#B23A2E" stroke-width="1.4"/>
+  <!-- Field arcs -->
+  <path d="M 483,90 C 530,96 520,164 453,162" fill="none" stroke="#3B5B6D" stroke-width="0.9" stroke-dasharray="3 2"/>
+  <path d="M 483,90 C 415,82 406,158 453,162" fill="none" stroke="#3B5B6D" stroke-width="0.9" stroke-dasharray="3 2"/>
+  <circle cx="484" cy="87" r="3.6" fill="#B23A2E"/>
+
+  <!-- Drift arrow -->
+  <line x1="488" y1="87" x2="508" y2="85" stroke="#B23A2E" stroke-width="1.2"/>
+  <polygon points="505,82 512,84.5 506,88" fill="#B23A2E"/>
+  <text x="515" y="83" font-family="'Avenir Next', sans-serif" font-size="6.6" font-weight="700" fill="#B23A2E">Magnetic North</text>
+  <text x="515" y="92" font-family="'Avenir Next', sans-serif" font-size="6.1" fill="#5E5650">~40–50 km/yr</text>
+  <text x="515" y="100" font-family="'Avenir Next', sans-serif" font-size="6.1" fill="#5E5650">toward Siberia</text>
+
+  <!-- Compass pill -->
+  <rect x="526" y="122" width="84" height="32" rx="4" fill="#FFFFFF" stroke="#3B5B6D" stroke-width="0.9"/>
+  <text x="568" y="135" font-family="'Avenir Next', sans-serif" font-size="6.5" font-weight="700" text-anchor="middle" fill="#1E2430">Local declination</text>
+  <text x="568" y="145" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">Spain: 0°–2° (usable)</text>
+
+  <text x="476" y="176" font-family="'Avenir Next', sans-serif" font-size="6.5" text-anchor="middle" fill="#5E5650">Unreliable near the poles</text>
+  <text x="476" y="185" font-family="'Avenir Next', sans-serif" font-size="6.5" font-weight="600" text-anchor="middle" fill="#3B5B6D">Needle tracks local field, not Meru's axis</text>
+
+  <!-- Bottom note distinguishing Rupes Nigra -->
+  <rect x="18" y="198" width="604" height="24" rx="4" fill="#EDE5D6" stroke="#B88A44" stroke-width="0.9"/>
+  <text x="320" y="213" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="600" text-anchor="middle" fill="#1E2430">Rupes Nigra (black magnetic rock) = 16th-c. European cartography (Mercator)  ≠  Mount Sumeru (pure gold · SB 5.16.7 · non-magnetic)</text>
+</svg>
+    <figcaption><strong>Diagram 9.</strong> Difference between the fixed celestial axis (Meru / Dhruva), the drifting magnetic pole of <em>bhū-gola</em>, and the European myth of <em>Rupes Nigra</em>.</figcaption>
+  </figure>
+  <p class="takeaway"><strong>In one sentence:</strong> the needle follows <em>bhū-gola</em>'s moving magnetic field (not Meru), and stays useful because declination is small away from the poles.</p>
+</section>
+
+<!-- Q19 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">19</span><h2 class="q-title">Does Dhruvaloka move? Does <em>Rupes Nigra</em> exist in Vedic thought?</h2></div>
+  <ul>
+    <li><strong>Dhruvaloka is immovable:</strong> the Sanskrit word <em>dhruva</em> literally means "fixed, unmoving." SB 5.23.2 calls it the central pivot around which the Sun, Moon, planets, and stars revolve, driven by the time factor (<em>kāla</em>) like bulls yoked to a threshing post (SB 5.23.3). In observational astronomy, visible Polaris slowly drifts relative to the north celestial pole over millennia due to axial precession, while in the <em>Bhāgavatam</em> Dhruvaloka remains fixed throughout the <em>kalpa</em>.</li>
+    <li><strong><em>Rupes Nigra</em> is not Vedic:</strong> that magnetic "Black Rock" at the North Pole comes solely from medieval and Renaissance European cartography (the 14th-century <em>Inventio Fortunata</em> and Gerardus Mercator's Arctic maps of 1569 and 1595). Internet memes confuse it with Mount Sumeru because of a loose circular layout, but Sumeru is pure gold (SB 5.16.7) and no Sanskrit text calls it black rock or a magnet.</li>
+  </ul>
+  <div class="quote-inline">"Established by the supreme will of the Supreme Personality of Godhead, the polestar, which is the planet of Mahārāja Dhruva, constantly shines as the central pivot for all the stars and planets. The unsleeping, invisible, most powerful time factor causes these luminaries to revolve around the polestar without cessation."<span class="cite">SB 5.23.2 · <a href="https://vedabase.cc/sb/5/23/2/">vedabase.cc/sb/5/23/2/</a></span></div>
+  <p class="takeaway"><strong>In one sentence:</strong> Dhruvaloka is the fixed pivot of the <em>Bhāgavatam</em>, and <em>Rupes Nigra</em> is a 16th-century European map myth unrelated to the <em>Vedas</em>.</p>
+</section>
+
+<!-- Q20 -->
+<section class="qa-block">
+  <div class="q-header"><span class="q-num">20</span><h2 class="q-title">Critical review: does <em>Sailing to Jambūdvīpa</em> (<em>iskcon-truth.com</em>) hold up?</h2></div>
+  <p>In <em>Sailing to Jambūdvīpa</em> (Part 1, 2015), Māyeśvara dāsa argues that the <em>Bhāgavatam</em> backs modern flat Earth theory and that the rest of Bhārata-varṣa and Jambūdvīpa can be reached by ship. Two points stand: in the Fifth Canto Bhū-maṇḍala is a flat circular disc, and drawing a blue ball floating directly atop the salt ocean (as in one <em>Vedic Cosmos</em> animation) is a debatable graphic choice. Beyond that, the essay fails on <strong>seven concrete grounds</strong>:</p>
+  <ol style="margin:0.8mm 0 2mm 0;padding-left:5mm;font-size:9.3pt;line-height:1.36;">
+    <li style="margin-bottom:1.1mm;"><strong>Self-refutation via <em>Golādhyāya</em>:</strong> he cites Prabhupāda's purport to CC Antya 2.10, which quotes <em>Siddhānta-śiromaṇi</em>, ch. 1 (<em>Golādhyāya</em>). That title literally means "Chapter on the Sphere": the very treatise listing the nine <em>khaṇḍas</em> teaches that Earth is a sphere held by <em>ākarṣaṇa-śakti</em> and refutes flat-Earth appearances by its wide circumference.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Selective omission of Śrīla Prabhupāda:</strong> he leaves out SB 1.12.5's word-for-word gloss of <em>jambū-dvīpa</em> ("the globe or planet of our residence"), SB 1.16.12 calling the <em>varṣas</em> "continents," Prabhupāda's own words "No, about this earth globe" in the 1977 dialogue he quotes, and July 5, 1977 (<em>770705dcvrn</em>), rejecting simple "flat" and "round" labels for <em>acintya</em>.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Clash with 2015 flat Earth models:</strong> internet flat Earth places the Arctic at the center with a tiny Sun (~32 mi wide) ~3,000 mi overhead. The <em>Bhāgavatam</em> centers on Sumeru in Ilāvṛta-varṣa, puts Bhārata-varṣa at the southern rim, and sets a solar orbit of <strong>95,100,000 <em>yojanas</em></strong> atop Mānasottara (SB 5.21.7).</li>
+    <li style="margin-bottom:1.1mm;"><strong>Observable proofs without NASA:</strong> sphericity was measured 2,000 years before NASA. Opposite celestial poles (counter-clockwise north, clockwise south), true 0° sunsets, the December Antarctic midnight sun, and direct Sydney–Santiago flights (~12.5 h) contradict a single flat disc.</li>
+    <li style="margin-bottom:1.1mm;"><strong>"Sailing" contradicts its own quote:</strong> the <em>Mārkaṇḍeya Purāṇa</em> passage he cites calls the nine divisions "mutually inaccessible" (and he admits he is unsure how to read that). No physical 80,000-mile Himālaya blocks commercial flights over the 8.85 km Everest.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Misreading the Pāṇḍavas' pilgrimage (<em>Vana Parva</em>):</strong> he concedes the Pāṇḍavas were superhuman figures guided by Lomaśa Muni and that Arjuna even visited Indraloka; their travels do not prove ordinary ships can sail to those <em>varṣas</em> today.</li>
+    <li style="margin-bottom:1.1mm;"><strong>Overreading the 1977 Varāhadeva dialogue:</strong> that exchange settled only what Varāha lifted in SB 3.13.41 (<em>Bhū-maṇḍala</em> / <em>Bhūmi</em>), never endorsing internet flat-Earth theory.</li>
+  </ol>
+  <figure class="svg-fig">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232">
+  <rect width="640" height="232" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="21" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#7A5C3E">COMPARISON: 2015 FLAT EARTH · VEDIC ASTRONOMY · ŚRĪMAD-BHĀGAVATAM</text>
+
+  <!-- Column headers -->
+  <rect x="18" y="34" width="114" height="26" rx="4" fill="#EDE5D6" stroke="#D9CEBC" stroke-width="0.8"/>
+  <text x="75" y="50" font-family="'Avenir Next', sans-serif" font-size="7.2" font-weight="700" text-anchor="middle" fill="#5E5650">CRITERION</text>
+
+  <rect x="138" y="34" width="156" height="26" rx="4" fill="#F3E5E2" stroke="#B23A2E" stroke-width="1"/>
+  <text x="216" y="45" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="700" text-anchor="middle" fill="#8C2B22">SAILING TO JAMBŪDVĪPA</text>
+  <text x="216" y="54" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">(2015 Flat Earth)</text>
+
+  <rect x="300" y="34" width="158" height="26" rx="4" fill="#E8EEF2" stroke="#3B5B6D" stroke-width="1"/>
+  <text x="379" y="45" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="700" text-anchor="middle" fill="#3B5B6D">CLASSICAL JYOTIṢA</text>
+  <text x="379" y="54" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">Sūrya-siddhānta · Golādhyāya</text>
+
+  <rect x="464" y="34" width="158" height="26" rx="4" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.1"/>
+  <text x="543" y="45" font-family="'Avenir Next', sans-serif" font-size="7" font-weight="700" text-anchor="middle" fill="#7A5C3E">ŚRĪMAD-BHĀGAVATAM</text>
+  <text x="543" y="54" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">Cantos 1 &amp; 5 · Śrīla Prabhupāda</text>
+
+  <!-- Row 1: Center -->
+  <rect x="18" y="66" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="85" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Map center</text>
+
+  <rect x="138" y="66" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="80" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Arctic at the center</text>
+  <text x="216" y="90" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">Antarctic ice wall rim</text>
+
+  <rect x="300" y="66" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="80" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Meru = North Pole axis</text>
+  <text x="379" y="90" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">Baḍavānala = South Pole</text>
+
+  <rect x="464" y="66" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="80" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Sumeru in Ilāvṛta-varṣa</text>
+  <text x="543" y="90" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">Bhārata-varṣa at far south</text>
+
+  <!-- Row 2: Shape -->
+  <rect x="18" y="103" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="122" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Our Earth</text>
+
+  <rect x="138" y="103" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="117" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Ordinary flat disc</text>
+  <text x="216" y="127" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">denies the globe</text>
+
+  <rect x="300" y="103" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="117" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Sphere (bhū-gola)</text>
+  <text x="379" y="127" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">held by ākarṣaṇa-śakti</text>
+
+  <rect x="464" y="103" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="117" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Bhū-maṇḍala (flat disc)</text>
+  <text x="543" y="127" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">&amp; acintya (not naive "flat")</text>
+
+  <!-- Row 3: Sun and Poles -->
+  <rect x="18" y="140" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="159" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Sun &amp; poles</text>
+
+  <rect x="138" y="140" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="154" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Tiny local Sun (~32 mi)</text>
+  <text x="216" y="164" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">fails south celestial pole &amp; sunset</text>
+
+  <rect x="300" y="140" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="154" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Two opposite poles</text>
+  <text x="379" y="164" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">6 mo day / 6 mo night</text>
+
+  <rect x="464" y="140" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="154" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">95.1M yojana orbit</text>
+  <text x="543" y="164" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">over Mānasottara (SB 5.21.7)</text>
+
+  <!-- Row 4: Access to other varṣas -->
+  <rect x="18" y="177" width="114" height="32" rx="3" fill="#FAF6EE" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="75" y="196" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="700" text-anchor="middle" fill="#1E2430">Other varṣas</text>
+
+  <rect x="138" y="177" width="156" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="216" y="191" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">"Sailable by ship"</text>
+  <text x="216" y="201" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#8C2B22">clashes with 80,000-mi Himālaya</text>
+
+  <rect x="300" y="177" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="379" y="191" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">9 khaṇḍas in Bhārata</text>
+  <text x="379" y="201" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#5E5650">cited in CC Antya 2.10</text>
+
+  <rect x="464" y="177" width="158" height="32" rx="3" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="0.7"/>
+  <text x="543" y="191" font-family="'Avenir Next', sans-serif" font-size="6.8" text-anchor="middle" fill="#1E2430">Bhauma-svarga (SB 5.17.11)</text>
+  <text x="543" y="201" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="middle" fill="#7A5C3E">no forceful entry (SB 1.12.5)</text>
+
+  <text x="320" y="223" font-family="'Avenir Next', sans-serif" font-size="6.6" font-style="italic" text-anchor="middle" fill="#5E5650">Naive "sailable" literalism conflicts with observable astronomy, the Golādhyāya, and the Fifth Canto itself.</text>
+</svg>
+    <figcaption><strong>Diagram 10.</strong> Side-by-side contrast of <em>Sailing to Jambūdvīpa</em> (2015 flat Earth), classical Indian astronomy, and <em>Śrīmad-Bhāgavatam</em>.</figcaption>
+  </figure>
+  <p class="takeaway"><strong>In one sentence:</strong> reducing Bhū-maṇḍala to an ordinary flat disc reachable by ship contradicts observable astronomy, the <em>Golādhyāya</em>, and the Fifth Canto itself.</p>
+</section>
+
 <footer class="footer-note">
-  <strong>Verified sources:</strong> all scriptural quotes reproduce verbatim the original English editions at <a href="https://vedabase.cc/">vedabase.cc</a> (<em>BG 15.13; SB 3.13.34; SB 5.4.9, 5.16.1, 5.16.4–5, 5.16.7, 5.16.9–10, 5.17.9, 5.19.16–21, 5.20.2, 5.20.35, 5.20.38, 5.21.4, 5.21.8–9, 5.21.12, 5.22.2, 5.23.2–3, 5.24.7, 5.25.1–2</em>) and the full transcript at <a href="https://vedabase.cc/transcripts/770705dcvrn/">vedabase.cc/transcripts/770705dcvrn/</a>. Typeset in EB Garamond.
+  <strong>Verified sources:</strong> all scriptural quotes reproduce verbatim the original English editions at <a href="https://vedabase.cc/">vedabase.cc</a> (<em>BG 15.13; CC Antya 2.10; SB 1.1.10, 1.12.5, 1.15.45, 1.16.1, 1.16.3, 1.16.12, 1.19.18, 3.13.34, 4.11.17, 5.1.31–33, 5.4.9, 5.16.1, 5.16.4–10, 5.16.28, 5.17.9, 5.17.11–14, 5.17.16, 5.18.1, 5.18.7, 5.18.15, 5.18.24, 5.18.29, 5.18.34, 5.18.38, 5.19.1, 5.19.9, 5.19.16–21, 5.20.2–38, 5.21.4, 5.21.7–9, 5.21.12, 5.22.2, 5.23.1–3, 5.24.7, 5.25.1–2, 7.5.14</em>) and the transcripts at <a href="https://vedabase.cc/transcripts/740109sbla/">740109sbla</a>, <a href="https://vedabase.cc/transcripts/770703dcvrn/">770703dcvrn</a>, and <a href="https://vedabase.cc/transcripts/770705dcvrn/">770705dcvrn</a>. Typeset in EB Garamond.
 </footer>
 
 </body>

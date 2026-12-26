@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232">
+  <rect width="640" height="232" rx="6" fill="#FBF8F2" stroke="#D9CEBC" stroke-width="1"/>
+  <text x="18" y="21" font-family="'Avenir Next', sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#7A5C3E">CELESTIAL NORTH POLE (MERU / DHRUVA) VS. MOVING MAGNETIC POLE</text>
+
+  <!-- Left panel: Vedic celestial axis -->
+  <rect x="18" y="34" width="292" height="156" rx="6" fill="#FAF4E8" stroke="#B88A44" stroke-width="1.3"/>
+  <text x="164" y="51" font-family="'Avenir Next', sans-serif" font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#7A5C3E">FIXED CELESTIAL AXIS (VEDAS · SŪRYA-SIDDHĀNTA)</text>
+
+  <!-- Dhruvaloka star -->
+  <circle cx="164" cy="70" r="5" fill="#B88A44"/>
+  <circle cx="164" cy="70" r="9" fill="none" stroke="#B88A44" stroke-width="0.9" stroke-dasharray="2 2"/>
+  <text x="179" y="73" font-family="'Avenir Next', sans-serif" font-size="7.4" font-weight="700" fill="#6E2C10">Dhruvaloka (fixed · SB 5.23.2)</text>
+
+  <!-- Axis line -->
+  <line x1="164" y1="79" x2="164" y2="166" stroke="#7A5C3E" stroke-width="1.2" stroke-dasharray="3 2"/>
+
+  <!-- Bhu-gola sphere -->
+  <circle cx="164" cy="130" r="34" fill="#EDE5D6" stroke="#7A5C3E" stroke-width="1.3"/>
+  <ellipse cx="164" cy="130" rx="34" ry="9" fill="none" stroke="#7A5C3E" stroke-width="0.7" stroke-dasharray="2 2"/>
+  <!-- Golden Meru peak -->
+  <polygon points="157,98 164,85 171,98" fill="#D9A84E" stroke="#7A5C3E" stroke-width="0.8"/>
+  <text x="128" y="96" font-family="'Avenir Next', sans-serif" font-size="6.9" font-weight="700" text-anchor="end" fill="#7A5C3E">Meru (gold)</text>
+  <text x="128" y="105" font-family="'Avenir Next', sans-serif" font-size="6.2" text-anchor="end" fill="#5E5650">no magnetism</text>
+
+  <text x="164" y="133" font-family="'Avenir Next', sans-serif" font-size="7.3" font-weight="700" text-anchor="middle" fill="#1E2430">Bhū-gola</text>
+  <text x="164" y="176" font-family="'Avenir Next', sans-serif" font-size="6.6" text-anchor="middle" fill="#5E5650">Baḍavānala (South Pole · ch. 12)</text>
+
+  <text x="164" y="185" font-family="'Avenir Next', sans-serif" font-size="6.5" font-weight="600" text-anchor="middle" fill="#7A5C3E">Fixed geometric and spiritual reference</text>
+
+  <!-- Right panel: Mobile magnetic pole -->
+  <rect x="330" y="34" width="292" height="156" rx="6" fill="#F4EFE4" stroke="#3B5B6D" stroke-width="1.3"/>
+  <text x="476" y="51" font-family="'Avenir Next', sans-serif" font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#3B5B6D">MOVING MAGNETIC FIELD (PHYSICS)</text>
+
+  <!-- Sphere -->
+  <circle cx="468" cy="126" r="36" fill="#E8EEF2" stroke="#3B5B6D" stroke-width="1.3"/>
+  <!-- Geographic axis -->
+  <line x1="468" y1="80" x2="468" y2="168" stroke="#7A5C3E" stroke-width="0.9" stroke-dasharray="2 2"/>
+  <text x="468" y="75" font-family="'Avenir Next', sans-serif" font-size="6.6" text-anchor="middle" fill="#7A5C3E">Geographic North (fixed)</text>
+
+  <!-- Magnetic dipole axis (tilted) -->
+  <line x1="484" y1="87" x2="452" y2="165" stroke="#B23A2E" stroke-width="1.4"/>
+  <!-- Field arcs -->
+  <path d="M 483,90 C 530,96 520,164 453,162" fill="none" stroke="#3B5B6D" stroke-width="0.9" stroke-dasharray="3 2"/>
+  <path d="M 483,90 C 415,82 406,158 453,162" fill="none" stroke="#3B5B6D" stroke-width="0.9" stroke-dasharray="3 2"/>
+  <circle cx="484" cy="87" r="3.6" fill="#B23A2E"/>
+
+  <!-- Drift arrow -->
+  <line x1="488" y1="87" x2="508" y2="85" stroke="#B23A2E" stroke-width="1.2"/>
+  <polygon points="505,82 512,84.5 506,88" fill="#B23A2E"/>
+  <text x="515" y="83" font-family="'Avenir Next', sans-serif" font-size="6.6" font-weight="700" fill="#B23A2E">Magnetic North</text>
+  <text x="515" y="92" font-family="'Avenir Next', sans-serif" font-size="6.1" fill="#5E5650">~40–50 km/yr</text>
+  <text x="515" y="100" font-family="'Avenir Next', sans-serif" font-size="6.1" fill="#5E5650">toward Siberia</text>
+
+  <!-- Compass pill -->
+  <rect x="526" y="122" width="84" height="32" rx="4" fill="#FFFFFF" stroke="#3B5B6D" stroke-width="0.9"/>
+  <text x="568" y="135" font-family="'Avenir Next', sans-serif" font-size="6.5" font-weight="700" text-anchor="middle" fill="#1E2430">Local declination</text>
+  <text x="568" y="145" font-family="'Avenir Next', sans-serif" font-size="6.1" text-anchor="middle" fill="#5E5650">Spain: 0°–2° (usable)</text>
+
+  <text x="476" y="176" font-family="'Avenir Next', sans-serif" font-size="6.5" text-anchor="middle" fill="#5E5650">Unreliable near the poles</text>
+  <text x="476" y="185" font-family="'Avenir Next', sans-serif" font-size="6.5" font-weight="600" text-anchor="middle" fill="#3B5B6D">Needle tracks local field, not Meru's axis</text>
+
+  <!-- Bottom note distinguishing Rupes Nigra -->
+  <rect x="18" y="198" width="604" height="24" rx="4" fill="#EDE5D6" stroke="#B88A44" stroke-width="0.9"/>
+  <text x="320" y="213" font-family="'Avenir Next', sans-serif" font-size="7.1" font-weight="600" text-anchor="middle" fill="#1E2430">Rupes Nigra (black magnetic rock) = 16th-c. European cartography (Mercator)  ≠  Mount Sumeru (pure gold · SB 5.16.7 · non-magnetic)</text>
+</svg>
