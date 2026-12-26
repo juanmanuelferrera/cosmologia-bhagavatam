@@ -1,7 +1,7 @@
 # Cosmología del Śrīmad-Bhāgavatam
 
-Estado: Completadas, verificadas visualmente y copiadas a Escritorio y Downloads las ediciones ampliadas Q&A de 20 preguntas y 10 diagramas a color (español 19 págs. e inglés 18 págs.), además de las dos enciclopedias de 24 págs.
-Siguiente: Decidir si hacer push a `origin/main` o añadir más ajustes.
+Estado: Completados, verificados visualmente y copiados a Escritorio y Downloads los compendios bilingües de 26 argumentos terraplanistas (español 22 págs. e inglés 21 págs.), además de las ediciones Q&A de 20 preguntas y las dos enciclopedias de 24 págs.
+Siguiente: Decidir si hacer push a `origin/main` o copiar los nuevos PDFs a Kavya.
 
 ## Ediciones entregadas
 
@@ -9,7 +9,9 @@ Siguiente: Decidir si hacer push a `origin/main` o añadir más ajustes.
 - **Enciclopedia en inglés (2 columnas, estilo *The Vedic World*):** `/Users/jaganat/git_projects/cosmologia-bhagavatam/The-Universe-of-Srimad-Bhagavatam.pdf` (copia en `/Users/jaganat/Desktop/The-Universe-of-Srimad-Bhagavatam.pdf`) · **24 páginas**, `170 × 240 mm`, `4,336,268 bytes`, `build_en.py`, `diagrams_en/fig1`–`fig8`.
 - **Versión sencilla progresiva Q&A ampliada en español (1 columna, 20 preguntas + 10 diagramas a color):** `/Users/jaganat/git_projects/cosmologia-bhagavatam/Cosmologia-Bhagavatam-Preguntas-y-Respuestas.pdf` (copias idénticas en `Desktop/Cosmologia-Bhagavatam/` y `Downloads/`) · **19 páginas**, `160 × 230 mm`, `911,233 bytes`, `build_qa_simple.py`, `diagrams/` (`fig1–fig10`). Añade Q13–Q20: Pāṇḍavas/Parīkṣit/Jambūdvīpa (tablas de los 9 *varṣas* y 7 islas), *bhauma-svarga* y honestidad textual, soberanía por tributo (*balim*), brújula/magnetismo/Vedas, Polo Norte de *bhū-gola*, por qué no apunta a Meru, Dhruvaloka/*Rupes Nigra* y refutación de 7 puntos de *Sailing to Jambūdvīpa*.
 - **Simple progressive Q&A expanded in English (1 column, 20 questions + 10 color diagrams):** `/Users/jaganat/git_projects/cosmologia-bhagavatam/Cosmology-of-Srimad-Bhagavatam-Questions-and-Answers.pdf` (identical copies in `Desktop/Cosmologia-Bhagavatam/` and `Downloads/`) · **18 pages**, `160 × 230 mm`, `908,251 bytes`, `build_qa_simple_en.py`, `diagrams_en/` (`fig1–fig10`). Mirrors the Spanish 20-question edition with verbatim English quotes from `vedabase.cc`.
-- **Activos compartidos:** 5 ilustraciones editoriales (`assets/`), 6 fuentes `EBGaramond-*.otf` (`assets/fonts/`), 8 SVG en español (`diagrams/`) y 8 SVG en inglés (`diagrams_en/`).
+- **Compendio bilingüe de argumentos terraplanistas (español, 5 partes, 26 fichas + 8 figuras SVG):** `/Users/jaganat/git_projects_local/cosmologia-bhagavatam/Argumentos-Terraplanistas-y-Cosmologia-Vedica.pdf` (copias idénticas en `Desktop/Cosmologia-Bhagavatam/` y `Downloads/`, SHA-256 `ad7703058965c01ecce84270306f8d0e9024a515314457e76a99e0f1f1cfee28`) · **22 páginas**, `160 × 230 mm`, `858,336 bytes`, `build_terraplanismo_es.py`, `diagrams/` (`fig2, fig4–fig10`).
+- **Bilingual flat-earth compendium (English, 5 parts, 26 entries + 8 SVG figures):** `/Users/jaganat/git_projects_local/cosmologia-bhagavatam/Flat-Earth-Arguments-and-Vedic-Cosmology.pdf` (identical copies in `Desktop/Cosmologia-Bhagavatam/` and `Downloads/`, SHA-256 `bdfef362a9288ded5855e4b673b99a2a49e2268d3c81d685532feabe4e65c466`) · **21 pages**, `160 × 230 mm`, `850,797 bytes`, `build_terraplanismo_en.py`, `diagrams_en/` (`fig2, fig4–fig10`).
+- **Activos compartidos:** 5 ilustraciones editoriales (`assets/`), 6 fuentes `EBGaramond-*.otf` (`assets/fonts/`), 10 SVG en español (`diagrams/`) y 10 SVG en inglés (`diagrams_en/`).
 
 ## Verificación
 
@@ -26,3 +28,4 @@ Siguiente: Decidir si hacer push a `origin/main` o añadir más ajustes.
 - [x] Versión sencilla progresiva de 12 preguntas y respuestas (`build_qa_simple.py`) creada con el orden original de la conversación y el bloque completo de 4 partes sobre Śrīla Prabhupāda en la pregunta 12.
 - [x] Las tres copias en `/Users/jaganat/Desktop/` verificadas byte a byte con `cmp -s`.
 - [x] Edición sencilla progresiva Q&A en inglés (`build_qa_simple_en.py`, `diagrams_en/`, `Cosmology-of-Srimad-Bhagavatam-Questions-and-Answers.pdf`, 10 págs.) creada, verificada visualmente página por página y copiada a `/Users/jaganat/Desktop/Cosmologia-Bhagavatam/` con `cmp -s`.
+- [x] Compendios bilingües de 26 argumentos terraplanistas (`build_terraplanismo_es.py` → 22 págs., `build_terraplanismo_en.py` → 21 págs.) generados con citas literales de `vedabase.cc` (cero `vedabase.io`, cero rayas fuera de citas, cero clichés anti-AI), corregidos los errores de las notas antiguas sobre el Nilo y la ruta Buenos Aires–Sídney, verificados visualmente página por página y copiados a `Desktop/Cosmologia-Bhagavatam/` y `Downloads/` con SHA-256 idénticos.
