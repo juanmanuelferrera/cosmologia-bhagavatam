@@ -1815,7 +1815,7 @@ def build_html() -> str:
       </div>
       <div class="text-quote">
         <p>"Some portion of the earth is flat. When you stand in any place you see flat, so for us to some extent it appears flat, but it is round. Simply keep faith that whatever we describe, that is a fact. After all, we are an insignificant creature in the universe, so whether you take the modern scientists or Sukadeva Goswami, it is inconceivable."</p>
-        <p class="cite">Letter to Madhava, Vrindaban, Oct 3, 1976 · <a href="https://vedabase.cc/letters/letter-to-madhava-4/">letter-to-madhava-4</a></p>
+        <p class="cite">Letter to Madhava, Vrindaban, Oct 3, 1976 · <a href="https://vedabase.cc/en/library/letters/letter-to-madhava-4/">letter-to-madhava-4</a></p>
       </div>
     </div>
   </div>
