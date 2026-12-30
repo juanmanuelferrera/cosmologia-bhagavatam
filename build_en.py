@@ -1790,7 +1790,7 @@ def build_html() -> str:
     <div class="curio-title">Concrete Facts &amp; Curiosities</div>
     <ul>
       <li><strong>The cobbler and the banyan fruit (770705dcvrn):</strong> when Nārada reported that the Lord draws an elephant through a needle's eye, a proud scholar laughed. A cobbler believed at once, pointing to a tiny banyan fruit holding hundreds of seeds, each capable of growing a giant tree.</li>
-      <li><strong>Documentary standard:</strong> all four quotes below are verified 1944–1977 words of Śrīla Prabhupāda. Illustrative reconstructions never appear as literal quotations in this book.</li>
+      <li><strong>Documentary standard:</strong> all five quotes below are verified 1944–1977 words of Śrīla Prabhupāda. Illustrative reconstructions never appear as literal quotations in this book.</li>
     </ul>
   </div>
 
@@ -1812,6 +1812,10 @@ def build_html() -> str:
       <div class="text-quote">
         <p>Prabhupāda: "Everything you conceived, that is wrong."<br>Bhakti-prema: "Yes. Very good point."<br>Prabhupāda: "Yes. Therefore inconceivable."</p>
         <p class="cite">Conversation, July 5, 1977 · <a href="https://vedabase.cc/transcripts/770705dcvrn/">770705dcvrn</a></p>
+      </div>
+      <div class="text-quote">
+        <p>"Some portion of the earth is flat. When you stand in any place you see flat, so for us to some extent it appears flat, but it is round. Simply keep faith that whatever we describe, that is a fact. After all, we are an insignificant creature in the universe, so whether you take the modern scientists or Sukadeva Goswami, it is inconceivable."</p>
+        <p class="cite">Letter to Madhava, Vrindaban, Oct 3, 1976 · <a href="https://vedabase.cc/letters/letter-to-madhava-4/">letter-to-madhava-4</a></p>
       </div>
     </div>
   </div>

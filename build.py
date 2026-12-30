@@ -1805,7 +1805,7 @@ def build_html() -> str:
     <div class="curio-title">Curiosidades y datos concretos</div>
     <ul>
       <li><strong>La parábola del zapatero y el fruto de baniano (770705dcvrn):</strong> cuando Nārada contó que el Señor pasaba un elefante por el ojo de una aguja, el erudito escéptico se rió. El zapatero devoto lo creyó de inmediato señalando el fruto diminuto del baniano bajo el que cosía: dentro caben cientos de semillas, y cada semilla contiene un árbol gigante.</li>
-      <li><strong>Rigor documental:</strong> las cuatro citas siguientes son palabras documentadas de Śrīla Prabhupāda (1944–1977). Nunca se incluyen en este libro reconstrucciones imaginarias ni frases atribuidas sin fuente verificable.</li>
+      <li><strong>Rigor documental:</strong> las cinco citas siguientes son palabras documentadas de Śrīla Prabhupāda (1944–1977). Nunca se incluyen en este libro reconstrucciones imaginarias ni frases atribuidas sin fuente verificable.</li>
     </ul>
   </div>
 
@@ -1827,6 +1827,10 @@ def build_html() -> str:
       <div class="text-quote">
         <p>Bhakti-prema: «¿Todo lo que hemos concebido está equivocado?»<br>Śrīla Prabhupāda: «Todo lo que habéis concebido está equivocado.»<br>Bhakti-prema: «Sí. Muy buen punto.»<br>Śrīla Prabhupāda: «Sí. Por lo tanto, inconcebible.»</p>
         <p class="cite">Conversación, 5 jul 1977 (trad. fiel) · <a href="https://vedabase.cc/transcripts/770705dcvrn/">770705dcvrn</a></p>
+      </div>
+      <div class="text-quote">
+        <p>«Cierta porción de la Tierra es plana. Cuando te paras en cualquier lugar la ves plana, así que para nosotros hasta cierto punto parece plana, pero es redonda. Simplemente mantén la fe de que todo lo que describimos es un hecho. Después de todo, somos criaturas insignificantes en el universo; así que, tanto si tomas a los científicos modernos como a Śukadeva Gosvāmī, es inconcebible.»</p>
+        <p class="cite">Carta a Mādhava, Vṛndāvana, 3 oct 1976 (trad. fiel) · <a href="https://vedabase.cc/letters/letter-to-madhava-4/">letter-to-madhava-4</a></p>
       </div>
     </div>
   </div>
