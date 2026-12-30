@@ -4,7 +4,7 @@ Guías ilustradas de cosmología védica basadas en el Quinto Canto del *Śrīma
 
 ## PDFs incluidos
 
-- **Enciclopedia en español (24 págs., 170 × 240 mm, dos columnas):** [`El-Universo-del-Bhagavatam.pdf`](El-Universo-del-Bhagavatam.pdf)
+- **Enciclopedia en español (25 págs., 170 × 240 mm, dos columnas):** [`El-Universo-del-Bhagavatam.pdf`](El-Universo-del-Bhagavatam.pdf)
 - **Encyclopedia in English (24 pp., 170 × 240 mm, two columns):** [`The-Universe-of-Srimad-Bhagavatam.pdf`](The-Universe-of-Srimad-Bhagavatam.pdf)
 - **Versión sencilla progresiva Q&A en español (19 págs., 20 preguntas, 160 × 230 mm, una columna):** [`Cosmologia-Bhagavatam-Preguntas-y-Respuestas.pdf`](Cosmologia-Bhagavatam-Preguntas-y-Respuestas.pdf)
 - **Simple progressive Q&A in English (18 pp., 20 questions, 160 × 230 mm, one column):** [`Cosmology-of-Srimad-Bhagavatam-Questions-and-Answers.pdf`](Cosmology-of-Srimad-Bhagavatam-Questions-and-Answers.pdf)
